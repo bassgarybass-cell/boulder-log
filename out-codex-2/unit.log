@@ -1,0 +1,23 @@
+✔ real yellow route retains its photographed hold inventory across pixel rounding and compression (2068.8945ms)
+✔ recovers photo-driven inset geometry: yellow (100.838125ms)
+✔ recovers photo-driven inset geometry: blue, rotated (78.9125ms)
+✔ recovers photo-driven inset geometry: red, rotated (65.215416ms)
+✔ recovers photo-driven inset geometry: neutral grey (63.603917ms)
+✔ separates a merged selection into two substantial instances (145.239042ms)
+✔ flat and noisy materials use bounded broad planes, never a fabricated pocket (109.6495ms)
+✔ grey supporting volumes keep a clean non-pocket partition (34.555291ms)
+✔ separates mounted holds while excluding the tape between them (6.236209ms)
+✔ keeps three differently sized holds in a merged tape selection (11.961458ms)
+✔ removes neutral cast shadow from a chromatic hold without losing its silhouette (8.6545ms)
+✔ chalked edges of wall holds survive while dark cast shadows are removed (7.875833ms)
+✔ knobs require substantial circular evidence, rejecting tiny dots, bevels and neutral logos (177.984417ms)
+✔ neutral selected holds survive material cleanup (8.908625ms)
+✔ invalid or empty polygons do not crash the worker (5.472583ms)
+ℹ tests 15
+ℹ suites 0
+ℹ pass 15
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 2323.827834

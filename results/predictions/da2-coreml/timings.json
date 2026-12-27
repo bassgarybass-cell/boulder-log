@@ -1,0 +1,128 @@
+{
+  "model": "Apple DA2 Small FP16",
+  "device": "arm64",
+  "compute_units": "ALL (actual dispatch not profiled)",
+  "phone_measurement": false,
+  "package_bytes": 49819122,
+  "input_size": [
+    518,
+    392
+  ],
+  "load_seconds": 0.6956446664407849,
+  "preprocessing": "aspect-preserving letterbox",
+  "depth_calibration": "uncalibrated inverse-depth proxy, same as PyTorch baseline",
+  "runs": [
+    {
+      "name": "yellow-real",
+      "seconds": 0.011194374412298203,
+      "first_seconds": 6.217815209180117,
+      "all_seconds": [
+        6.217815209180117,
+        0.020864750258624554,
+        0.011194374412298203,
+        0.011165499687194824
+      ],
+      "finite_fraction": 1.0,
+      "content_size": [
+        180,
+        392
+      ]
+    },
+    {
+      "name": "wall-banana",
+      "seconds": 0.011458790861070156,
+      "first_seconds": 0.021249083802103996,
+      "all_seconds": [
+        0.021249083802103996,
+        0.011714832857251167,
+        0.011036583222448826,
+        0.011458790861070156
+      ],
+      "finite_fraction": 1.0,
+      "content_size": [
+        518,
+        388
+      ]
+    },
+    {
+      "name": "wall-red-blue",
+      "seconds": 0.012282292358577251,
+      "first_seconds": 0.020686374977231026,
+      "all_seconds": [
+        0.020686374977231026,
+        0.012282292358577251,
+        0.012585165910422802,
+        0.011508666910231113
+      ],
+      "finite_fraction": 1.0,
+      "content_size": [
+        294,
+        392
+      ]
+    },
+    {
+      "name": "wc-render-1",
+      "seconds": 0.011225292459130287,
+      "first_seconds": 0.021212540566921234,
+      "all_seconds": [
+        0.021212540566921234,
+        0.011517750099301338,
+        0.011225292459130287,
+        0.011189708486199379
+      ],
+      "finite_fraction": 1.0,
+      "content_size": [
+        392,
+        392
+      ]
+    },
+    {
+      "name": "wc-render-2",
+      "seconds": 0.010659582912921906,
+      "first_seconds": 0.020640665665268898,
+      "all_seconds": [
+        0.020640665665268898,
+        0.011303458362817764,
+        0.010593791492283344,
+        0.010659582912921906
+      ],
+      "finite_fraction": 1.0,
+      "content_size": [
+        392,
+        392
+      ]
+    },
+    {
+      "name": "wc-render-3",
+      "seconds": 0.010660041123628616,
+      "first_seconds": 0.02051987498998642,
+      "all_seconds": [
+        0.02051987498998642,
+        0.010660041123628616,
+        0.01066537480801344,
+        0.010571332648396492
+      ],
+      "finite_fraction": 1.0,
+      "content_size": [
+        392,
+        392
+      ]
+    },
+    {
+      "name": "wc-render-4",
+      "seconds": 0.010648125782608986,
+      "first_seconds": 0.02064829133450985,
+      "all_seconds": [
+        0.02064829133450985,
+        0.010572457686066628,
+        0.010648125782608986,
+        0.01067291758954525
+      ],
+      "finite_fraction": 1.0,
+      "content_size": [
+        392,
+        392
+      ]
+    }
+  ]
+}

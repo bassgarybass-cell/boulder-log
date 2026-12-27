@@ -1,0 +1,142 @@
+{
+  "model": "MoGe Small Core ML FP16",
+  "package_bytes": 71645410,
+  "package_tree_sha256": "51fb6e6004bd2cedbea49cbf8e98051d85045098a210296abff89e96da7cd4f3",
+  "compute_units": "ALL; dispatch not profiled",
+  "device": "Apple M5 Pro; not a phone",
+  "input_size": [
+    448,
+    448
+  ],
+  "tokens": 1024,
+  "load_seconds": 0.5908231250941753,
+  "preprocessing": "aspect-preserving letterbox",
+  "runs": [
+    {
+      "name": "yellow-real",
+      "seconds": 0.02376970835030079,
+      "all_seconds": [
+        3.957038833759725,
+        0.033549292013049126,
+        0.02376970835030079,
+        0.023190749809145927
+      ],
+      "calibration_seconds": 0.010454167611896992,
+      "normal_error_mean_deg": 0.03878214210271835,
+      "normal_error_p95_deg": 0.12820424139499664,
+      "finite_fraction": 1.0,
+      "content_size": [
+        206,
+        448
+      ]
+    },
+    {
+      "name": "wall-banana",
+      "seconds": 0.02421512547880411,
+      "all_seconds": [
+        0.03677504230290651,
+        0.02477504126727581,
+        0.02421512547880411,
+        0.023667500354349613
+      ],
+      "calibration_seconds": 0.012351208366453648,
+      "normal_error_mean_deg": 0.034450434148311615,
+      "normal_error_p95_deg": 0.11014342308044434,
+      "finite_fraction": 1.0,
+      "content_size": [
+        448,
+        336
+      ]
+    },
+    {
+      "name": "wall-red-blue",
+      "seconds": 0.023428041487932205,
+      "all_seconds": [
+        0.034722208976745605,
+        0.023428041487932205,
+        0.023508834652602673,
+        0.023210249841213226
+      ],
+      "calibration_seconds": 0.010548624210059643,
+      "normal_error_mean_deg": 0.019994931295514107,
+      "normal_error_p95_deg": 0.06852804124355316,
+      "finite_fraction": 1.0,
+      "content_size": [
+        336,
+        448
+      ]
+    },
+    {
+      "name": "wc-render-1",
+      "seconds": 0.024622207507491112,
+      "all_seconds": [
+        0.03335220739245415,
+        0.024469458498060703,
+        0.025708875618875027,
+        0.024622207507491112
+      ],
+      "calibration_seconds": 0.014155332930386066,
+      "normal_error_mean_deg": 0.10227304697036743,
+      "normal_error_p95_deg": 0.4121197760105133,
+      "finite_fraction": 1.0,
+      "content_size": [
+        448,
+        448
+      ]
+    },
+    {
+      "name": "wc-render-2",
+      "seconds": 0.023188374936580658,
+      "all_seconds": [
+        0.03449541702866554,
+        0.023188374936580658,
+        0.023556292057037354,
+        0.02303341683000326
+      ],
+      "calibration_seconds": 0.015217000618577003,
+      "normal_error_mean_deg": 0.02689436450600624,
+      "normal_error_p95_deg": 0.09065408259630203,
+      "finite_fraction": 1.0,
+      "content_size": [
+        448,
+        448
+      ]
+    },
+    {
+      "name": "wc-render-3",
+      "seconds": 0.024627666920423508,
+      "all_seconds": [
+        0.038874583318829536,
+        0.024714916944503784,
+        0.024357791990041733,
+        0.024627666920423508
+      ],
+      "calibration_seconds": 0.017059083096683025,
+      "normal_error_mean_deg": 0.05870319902896881,
+      "normal_error_p95_deg": 0.30646705627441406,
+      "finite_fraction": 1.0,
+      "content_size": [
+        448,
+        448
+      ]
+    },
+    {
+      "name": "wc-render-4",
+      "seconds": 0.024155999533832073,
+      "all_seconds": [
+        0.03569300007075071,
+        0.024155999533832073,
+        0.024035915732383728,
+        0.02418837510049343
+      ],
+      "calibration_seconds": 0.014025334268808365,
+      "normal_error_mean_deg": 0.10151639580726624,
+      "normal_error_p95_deg": 0.3436954915523529,
+      "finite_fraction": 1.0,
+      "content_size": [
+        448,
+        448
+      ]
+    }
+  ]
+}

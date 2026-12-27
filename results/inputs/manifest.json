@@ -1,0 +1,184 @@
+[
+  {
+    "name": "yellow-real",
+    "source": "tests/fixtures/yellow-real.png",
+    "source_sha256": "fff7404b77edf9ed10dc9fc9d089b980b9001dcd9149e1fe500b304a39015a47",
+    "source_size": [
+      1206,
+      2622
+    ],
+    "crop_xyxy": [
+      0,
+      0,
+      1206,
+      2622
+    ],
+    "output_size": [
+      471,
+      1024
+    ],
+    "scale": 0.3905415713196034,
+    "crop_method": "full image",
+    "excluded_ui_circles": []
+  },
+  {
+    "name": "wall-banana",
+    "source": "tests/fixtures/wall-banana.jpg",
+    "source_sha256": "e3e2fe64584bd7578a449ac6bf31ae5f5c74a53b24559dfc62312a08e1f7cd8f",
+    "source_size": [
+      1440,
+      1080
+    ],
+    "crop_xyxy": [
+      0,
+      0,
+      1440,
+      1080
+    ],
+    "output_size": [
+      1024,
+      768
+    ],
+    "scale": 0.7111111111111111,
+    "crop_method": "full image",
+    "excluded_ui_circles": []
+  },
+  {
+    "name": "wall-red-blue",
+    "source": "tests/fixtures/wall-red-blue.jpg",
+    "source_sha256": "99cc8d83205be7e4a611f420f62c5ef4411785ed3f320afb3ff3b8e40e93be49",
+    "source_size": [
+      1440,
+      1920
+    ],
+    "crop_xyxy": [
+      0,
+      0,
+      1440,
+      1920
+    ],
+    "output_size": [
+      768,
+      1024
+    ],
+    "scale": 0.5333333333333333,
+    "crop_method": "full image",
+    "excluded_ui_circles": []
+  },
+  {
+    "name": "wc-render-1",
+    "source": "tests/fixtures/wc-render-1.png",
+    "source_sha256": "c91741584273d3e555bdcaf2063c218ba00790cb07bd5d6700674e9287d96ffe",
+    "source_size": [
+      1206,
+      2622
+    ],
+    "crop_xyxy": [
+      0,
+      354,
+      1206,
+      1560
+    ],
+    "output_size": [
+      1024,
+      1024
+    ],
+    "scale": 0.8490878938640133,
+    "crop_method": "bright embedded panel",
+    "excluded_ui_circles": [
+      [
+        948,
+        58,
+        29.399999618530273
+      ],
+      [
+        968,
+        58,
+        29.299999237060547
+      ]
+    ]
+  },
+  {
+    "name": "wc-render-2",
+    "source": "tests/fixtures/wc-render-2.png",
+    "source_sha256": "1f01bc5ff72b9ff71ba0266da5704e53885e3b152d1447b4b0fccc17d44e34f9",
+    "source_size": [
+      1206,
+      2622
+    ],
+    "crop_xyxy": [
+      0,
+      354,
+      1206,
+      1560
+    ],
+    "output_size": [
+      1024,
+      1024
+    ],
+    "scale": 0.8490878938640133,
+    "crop_method": "bright embedded panel",
+    "excluded_ui_circles": [
+      [
+        968,
+        58,
+        29.299999237060547
+      ]
+    ]
+  },
+  {
+    "name": "wc-render-3",
+    "source": "tests/fixtures/wc-render-3.png",
+    "source_sha256": "07aa0be17a2099fb0a5d9250237fed0245ea226bdbf42e0cfd6d015b536a4b5a",
+    "source_size": [
+      1206,
+      2622
+    ],
+    "crop_xyxy": [
+      0,
+      354,
+      1206,
+      1560
+    ],
+    "output_size": [
+      1024,
+      1024
+    ],
+    "scale": 0.8490878938640133,
+    "crop_method": "bright embedded panel",
+    "excluded_ui_circles": [
+      [
+        948,
+        56,
+        29.399999618530273
+      ],
+      [
+        968,
+        56,
+        29.399999618530273
+      ]
+    ]
+  },
+  {
+    "name": "wc-render-4",
+    "source": "tests/fixtures/wc-render-4.png",
+    "source_sha256": "ccd7fb286366d780c67e5266de4cbb7b8126bb5dc9b355e43b22a66306ec16c2",
+    "source_size": [
+      1206,
+      2622
+    ],
+    "crop_xyxy": [
+      0,
+      354,
+      1206,
+      1560
+    ],
+    "output_size": [
+      1024,
+      1024
+    ],
+    "scale": 0.8490878938640133,
+    "crop_method": "bright embedded panel",
+    "excluded_ui_circles": []
+  }
+]

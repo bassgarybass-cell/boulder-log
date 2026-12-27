@@ -1,0 +1,24 @@
+{
+  "reviewer": "Codex visual inspection via image-viewing tools",
+  "all_seven_pipeline_comparisons_viewed": true,
+  "annotation_used_for_runtime": false,
+  "development_set_tuning": true,
+  "checks": {
+    "yellow-real": "Small/coreml misses grey five faces. Large has five regions but wrong common junction. Pocket recess topology incomplete. Main floor and right fold better with direct normals.",
+    "wall-banana": "Reference big teal objects are curved quadrics. Small/native merges adjacent colored forms and facets them. Reference text/watermark rejection succeeds. Compact native floor missing.",
+    "wall-red-blue": "Useful red/blue outlines. Reference floor present. Native compact misses floor and some faces. Warning sign absent from geometric output; classical baseline retains it. Roof structure remains.",
+    "wc-render-1": "Native omits purple facets and folds; reference improves purple volumes and lower boundary but not full wall folds. Tape omitted by geometry.",
+    "wc-render-2": "Black silhouettes useful; wall structure missing. Reference bottom duplicated.",
+    "wc-render-3": "Severe shallow-grey failure. Native no volumes; reference merges disconnected structures. Initial badge false positive removed and corrected contact sheet re-inspected.",
+    "wc-render-4": "Round forms overfaceted or merged. Reference curve shading better on some forms. Recessed ring and floor unresolved."
+  },
+  "critical_crops_viewed": [
+    "grey-support",
+    "yellow-pockets",
+    "curved-teal",
+    "warning-sign",
+    "wall-text",
+    "watermark"
+  ],
+  "acceptance": "No automatic native pipeline passes all required geometry criteria."
+}

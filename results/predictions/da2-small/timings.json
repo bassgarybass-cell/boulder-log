@@ -1,0 +1,69 @@
+{
+  "model": "da2-small",
+  "tag": "da2-small",
+  "device": "mps",
+  "torch": "2.8.0",
+  "parameters": 24785089,
+  "checkpoint_bytes": 99218434,
+  "checkpoint_sha256": "715fade13be8f229f8a70cc02066f656f2423a59effd0579197bbf57860e1378",
+  "load_seconds": 6.080646624788642,
+  "tokens": null,
+  "runs": [
+    {
+      "name": "yellow-real",
+      "seconds": 0.38543891720473766,
+      "width": 471,
+      "height": 1024,
+      "finite_fraction": 1.0,
+      "masks": null
+    },
+    {
+      "name": "wall-banana",
+      "seconds": 0.14809633325785398,
+      "width": 1024,
+      "height": 768,
+      "finite_fraction": 1.0,
+      "masks": null
+    },
+    {
+      "name": "wall-red-blue",
+      "seconds": 0.13772274926304817,
+      "width": 768,
+      "height": 1024,
+      "finite_fraction": 1.0,
+      "masks": null
+    },
+    {
+      "name": "wc-render-1",
+      "seconds": 0.13643066585063934,
+      "width": 1024,
+      "height": 1024,
+      "finite_fraction": 1.0,
+      "masks": null
+    },
+    {
+      "name": "wc-render-2",
+      "seconds": 0.1156615000218153,
+      "width": 1024,
+      "height": 1024,
+      "finite_fraction": 1.0,
+      "masks": null
+    },
+    {
+      "name": "wc-render-3",
+      "seconds": 0.1181423757225275,
+      "width": 1024,
+      "height": 1024,
+      "finite_fraction": 1.0,
+      "masks": null
+    },
+    {
+      "name": "wc-render-4",
+      "seconds": 0.12288308423012495,
+      "width": 1024,
+      "height": 1024,
+      "finite_fraction": 1.0,
+      "masks": null
+    }
+  ]
+}

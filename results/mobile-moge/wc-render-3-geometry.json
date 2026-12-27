@@ -1,0 +1,97 @@
+{
+  "name": "wc-render-3",
+  "model": "moge-coreml",
+  "width": 512,
+  "height": 512,
+  "seconds": 0.29961433447897434,
+  "objects": [],
+  "rejected_candidates": [
+    {
+      "sam_index": 4,
+      "area": 4022,
+      "box": [
+        227,
+        332,
+        427,
+        380
+      ],
+      "normal_contrast_deg": 0.6258883476257324,
+      "normal_spread_deg": 1.3952432870864868,
+      "relative_relief": -0.002730968873947859
+    },
+    {
+      "sam_index": 6,
+      "area": 2405,
+      "box": [
+        93,
+        87,
+        166,
+        155
+      ],
+      "normal_contrast_deg": 1.4250519275665283,
+      "normal_spread_deg": 0.7357910871505737,
+      "relative_relief": 0.0005633967812173069
+    },
+    {
+      "sam_index": 7,
+      "area": 1493,
+      "box": [
+        176,
+        331,
+        244,
+        380
+      ],
+      "normal_contrast_deg": 12.779333114624023,
+      "normal_spread_deg": 1.9154853820800781,
+      "relative_relief": -0.0007801565225236118
+    }
+  ],
+  "wall_lines": [
+    {
+      "a": 1,
+      "b": 0,
+      "xy": [
+        [
+          409.0075661238841,
+          503.1566777019319
+        ],
+        [
+          95.00851533881544,
+          503.47961637261693
+        ]
+      ],
+      "source": "projected_3d_plane_intersection"
+    }
+  ],
+  "wall_planes": [
+    {
+      "normal": [
+        0.006011659325473754,
+        -0.9902658597088262,
+        0.13905893371982167
+      ],
+      "offset": 0.9386915247392054,
+      "residual": 0.017277925177402897,
+      "inlier_fraction": 0.81
+    },
+    {
+      "normal": [
+        0.033298522360835865,
+        0.08575635653313929,
+        -0.9957595370985638
+      ],
+      "offset": 4.4343848806070705,
+      "residual": 0.016048661298349476,
+      "inlier_fraction": 0.7776666666666666
+    }
+  ],
+  "wall_regions": 2,
+  "without_sam": false,
+  "proposals": "geometry-moge-coreml",
+  "work_size": 512,
+  "source_size": [
+    1024,
+    1024
+  ],
+  "coordinate_note": "JSON lines are in work-image pixels; PNGs use source_size"
+}

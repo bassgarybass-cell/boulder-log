@@ -1,0 +1,51 @@
+[
+  {
+    "name": "yellow-real",
+    "seconds": 0.1531752496957779,
+    "line_count": 23,
+    "region_count": 8,
+    "warning": "Appearance boundaries are not certified geometric folds."
+  },
+  {
+    "name": "wall-banana",
+    "seconds": 0.3524487502872944,
+    "line_count": 56,
+    "region_count": 13,
+    "warning": "Appearance boundaries are not certified geometric folds."
+  },
+  {
+    "name": "wall-red-blue",
+    "seconds": 0.6034185839816928,
+    "line_count": 68,
+    "region_count": 22,
+    "warning": "Appearance boundaries are not certified geometric folds."
+  },
+  {
+    "name": "wc-render-1",
+    "seconds": 0.35617504082620144,
+    "line_count": 32,
+    "region_count": 10,
+    "warning": "Appearance boundaries are not certified geometric folds."
+  },
+  {
+    "name": "wc-render-2",
+    "seconds": 0.15973858442157507,
+    "line_count": 21,
+    "region_count": 2,
+    "warning": "Appearance boundaries are not certified geometric folds."
+  },
+  {
+    "name": "wc-render-3",
+    "seconds": 0.13067270815372467,
+    "line_count": 50,
+    "region_count": 2,
+    "warning": "Appearance boundaries are not certified geometric folds."
+  },
+  {
+    "name": "wc-render-4",
+    "seconds": 0.3848950006067753,
+    "line_count": 20,
+    "region_count": 13,
+    "warning": "Appearance boundaries are not certified geometric folds."
+  }
+]

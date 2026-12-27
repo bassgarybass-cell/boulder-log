@@ -1,0 +1,200 @@
+{
+  "id": "apple/coreml-depth-anything-v2-small",
+  "sha": "cfef6f6f2a70783dedc0bfae40cecbc2052285d3",
+  "files": [
+    {
+      "rfilename": ".gitattributes",
+      "size": 1519,
+      "lfs": null
+    },
+    {
+      "rfilename": "DepthAnythingV2SmallF16.mlpackage/Data/com.apple.CoreML/model.mlmodel",
+      "size": 399433,
+      "lfs": {
+        "size": 399433,
+        "sha256": "44ac97a3efcfd52113183fb2862ff59cd0368e9ec2e30a90a54980dd11407042",
+        "pointer_size": 131
+      }
+    },
+    {
+      "rfilename": "DepthAnythingV2SmallF16.mlpackage/Data/com.apple.CoreML/weights/weight.bin",
+      "size": 49419072,
+      "lfs": {
+        "size": 49419072,
+        "sha256": "fa60d9b6a155734f59029ebb882fd54e549bfaee3539c1a9cbd2cbbab64a0fed",
+        "pointer_size": 133
+      }
+    },
+    {
+      "rfilename": "DepthAnythingV2SmallF16.mlpackage/Manifest.json",
+      "size": 617,
+      "lfs": null
+    },
+    {
+      "rfilename": "DepthAnythingV2SmallF16INT8.mlpackage/Data/com.apple.CoreML/model.mlmodel",
+      "size": 427587,
+      "lfs": {
+        "size": 427587,
+        "sha256": "9fa7a0f68615638a8f2d25ba79d323cf3ac70b8fe1f69a3a9c7b43b022a3cacd",
+        "pointer_size": 131
+      }
+    },
+    {
+      "rfilename": "DepthAnythingV2SmallF16INT8.mlpackage/Data/com.apple.CoreML/weights/weight.bin",
+      "size": 24967424,
+      "lfs": {
+        "size": 24967424,
+        "sha256": "a8b775b4f0f1f843d6d7252eb4487ad2ebbcbcf7e35f3ddab3d98f030b9cbeb5",
+        "pointer_size": 133
+      }
+    },
+    {
+      "rfilename": "DepthAnythingV2SmallF16INT8.mlpackage/Manifest.json",
+      "size": 617,
+      "lfs": null
+    },
+    {
+      "rfilename": "DepthAnythingV2SmallF16P6.mlpackage/Data/com.apple.CoreML/model.mlmodel",
+      "size": 416488,
+      "lfs": {
+        "size": 416488,
+        "sha256": "ee53b8f7e1682a66857b5a3d54cf04a97d89a98cf7b5979b5d726aaf9c24ad70",
+        "pointer_size": 131
+      }
+    },
+    {
+      "rfilename": "DepthAnythingV2SmallF16P6.mlpackage/Data/com.apple.CoreML/weights/weight.bin",
+      "size": 18621888,
+      "lfs": {
+        "size": 18621888,
+        "sha256": "3e9bcccc9e35ae6f9759551f481a3b77226510bd74536e059ee9780dda618381",
+        "pointer_size": 133
+      }
+    },
+    {
+      "rfilename": "DepthAnythingV2SmallF16P6.mlpackage/Manifest.json",
+      "size": 617,
+      "lfs": null
+    },
+    {
+      "rfilename": "DepthAnythingV2SmallF16P8.mlpackage/Data/com.apple.CoreML/model.mlmodel",
+      "size": 416615,
+      "lfs": {
+        "size": 416615,
+        "sha256": "da3f4c6a8be93a439b1bc56ba57074c09f270b3d28052d798bc106d1259e5a1d",
+        "pointer_size": 131
+      }
+    },
+    {
+      "rfilename": "DepthAnythingV2SmallF16P8.mlpackage/Data/com.apple.CoreML/weights/weight.bin",
+      "size": 24830720,
+      "lfs": {
+        "size": 24830720,
+        "sha256": "660a57cf7becfeac080a9bb02a263be59fd57b5c4d17ff8912833bc8b6edae04",
+        "pointer_size": 133
+      }
+    },
+    {
+      "rfilename": "DepthAnythingV2SmallF16P8.mlpackage/Manifest.json",
+      "size": 617,
+      "lfs": null
+    },
+    {
+      "rfilename": "DepthAnythingV2SmallF32.mlpackage/Data/com.apple.CoreML/model.mlmodel",
+      "size": 366829,
+      "lfs": {
+        "size": 366829,
+        "sha256": "dfd7fd461ab2544f4951e757a59d878d6af93b5544541ed534329d84e958f0c9",
+        "pointer_size": 131
+      }
+    },
+    {
+      "rfilename": "DepthAnythingV2SmallF32.mlpackage/Data/com.apple.CoreML/weights/weight.bin",
+      "size": 98821504,
+      "lfs": {
+        "size": 98821504,
+        "sha256": "6b02236f9b6c8c4694904f89c0fc84c3b6175cde43f9f918f77948708c36b58d",
+        "pointer_size": 133
+      }
+    },
+    {
+      "rfilename": "DepthAnythingV2SmallF32.mlpackage/Manifest.json",
+      "size": 617,
+      "lfs": null
+    },
+    {
+      "rfilename": "DepthAnythingV2SmallF32INT8.mlpackage/Data/com.apple.CoreML/model.mlmodel",
+      "size": 394981,
+      "lfs": {
+        "size": 394981,
+        "sha256": "b29f1012adfdfe94085600cd463c89643d00569178f64739cfa561353e64011e",
+        "pointer_size": 131
+      }
+    },
+    {
+      "rfilename": "DepthAnythingV2SmallF32INT8.mlpackage/Data/com.apple.CoreML/weights/weight.bin",
+      "size": 25184320,
+      "lfs": {
+        "size": 25184320,
+        "sha256": "2e14470c8fff0959c1b63a0cf338fe14176019accc4c8c9eb9c2ed188cd4ac4d",
+        "pointer_size": 133
+      }
+    },
+    {
+      "rfilename": "DepthAnythingV2SmallF32INT8.mlpackage/Manifest.json",
+      "size": 617,
+      "lfs": null
+    },
+    {
+      "rfilename": "DepthAnythingV2SmallF32P6.mlpackage/Data/com.apple.CoreML/model.mlmodel",
+      "size": 383879,
+      "lfs": {
+        "size": 383879,
+        "sha256": "6c912b1cbbcd3f92507187391e3ce1fbc453ebe46977aa52cd0d47966163fc02",
+        "pointer_size": 131
+      }
+    },
+    {
+      "rfilename": "DepthAnythingV2SmallF32P6.mlpackage/Data/com.apple.CoreML/weights/weight.bin",
+      "size": 18727808,
+      "lfs": {
+        "size": 18727808,
+        "sha256": "f11d5e5dad4128f847f931bcbd330ccbcfa005c3401983b24f003945413a1485",
+        "pointer_size": 133
+      }
+    },
+    {
+      "rfilename": "DepthAnythingV2SmallF32P6.mlpackage/Manifest.json",
+      "size": 617,
+      "lfs": null
+    },
+    {
+      "rfilename": "DepthAnythingV2SmallF32P8.mlpackage/Data/com.apple.CoreML/model.mlmodel",
+      "size": 384011,
+      "lfs": {
+        "size": 384011,
+        "sha256": "f576ef30c2e755d6c2b65817fa8948b4f1c576995099287d08800248a47d0cf4",
+        "pointer_size": 131
+      }
+    },
+    {
+      "rfilename": "DepthAnythingV2SmallF32P8.mlpackage/Data/com.apple.CoreML/weights/weight.bin",
+      "size": 24981568,
+      "lfs": {
+        "size": 24981568,
+        "sha256": "db1b130c4955887f216b47905892aac79343afa12e71373403e049b19f322404",
+        "pointer_size": 133
+      }
+    },
+    {
+      "rfilename": "DepthAnythingV2SmallF32P8.mlpackage/Manifest.json",
+      "size": 617,
+      "lfs": null
+    },
+    {
+      "rfilename": "README.md",
+      "size": 3900,
+      "lfs": null
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "model": "moge-large",
+  "tag": "moge-large-shadow",
+  "device": "mps",
+  "torch": "2.8.0",
+  "parameters": 330901544,
+  "checkpoint_bytes": 1323815904,
+  "checkpoint_sha256": "280741fd09bc3f403ccff9967784c2a391b52d2c0742ae3efdb21d9f90cc1a01",
+  "load_seconds": 2.3739830004051328,
+  "tokens": 2500,
+  "runs": [
+    {
+      "name": "yellow-real",
+      "seconds": 0.8917793743312359,
+      "width": 471,
+      "height": 1024,
+      "finite_fraction": 1.0,
+      "masks": null
+    },
+    {
+      "name": "wall-banana",
+      "seconds": 0.7265525832772255,
+      "width": 1024,
+      "height": 768,
+      "finite_fraction": 1.0,
+      "masks": null
+    },
+    {
+      "name": "wc-render-3",
+      "seconds": 0.7414434999227524,
+      "width": 1024,
+      "height": 1024,
+      "finite_fraction": 1.0,
+      "masks": null
+    }
+  ]
+}

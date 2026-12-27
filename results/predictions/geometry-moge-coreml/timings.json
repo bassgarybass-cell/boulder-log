@@ -1,0 +1,44 @@
+[
+  {
+    "name": "yellow-real",
+    "seconds": 0.4451100006699562,
+    "masks": 43,
+    "work_size": 512
+  },
+  {
+    "name": "wall-banana",
+    "seconds": 1.1221941662952304,
+    "masks": 68,
+    "work_size": 512
+  },
+  {
+    "name": "wall-red-blue",
+    "seconds": 0.7176105417311192,
+    "masks": 51,
+    "work_size": 512
+  },
+  {
+    "name": "wc-render-1",
+    "seconds": 0.6551050841808319,
+    "masks": 32,
+    "work_size": 512
+  },
+  {
+    "name": "wc-render-2",
+    "seconds": 0.4356019590049982,
+    "masks": 14,
+    "work_size": 512
+  },
+  {
+    "name": "wc-render-3",
+    "seconds": 0.42666104063391685,
+    "masks": 18,
+    "work_size": 512
+  },
+  {
+    "name": "wc-render-4",
+    "seconds": 0.8342562085017562,
+    "masks": 44,
+    "work_size": 512
+  }
+]

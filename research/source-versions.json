@@ -1,0 +1,22 @@
+{
+  "MoGe": {
+    "commit": "74fbce054ebed49800de42d0ad0e83495065719a",
+    "origin": "https://github.com/microsoft/MoGe.git"
+  },
+  "Depth-Anything-V2": {
+    "commit": "a561b849ebae10a6f5ef49e26c83cbbcd36c71bf",
+    "origin": "https://github.com/DepthAnything/Depth-Anything-V2.git"
+  },
+  "utils3d-moge": {
+    "commit": "62f09d58509485564e24d5d9f6aac9ee9ebc0c37",
+    "origin": "https://github.com/EasternJournalist/utils3d-moge.git"
+  },
+  "sam2": {
+    "commit": "2b90b9f5ceec907a1c18123530e92e794ad901a4",
+    "origin": "https://github.com/facebookresearch/sam2.git"
+  },
+  "Depth-Anything-3": {
+    "commit": "3d835ec1a5802d64a8b8b15f817a1ab54809bfe4",
+    "origin": "https://github.com/ByteDance-Seed/Depth-Anything-3.git"
+  }
+}

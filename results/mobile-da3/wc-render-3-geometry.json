@@ -1,0 +1,84 @@
+{
+  "name": "wc-render-3",
+  "model": "da3-small",
+  "width": 1024,
+  "height": 1024,
+  "seconds": 0.9771175840869546,
+  "objects": [],
+  "rejected_candidates": [
+    {
+      "sam_index": 0,
+      "area": 16022,
+      "box": [
+        453,
+        663,
+        853,
+        763
+      ],
+      "normal_contrast_deg": 6.503396511077881,
+      "normal_spread_deg": 20.34907341003418,
+      "relative_relief": 0.0015888346824795008
+    },
+    {
+      "sam_index": 1,
+      "area": 11159,
+      "box": [
+        146,
+        500,
+        321,
+        693
+      ],
+      "normal_contrast_deg": 1.1414101123809814,
+      "normal_spread_deg": 20.26473045349121,
+      "relative_relief": 0.0004218940739519894
+    }
+  ],
+  "wall_lines": [
+    {
+      "a": 1,
+      "b": 0,
+      "xy": [
+        [
+          156.0886142228332,
+          916.003555434929
+        ],
+        [
+          85.04109138101582,
+          915.4671723256357
+        ]
+      ],
+      "source": "projected_3d_plane_intersection"
+    }
+  ],
+  "wall_planes": [
+    {
+      "normal": [
+        0.00385623429336986,
+        -0.999948356504982,
+        0.009402860206350153
+      ],
+      "offset": 0.2865450130554032,
+      "residual": 0.001850528067216639,
+      "inlier_fraction": 0.997
+    },
+    {
+      "normal": [
+        -0.007678746425858002,
+        -0.5621415785073294,
+        -0.8270053703372279
+      ],
+      "offset": 1.0921134242269634,
+      "residual": 0.0013471269818067233,
+      "inlier_fraction": 0.9556666666666667
+    }
+  ],
+  "wall_regions": 2,
+  "without_sam": false,
+  "proposals": "geometry-da3-small",
+  "work_size": 1024,
+  "source_size": [
+    1024,
+    1024
+  ],
+  "coordinate_note": "JSON lines are in work-image pixels; PNGs use source_size"
+}

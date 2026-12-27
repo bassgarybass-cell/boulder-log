@@ -1,0 +1,29 @@
+{
+  "model": "moge-small",
+  "tag": "moge-small-highres",
+  "device": "mps",
+  "torch": "2.8.0",
+  "parameters": 35103656,
+  "checkpoint_bytes": 140550416,
+  "checkpoint_sha256": "79a16621928c2bf0ed04659218c55c01075e950507f40bb3332fb4c873d3e1dc",
+  "load_seconds": 0.867062333971262,
+  "tokens": 10000,
+  "runs": [
+    {
+      "name": "yellow-real",
+      "seconds": 3.5692271664738655,
+      "width": 471,
+      "height": 1024,
+      "finite_fraction": 1.0,
+      "masks": null
+    },
+    {
+      "name": "wall-banana",
+      "seconds": 1.9655369175598025,
+      "width": 1024,
+      "height": 768,
+      "finite_fraction": 1.0,
+      "masks": null
+    }
+  ]
+}

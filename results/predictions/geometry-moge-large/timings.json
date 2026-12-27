@@ -1,0 +1,37 @@
+[
+  {
+    "name": "yellow-real",
+    "seconds": 2.17208116594702,
+    "masks": 48
+  },
+  {
+    "name": "wall-banana",
+    "seconds": 6.0943034160882235,
+    "masks": 94
+  },
+  {
+    "name": "wall-red-blue",
+    "seconds": 5.794961958192289,
+    "masks": 74
+  },
+  {
+    "name": "wc-render-1",
+    "seconds": 2.522649415768683,
+    "masks": 34
+  },
+  {
+    "name": "wc-render-2",
+    "seconds": 2.643051207996905,
+    "masks": 20
+  },
+  {
+    "name": "wc-render-3",
+    "seconds": 3.3197211250662804,
+    "masks": 39
+  },
+  {
+    "name": "wc-render-4",
+    "seconds": 3.413394625298679,
+    "masks": 37
+  }
+]

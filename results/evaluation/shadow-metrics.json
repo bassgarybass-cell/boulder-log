@@ -1,0 +1,68 @@
+[
+  {
+    "model": "moge-small",
+    "name": "yellow-real",
+    "mean_deg": 3.8545565605163574,
+    "median_deg": 2.0912976264953613,
+    "p90_deg": 8.408421516418457,
+    "shadow_mean_deg": 4.872734069824219,
+    "unmodified_pixels_mean_deg": 3.331923246383667,
+    "shadow_edge_mean_deg": 5.997363567352295,
+    "over_10deg_fraction": 0.07836758558917198
+  },
+  {
+    "model": "moge-small",
+    "name": "wall-banana",
+    "mean_deg": 5.047628879547119,
+    "median_deg": 3.404788017272949,
+    "p90_deg": 11.454421043395996,
+    "shadow_mean_deg": 5.484283447265625,
+    "unmodified_pixels_mean_deg": 4.748730659484863,
+    "shadow_edge_mean_deg": 7.883169174194336,
+    "over_10deg_fraction": 0.13952255249023438
+  },
+  {
+    "model": "moge-small",
+    "name": "wc-render-3",
+    "mean_deg": 3.6982345581054688,
+    "median_deg": 1.8007017374038696,
+    "p90_deg": 11.428744316101074,
+    "shadow_mean_deg": 3.2746472358703613,
+    "unmodified_pixels_mean_deg": 3.8675928115844727,
+    "shadow_edge_mean_deg": 4.032063961029053,
+    "over_10deg_fraction": 0.1259775161743164
+  },
+  {
+    "model": "moge-large",
+    "name": "yellow-real",
+    "mean_deg": 4.740029811859131,
+    "median_deg": 3.2452199459075928,
+    "p90_deg": 9.936684608459473,
+    "shadow_mean_deg": 4.999154090881348,
+    "unmodified_pixels_mean_deg": 4.5831451416015625,
+    "shadow_edge_mean_deg": 5.893636703491211,
+    "over_10deg_fraction": 0.09878209593949044
+  },
+  {
+    "model": "moge-large",
+    "name": "wall-banana",
+    "mean_deg": 1.805795669555664,
+    "median_deg": 1.3047630786895752,
+    "p90_deg": 3.6511857509613037,
+    "shadow_mean_deg": 2.4011595249176025,
+    "unmodified_pixels_mean_deg": 1.5057302713394165,
+    "shadow_edge_mean_deg": 2.919625759124756,
+    "over_10deg_fraction": 0.007815043131510416
+  },
+  {
+    "model": "moge-large",
+    "name": "wc-render-3",
+    "mean_deg": 1.704237461090088,
+    "median_deg": 1.153687834739685,
+    "p90_deg": 3.3870887756347656,
+    "shadow_mean_deg": 2.1849822998046875,
+    "unmodified_pixels_mean_deg": 1.4520176649093628,
+    "shadow_edge_mean_deg": 2.856682777404785,
+    "over_10deg_fraction": 0.007137298583984375
+  }
+]
