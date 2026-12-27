@@ -1,0 +1,49 @@
+{
+  "files": [
+    {
+      "path": "/tmp/boulder-model-cache/vision_encoder_quantized.onnx",
+      "bytes": 8882165,
+      "sha256": "cce23c7b2e5d4f330932738fb67ba518e04b0d99ccdd1cccd22a7da4e01f2971",
+      "activeForCutout": true
+    },
+    {
+      "path": "/tmp/boulder-model-cache/prompt_encoder_mask_decoder_quantized.onnx",
+      "bytes": 4903810,
+      "sha256": "cb90b279f549d2cab7fd6e20c38522438c65d84bdcca3d2a764cff7d857fdce2",
+      "activeForCutout": true
+    },
+    {
+      "path": "public/models/deeplsd-fields.onnx",
+      "bytes": 34305964,
+      "sha256": "7901f379e74cf9f69301814b804b3d1b345cf6df94f067dffb0e811a6f733eb7",
+      "activeForCutout": false
+    },
+    {
+      "path": "public/models/model_fp16.onnx",
+      "bytes": 49642442,
+      "sha256": "2df6223f206b5164e21f664ace61dabeb9bb6a49b8b5a3e00510b4807d0f5b04",
+      "activeForCutout": false
+    },
+    {
+      "path": "public/models/model_quantized.onnx",
+      "bytes": 27258801,
+      "sha256": "fcf51f1b230362b28690bb9d1809bf0431f29cad20534e3f589bd7285547f20d",
+      "activeForCutout": false
+    },
+    {
+      "path": "public/models/runtime/ort-wasm-simd-threaded.jsep.wasm",
+      "bytes": 21596019,
+      "sha256": "c46655e8a94afc45338d4cb2b840475f88e5012d524509916e505079c00bfa39",
+      "activeForCutout": false
+    },
+    {
+      "path": "public/models/runtime/ort-wasm-simd-threaded.jsep.mjs",
+      "bytes": 44484,
+      "sha256": "08fb86ec433c78bfb032c5d84a68b8e8e5a8d81268fa39e24314179a5767a5b9",
+      "activeForCutout": false
+    }
+  ],
+  "additionalCutoutWeights": 0,
+  "newDependencies": [],
+  "note": "SlimSAM uses the existing Transformers.js runtime. public/models assets belong to the retained optional colorfirst style, not cutout."
+}

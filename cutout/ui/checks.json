@@ -1,0 +1,25 @@
+{
+  "checks": {
+    "realCropSam": true,
+    "persistedSelfContainedAlpha": true,
+    "noAutoRoles": true,
+    "bothViews": true,
+    "photoView": true,
+    "bothExportSizes": true,
+    "originalAngleExport": true,
+    "classicToggle": true,
+    "cachedOffline": true,
+    "cachedRenderNeedsNoModels": true,
+    "manualRoles": true,
+    "invalidatedCache": true
+  },
+  "errors": [],
+  "modelRequests": [
+    "https://cdn.jsdelivr.net/npm/@huggingface/transformers@3.8.1/dist/ort-wasm-simd-threaded.jsep.mjs",
+    "https://cdn.jsdelivr.net/npm/@huggingface/transformers@3.8.1/dist/ort-wasm-simd-threaded.jsep.wasm",
+    "https://cdn.jsdelivr.net/npm/@huggingface/transformers@3.8.1/dist/ort-wasm-simd-threaded.jsep.mjs",
+    "https://cdn.jsdelivr.net/npm/@huggingface/transformers@3.8.1/dist/ort-wasm-simd-threaded.jsep.wasm",
+    "https://cdn.jsdelivr.net/npm/@huggingface/transformers@3.8.1/dist/ort-wasm-simd-threaded.jsep.mjs",
+    "https://cdn.jsdelivr.net/npm/@huggingface/transformers@3.8.1/dist/ort-wasm-simd-threaded.jsep.wasm"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "hardware": {
+    "cpu": "Apple M5 Pro",
+    "ramGiB": 48,
+    "os": "macOS 26.6.1",
+    "browser": "155.0.8059.85",
+    "node": "24.19.0"
+  },
+  "measurements": "serial, one per route, real WASM, verified local model cache",
+  "cutoutStageMs": {
+    "min": 1173,
+    "median": 8055,
+    "max": 25667
+  },
+  "phone": "unmeasured; report uses 2-5x planning estimate",
+  "peakMemoryMeasured": false,
+  "matteAndPngMs": {
+    "min": 14,
+    "median": 95,
+    "max": 536
+  },
+  "cropSamMs": {
+    "min": 1147,
+    "median": 7938,
+    "max": 25519
+  },
+  "totalProcessingMs": {
+    "min": 4874,
+    "median": 11045,
+    "max": 28638
+  },
+  "cropAccepted": 30,
+  "cropAttempted": 158,
+  "pipelineVersion": 3
+}

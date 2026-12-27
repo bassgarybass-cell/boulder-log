@@ -1,0 +1,263 @@
+{
+  "baselineCommit": "c32aa7f",
+  "identicalPixelsAndSelections": true,
+  "correctedGrey": {
+    "faces": 5,
+    "apex": [
+      219.9,
+      989.2
+    ],
+    "maxEndpointErrorPx": 6.312685640834661,
+    "errors": [
+      6.312685640834661,
+      4.561797891182838,
+      4.365775990588636,
+      4.177319714840998,
+      3.801315561749597
+    ]
+  },
+  "correctedYellowNonSupportGeometryExactlyEqualToRound3": true,
+  "oldAssertionFailure": "five annotated physical faces\n\n4 !== 5\n",
+  "routes": [
+    {
+      "wall": "corrected-yellow",
+      "color": "yellow",
+      "workerMs": 484,
+      "holdsExactlyEqual": true,
+      "silhouettesExactlyEqual": true,
+      "wallLinesExactlyEqual": true,
+      "newApexShapes": 1,
+      "changedFacetShapes": 1
+    },
+    {
+      "wall": "wall-banana",
+      "color": "purple",
+      "workerMs": 579,
+      "holdsExactlyEqual": true,
+      "silhouettesExactlyEqual": true,
+      "wallLinesExactlyEqual": true,
+      "newApexShapes": 0,
+      "changedFacetShapes": 0
+    },
+    {
+      "wall": "wall-banana",
+      "color": "pink",
+      "workerMs": 570,
+      "holdsExactlyEqual": true,
+      "silhouettesExactlyEqual": true,
+      "wallLinesExactlyEqual": true,
+      "newApexShapes": 1,
+      "changedFacetShapes": 1
+    },
+    {
+      "wall": "wall-banana",
+      "color": "green",
+      "workerMs": 582,
+      "holdsExactlyEqual": true,
+      "silhouettesExactlyEqual": true,
+      "wallLinesExactlyEqual": true,
+      "newApexShapes": 1,
+      "changedFacetShapes": 1
+    },
+    {
+      "wall": "wall-banana",
+      "color": "teal",
+      "workerMs": 611,
+      "holdsExactlyEqual": true,
+      "silhouettesExactlyEqual": true,
+      "wallLinesExactlyEqual": true,
+      "newApexShapes": 0,
+      "changedFacetShapes": 0
+    },
+    {
+      "wall": "wall-banana",
+      "color": "yellow",
+      "workerMs": 579,
+      "holdsExactlyEqual": true,
+      "silhouettesExactlyEqual": true,
+      "wallLinesExactlyEqual": true,
+      "newApexShapes": 0,
+      "changedFacetShapes": 0
+    },
+    {
+      "wall": "wall-banana",
+      "color": "blue",
+      "workerMs": 643,
+      "holdsExactlyEqual": true,
+      "silhouettesExactlyEqual": true,
+      "wallLinesExactlyEqual": true,
+      "newApexShapes": 1,
+      "changedFacetShapes": 1
+    },
+    {
+      "wall": "wall-banana",
+      "color": "red",
+      "workerMs": 531,
+      "holdsExactlyEqual": true,
+      "silhouettesExactlyEqual": true,
+      "wallLinesExactlyEqual": true,
+      "newApexShapes": 1,
+      "changedFacetShapes": 1
+    },
+    {
+      "wall": "wall-banana",
+      "color": "black",
+      "workerMs": 467,
+      "holdsExactlyEqual": true,
+      "silhouettesExactlyEqual": true,
+      "wallLinesExactlyEqual": true,
+      "newApexShapes": 2,
+      "changedFacetShapes": 2
+    },
+    {
+      "wall": "wall-red-blue",
+      "color": "pink",
+      "workerMs": 630,
+      "holdsExactlyEqual": true,
+      "silhouettesExactlyEqual": true,
+      "wallLinesExactlyEqual": true,
+      "newApexShapes": 1,
+      "changedFacetShapes": 1
+    },
+    {
+      "wall": "wall-red-blue",
+      "color": "green",
+      "workerMs": 596,
+      "holdsExactlyEqual": true,
+      "silhouettesExactlyEqual": true,
+      "wallLinesExactlyEqual": true,
+      "newApexShapes": 0,
+      "changedFacetShapes": 0
+    },
+    {
+      "wall": "wall-red-blue",
+      "color": "blue",
+      "workerMs": 749,
+      "holdsExactlyEqual": true,
+      "silhouettesExactlyEqual": true,
+      "wallLinesExactlyEqual": true,
+      "newApexShapes": 2,
+      "changedFacetShapes": 2
+    },
+    {
+      "wall": "wall-red-blue",
+      "color": "black",
+      "workerMs": 698,
+      "holdsExactlyEqual": true,
+      "silhouettesExactlyEqual": true,
+      "wallLinesExactlyEqual": true,
+      "newApexShapes": 2,
+      "changedFacetShapes": 2
+    },
+    {
+      "wall": "wall-red-blue",
+      "color": "red",
+      "workerMs": 638,
+      "holdsExactlyEqual": true,
+      "silhouettesExactlyEqual": true,
+      "wallLinesExactlyEqual": true,
+      "newApexShapes": 0,
+      "changedFacetShapes": 0
+    },
+    {
+      "wall": "wall-red-blue",
+      "color": "teal",
+      "workerMs": 620,
+      "holdsExactlyEqual": true,
+      "silhouettesExactlyEqual": true,
+      "wallLinesExactlyEqual": true,
+      "newApexShapes": 0,
+      "changedFacetShapes": 0
+    },
+    {
+      "wall": "wc-render-1",
+      "color": "teal",
+      "workerMs": 197,
+      "holdsExactlyEqual": true,
+      "silhouettesExactlyEqual": true,
+      "wallLinesExactlyEqual": true,
+      "newApexShapes": 1,
+      "changedFacetShapes": 1
+    },
+    {
+      "wall": "wc-render-1",
+      "color": "purple",
+      "workerMs": 226,
+      "holdsExactlyEqual": true,
+      "silhouettesExactlyEqual": true,
+      "wallLinesExactlyEqual": true,
+      "newApexShapes": 3,
+      "changedFacetShapes": 3
+    },
+    {
+      "wall": "wc-render-2",
+      "color": "pink",
+      "workerMs": 151,
+      "holdsExactlyEqual": true,
+      "silhouettesExactlyEqual": true,
+      "wallLinesExactlyEqual": true,
+      "newApexShapes": 1,
+      "changedFacetShapes": 1
+    },
+    {
+      "wall": "wc-render-2",
+      "color": "black",
+      "workerMs": 113,
+      "holdsExactlyEqual": true,
+      "silhouettesExactlyEqual": true,
+      "wallLinesExactlyEqual": true,
+      "newApexShapes": 1,
+      "changedFacetShapes": 1
+    },
+    {
+      "wall": "wc-render-3",
+      "color": "green",
+      "workerMs": 230,
+      "holdsExactlyEqual": true,
+      "silhouettesExactlyEqual": true,
+      "wallLinesExactlyEqual": true,
+      "newApexShapes": 3,
+      "changedFacetShapes": 3
+    },
+    {
+      "wall": "wc-render-3",
+      "color": "black",
+      "workerMs": 216,
+      "holdsExactlyEqual": true,
+      "silhouettesExactlyEqual": true,
+      "wallLinesExactlyEqual": true,
+      "newApexShapes": 0,
+      "changedFacetShapes": 0
+    },
+    {
+      "wall": "wc-render-3",
+      "color": "grey",
+      "workerMs": 211,
+      "holdsExactlyEqual": true,
+      "silhouettesExactlyEqual": true,
+      "wallLinesExactlyEqual": true,
+      "newApexShapes": 0,
+      "changedFacetShapes": 0
+    },
+    {
+      "wall": "wc-render-4",
+      "color": "red",
+      "workerMs": 129,
+      "holdsExactlyEqual": true,
+      "silhouettesExactlyEqual": true,
+      "wallLinesExactlyEqual": true,
+      "newApexShapes": 0,
+      "changedFacetShapes": 0
+    },
+    {
+      "wall": "yellow-real",
+      "color": "yellow",
+      "workerMs": 308,
+      "holdsExactlyEqual": true,
+      "silhouettesExactlyEqual": true,
+      "wallLinesExactlyEqual": true,
+      "newApexShapes": 1,
+      "changedFacetShapes": 1
+    }
+  ]
+}

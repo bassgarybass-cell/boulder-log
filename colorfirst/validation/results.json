@@ -1,0 +1,76 @@
+{
+  "date": "2026-10-21",
+  "environment": {
+    "cpu": "Apple M5 Pro",
+    "ramGiB": 48,
+    "os": "macOS 26.6.1",
+    "chrome": "155.0.8059.85",
+    "node": "24.19.0"
+  },
+  "tests": [
+    {
+      "command": "node --import tsx --test tests/geo/*.test.ts",
+      "passed": 33,
+      "existing": 24,
+      "new": 9
+    },
+    {
+      "command": "node tests/colorfirst-checks.mjs",
+      "passed": 19
+    },
+    {
+      "command": "node --import tsx tests/colorfirst-regression.ts",
+      "passed": 19,
+      "baselineCommit": "35065fa"
+    },
+    {
+      "command": "BASE=http://127.0.0.1:4188 OUT=colorfirst/validation/yellow-ui node tests/e2e-yellow.mjs",
+      "passed": 20
+    },
+    {
+      "command": "BASE=http://127.0.0.1:4188 OUT=colorfirst/validation/structure-ui node tests/e2e-structure.mjs",
+      "passed": 5
+    },
+    {
+      "command": "BASE=http://127.0.0.1:4188 node tests/colorfirst-ui.mjs",
+      "passed": 9
+    },
+    {
+      "command": "npm run build",
+      "exitCode": 0
+    },
+    {
+      "command": "npm run lint",
+      "exitCode": 0,
+      "existingWarnings": 23
+    },
+    {
+      "command": "FORM_BACKEND=wasm BOULDER_WALL=wc-render-4 OUT=colorfirst/wasm BASE=http://127.0.0.1:4187 node tests/colorfirst-batch.mjs",
+      "realBackend": "wasm",
+      "passed": 1
+    }
+  ],
+  "batch": {
+    "command": "BASE=http://127.0.0.1:4187 node tests/colorfirst-batch.mjs",
+    "routes": 19,
+    "serial": true,
+    "slimSamPrimed": false,
+    "depthLinesServedLocally": true,
+    "downloadTimeSeparated": false,
+    "phoneMeasured": false
+  },
+  "review": {
+    "same": 6,
+    "worse": 7,
+    "better": 6
+  },
+  "skipped": [
+    "Historical broad v2 and round3 runners include images outside the six allowed frontal fixtures."
+  ],
+  "knownLimits": [
+    "Phone <1.5s unproven and full desktop route stages exceed target",
+    "Seven of nineteen entries look worse; original style remains default",
+    "No photographic depth split or edge-recovery success in this batch",
+    "Wall/floor and complete support reconstruction remain incomplete"
+  ]
+}

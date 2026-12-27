@@ -1,0 +1,139 @@
+{
+  "baselineCommit": "35065fa",
+  "identicalPixelsAndSelections": true,
+  "results": [
+    {
+      "wall": "yellow-real",
+      "color": "yellow",
+      "baselineUnchanged": true,
+      "matteAndPngReplayMatches": true,
+      "rendererUnchanged": true
+    },
+    {
+      "wall": "yellow-real",
+      "color": "green",
+      "baselineUnchanged": true,
+      "matteAndPngReplayMatches": true,
+      "rendererUnchanged": true
+    },
+    {
+      "wall": "yellow-real",
+      "color": "teal",
+      "baselineUnchanged": true,
+      "matteAndPngReplayMatches": true,
+      "rendererUnchanged": true
+    },
+    {
+      "wall": "yellow-real",
+      "color": "pink",
+      "baselineUnchanged": true,
+      "matteAndPngReplayMatches": true,
+      "rendererUnchanged": true
+    },
+    {
+      "wall": "yellow-real",
+      "color": "grey",
+      "baselineUnchanged": true,
+      "matteAndPngReplayMatches": true,
+      "rendererUnchanged": true
+    },
+    {
+      "wall": "wall-red-blue",
+      "color": "pink",
+      "baselineUnchanged": true,
+      "matteAndPngReplayMatches": true,
+      "rendererUnchanged": true
+    },
+    {
+      "wall": "wall-red-blue",
+      "color": "green",
+      "baselineUnchanged": true,
+      "matteAndPngReplayMatches": true,
+      "rendererUnchanged": true
+    },
+    {
+      "wall": "wall-red-blue",
+      "color": "blue",
+      "baselineUnchanged": true,
+      "matteAndPngReplayMatches": true,
+      "rendererUnchanged": true
+    },
+    {
+      "wall": "wall-red-blue",
+      "color": "black",
+      "baselineUnchanged": true,
+      "matteAndPngReplayMatches": true,
+      "rendererUnchanged": true
+    },
+    {
+      "wall": "wall-red-blue",
+      "color": "red",
+      "baselineUnchanged": true,
+      "matteAndPngReplayMatches": true,
+      "rendererUnchanged": true
+    },
+    {
+      "wall": "wall-red-blue",
+      "color": "teal",
+      "baselineUnchanged": true,
+      "matteAndPngReplayMatches": true,
+      "rendererUnchanged": true
+    },
+    {
+      "wall": "wc-render-1",
+      "color": "teal",
+      "baselineUnchanged": true,
+      "matteAndPngReplayMatches": true,
+      "rendererUnchanged": true
+    },
+    {
+      "wall": "wc-render-1",
+      "color": "purple",
+      "baselineUnchanged": true,
+      "matteAndPngReplayMatches": true,
+      "rendererUnchanged": true
+    },
+    {
+      "wall": "wc-render-2",
+      "color": "pink",
+      "baselineUnchanged": true,
+      "matteAndPngReplayMatches": true,
+      "rendererUnchanged": true
+    },
+    {
+      "wall": "wc-render-2",
+      "color": "black",
+      "baselineUnchanged": true,
+      "matteAndPngReplayMatches": true,
+      "rendererUnchanged": true
+    },
+    {
+      "wall": "wc-render-3",
+      "color": "green",
+      "baselineUnchanged": true,
+      "matteAndPngReplayMatches": true,
+      "rendererUnchanged": true
+    },
+    {
+      "wall": "wc-render-3",
+      "color": "black",
+      "baselineUnchanged": true,
+      "matteAndPngReplayMatches": true,
+      "rendererUnchanged": true
+    },
+    {
+      "wall": "wc-render-3",
+      "color": "grey",
+      "baselineUnchanged": true,
+      "matteAndPngReplayMatches": true,
+      "rendererUnchanged": true
+    },
+    {
+      "wall": "wc-render-4",
+      "color": "red",
+      "baselineUnchanged": true,
+      "matteAndPngReplayMatches": true,
+      "rendererUnchanged": true
+    }
+  ]
+}

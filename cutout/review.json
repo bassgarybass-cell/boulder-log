@@ -1,0 +1,121 @@
+{
+  "reviewer": "Codex visual review; not blind or independent",
+  "basis": "Overall card fidelity, inventory, silhouette, surface form and charcoal readability; not a measured segmentation accuracy score.",
+  "routes": [
+    {
+      "wall": "yellow-real",
+      "color": "yellow",
+      "verdict": "better",
+      "note": "Real inset faces, four separately detected knobs, and the worn top-mounted feature on the right volume remain visible. Five-face grey support and real bolts are retained. Texture, stickers and mild edge roughness remain."
+    },
+    {
+      "wall": "yellow-real",
+      "color": "green",
+      "verdict": "worse",
+      "note": "Clipped green route remains incomplete; a tiny inherited selection is nearly white in the photo and the shaded green holds lose readability. Neutral support is more photographic but does not fix ownership."
+    },
+    {
+      "wall": "yellow-real",
+      "color": "teal",
+      "verdict": "better",
+      "note": "Rounded bodies replace false planar geometry. Real sunlight transition survives; the long body's boundary still has a notch and visible roughness."
+    },
+    {
+      "wall": "yellow-real",
+      "color": "pink",
+      "verdict": "same",
+      "note": "The original pale surface and bolt are preserved, but the enlarged cropped hold is softer and less clean than the strong vector baseline."
+    },
+    {
+      "wall": "yellow-real",
+      "color": "grey",
+      "verdict": "worse",
+      "note": "Neutral selection remains only a partial support. Rough boundary, residual green fringe around an excluded hold and photographed wall-like texture are more distracting at this magnification."
+    },
+    {
+      "wall": "wall-red-blue",
+      "color": "pink",
+      "verdict": "same",
+      "note": "Real supporting facets and pink holds read correctly, but black volumes are very dark on charcoal and chalk/logos remain. More faithful surface form offsets lower graphic clarity."
+    },
+    {
+      "wall": "wall-red-blue",
+      "color": "green",
+      "verdict": "better",
+      "note": "The right cluster separates visually into two photographed holds; left clipped shells retain their real forms instead of invented flat faces. Ownership/cropping is unchanged."
+    },
+    {
+      "wall": "wall-red-blue",
+      "color": "blue",
+      "verdict": "better",
+      "note": "Blue pockets and rounded bodies retain actual depth instead of false apex/pocket fits. Red supporting volumes retain their photographed colour; small occluded blue pieces are still incomplete."
+    },
+    {
+      "wall": "wall-red-blue",
+      "color": "black",
+      "verdict": "worse",
+      "note": "Dark shells nearly disappear on charcoal; neutral/shadow fragments remain incomplete and ragged. A dark blue-looking fragment inherited from the black selection exposes unresolved colour ownership."
+    },
+    {
+      "wall": "wall-red-blue",
+      "color": "red",
+      "verdict": "better",
+      "note": "Removes the broad convex bridge across real empty space and keeps the complex red folds, pockets and facets. Touching bodies are not all independent instances and chalk/logos remain."
+    },
+    {
+      "wall": "wall-red-blue",
+      "color": "teal",
+      "verdict": "same",
+      "note": "Real rounded form and shading improve on the false faceted polygon, but the crop-refined rim has conspicuous bites and roughness. The 15% boundary-complexity guard does not reject this failure; overall the tradeoff is inconclusive."
+    },
+    {
+      "wall": "wc-render-1",
+      "color": "teal",
+      "verdict": "better",
+      "note": "Upper curved holds no longer acquire a false polygonal pocket; lower cluster and teal holds on purple supports retain their real form. Support colour is explicitly preserved."
+    },
+    {
+      "wall": "wc-render-1",
+      "color": "purple",
+      "verdict": "better",
+      "note": "Original concavities, real folds and bolt holes replace invented face divisions. Other-colour mounted holds are cut away, leaving transparent occlusion holes rather than fabricated purple material."
+    },
+    {
+      "wall": "wc-render-2",
+      "color": "pink",
+      "verdict": "same",
+      "note": "Real pink disk and tiny holds survive; curved supporting black bodies improve in shape but lose charcoal contrast. The flat pink source has little recoverable shading."
+    },
+    {
+      "wall": "wc-render-2",
+      "color": "black",
+      "verdict": "same",
+      "note": "Actual curved silhouettes replace an incorrect apex, but dark photographic material and remaining chalk make the charcoal card less legible. No inventory improvement."
+    },
+    {
+      "wall": "wc-render-3",
+      "color": "green",
+      "verdict": "same",
+      "note": "Actual support faces and green holds are visible, but inherited fragmented/missing lower supports, uneven lighting and rough boundaries prevent a clear overall gain."
+    },
+    {
+      "wall": "wc-render-3",
+      "color": "black",
+      "verdict": "worse",
+      "note": "Inherited neutral/shadow selections turn into soft brownish fragments. They are not a confirmed separate black route, and source texture cannot correct that classification."
+    },
+    {
+      "wall": "wc-render-3",
+      "color": "grey",
+      "verdict": "worse",
+      "note": "Neutral bodies remain fragmented; cut-away coloured holds leave occlusion holes and ragged boundaries. Cleaner vector facets were easier to read."
+    },
+    {
+      "wall": "wc-render-4",
+      "color": "red",
+      "verdict": "better",
+      "note": "Real ring/recess geometry, source highlights and curved forms replace solid red polygons. The upper grey support is still missing. The large upper opening is recovered while smaller neutral central disks remain ambiguous."
+    }
+  ],
+  "pipelineVersion": 3
+}

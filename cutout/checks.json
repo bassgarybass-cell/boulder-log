@@ -1,0 +1,120 @@
+{
+  "routes": 19,
+  "results": [
+    {
+      "wall": "yellow-real",
+      "color": "yellow",
+      "layers": 15,
+      "pass": true
+    },
+    {
+      "wall": "yellow-real",
+      "color": "green",
+      "layers": 5,
+      "pass": true
+    },
+    {
+      "wall": "yellow-real",
+      "color": "teal",
+      "layers": 2,
+      "pass": true
+    },
+    {
+      "wall": "yellow-real",
+      "color": "pink",
+      "layers": 1,
+      "pass": true
+    },
+    {
+      "wall": "yellow-real",
+      "color": "grey",
+      "layers": 1,
+      "pass": true
+    },
+    {
+      "wall": "wall-red-blue",
+      "color": "pink",
+      "layers": 14,
+      "pass": true
+    },
+    {
+      "wall": "wall-red-blue",
+      "color": "green",
+      "layers": 5,
+      "pass": true
+    },
+    {
+      "wall": "wall-red-blue",
+      "color": "blue",
+      "layers": 14,
+      "pass": true
+    },
+    {
+      "wall": "wall-red-blue",
+      "color": "black",
+      "layers": 14,
+      "pass": true
+    },
+    {
+      "wall": "wall-red-blue",
+      "color": "red",
+      "layers": 7,
+      "pass": true
+    },
+    {
+      "wall": "wall-red-blue",
+      "color": "teal",
+      "layers": 3,
+      "pass": true
+    },
+    {
+      "wall": "wc-render-1",
+      "color": "teal",
+      "layers": 14,
+      "pass": true
+    },
+    {
+      "wall": "wc-render-1",
+      "color": "purple",
+      "layers": 7,
+      "pass": true
+    },
+    {
+      "wall": "wc-render-2",
+      "color": "pink",
+      "layers": 6,
+      "pass": true
+    },
+    {
+      "wall": "wc-render-2",
+      "color": "black",
+      "layers": 5,
+      "pass": true
+    },
+    {
+      "wall": "wc-render-3",
+      "color": "green",
+      "layers": 24,
+      "pass": true
+    },
+    {
+      "wall": "wc-render-3",
+      "color": "black",
+      "layers": 3,
+      "pass": true
+    },
+    {
+      "wall": "wc-render-3",
+      "color": "grey",
+      "layers": 9,
+      "pass": true
+    },
+    {
+      "wall": "wc-render-4",
+      "color": "red",
+      "layers": 9,
+      "pass": true
+    }
+  ],
+  "accuracyMeasured": false
+}

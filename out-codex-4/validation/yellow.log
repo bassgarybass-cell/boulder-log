@@ -1,0 +1,249 @@
+Verified warm SlimSAM cache: revision 5850ab45f587c112167512ffef949107115e26a0
+✔ route selection is automatic without manual hold taps
+✔ no start/top assigned automatically
+✔ meta: title prefilled with colour name (editable)
+✔ route geometry built at save
+✔ supporting volume found for the holds on the grey triangle
+✔ t-nut lattice found
+✔ saved geometry available for regression capture
+✔ two distinct six-sided yellow volumes
+✔ both volumes have fitted inset faces and bevels
+✔ four yellow holds recovered on the volumes
+✔ both photographed yellow holds on the grey support
+✔ each yellow volume carries two knobs
+✔ all six small wall holds remain separate
+✔ exactly twelve real yellow holds, with no duplicates
+✔ grey support has five faces matching the user annotation
+bench {
+  decodeMs: 1,
+  pixelsMs: 6,
+  computeMainMs: 369,
+  workerPathMs: 428,
+  workerComputeMs: 421,
+  shapes: 15,
+  holds: 8,
+  supports: 1,
+  dots: 455,
+  lattice: true,
+  img: [ 1165, 1490 ]
+} 4x {
+  decodeMs: 2,
+  pixelsMs: 25,
+  computeMainMs: 1355,
+  workerPathMs: 501,
+  workerComputeMs: 472,
+  shapes: 15,
+  holds: 8,
+  supports: 1,
+  dots: 455,
+  lattice: true,
+  img: [ 1165, 1490 ]
+}
+✔ wall structure view is available after correction
+✔ auto background for yellow = charcoal
+✔ structural share exports with current style
+✔ structural export contains new pixels rather than the previous route card
+✔ edit keeps saved holds
+{
+ "timings": {
+  "correctionToPaletteMs": 837,
+  "saveToDetailGeoMs": 1824,
+  "saveGeo": {
+   "saveGeo": [
+    1507
+   ],
+   "supports": [
+    999,
+    1701
+   ],
+   "worker": [
+    484
+   ],
+   "total": [
+    492
+   ]
+  },
+  "bench": {
+   "decodeMs": 1,
+   "pixelsMs": 6,
+   "computeMainMs": 369,
+   "workerPathMs": 428,
+   "workerComputeMs": 421,
+   "shapes": 15,
+   "holds": 8,
+   "supports": 1,
+   "dots": 455,
+   "lattice": true,
+   "img": [
+    1165,
+    1490
+   ]
+  },
+  "bench4x": {
+   "decodeMs": 2,
+   "pixelsMs": 25,
+   "computeMainMs": 1355,
+   "workerPathMs": 501,
+   "workerComputeMs": 472,
+   "shapes": 15,
+   "holds": 8,
+   "supports": 1,
+   "dots": 455,
+   "lattice": true,
+   "img": [
+    1165,
+    1490
+   ]
+  },
+  "firstShareMs": 1300,
+  "shareGeoMs": [
+   1035,
+   1031,
+   1029,
+   1032,
+   1030,
+   207,
+   312,
+   33,
+   1026
+  ],
+  "sharePhotoMs": [
+   1027,
+   1047
+  ]
+ },
+ "checks": {
+  "route selection is automatic without manual hold taps": true,
+  "no start/top assigned automatically": true,
+  "meta: title prefilled with colour name (editable)": true,
+  "route geometry built at save": true,
+  "supporting volume found for the holds on the grey triangle": true,
+  "t-nut lattice found": true,
+  "saved geometry available for regression capture": true,
+  "two distinct six-sided yellow volumes": true,
+  "both volumes have fitted inset faces and bevels": true,
+  "four yellow holds recovered on the volumes": true,
+  "both photographed yellow holds on the grey support": true,
+  "each yellow volume carries two knobs": true,
+  "all six small wall holds remain separate": true,
+  "exactly twelve real yellow holds, with no duplicates": true,
+  "grey support has five faces matching the user annotation": true,
+  "wall structure view is available after correction": true,
+  "auto background for yellow = charcoal": true,
+  "structural share exports with current style": true,
+  "structural export contains new pixels rather than the previous route card": true,
+  "edit keeps saved holds": true
+ },
+ "notes": {
+  "browser": {
+   "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 Mobile/15E148 Safari/604.1",
+   "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M5 Pro, Unspecified Version)"
+  },
+  "palette": [
+   "yellow:7+1vol",
+   "green:4",
+   "teal:1+1vol",
+   "pink:1"
+  ],
+  "selectedWithVol": 8,
+  "holdsBeforeSave": 8,
+  "lastGeo": {
+   "ms": 484,
+   "shapes": 15,
+   "dots": 455,
+   "lattice": true,
+   "supports": 1
+  },
+  "holdInventory": {
+   "wall": 6,
+   "greySupport": 2,
+   "volumeKnobs": 4
+  },
+  "greyRidges": {
+   "faces": 5,
+   "apex": [
+    219.9,
+    989.2
+   ],
+   "maxEndpointErrorPx": 6.312685640834661,
+   "errors": [
+    6.312685640834661,
+    4.561797891182838,
+    4.365775990588636,
+    4.177319714840998,
+    3.801315561749597
+   ]
+  },
+  "volumeGeometry": [
+   {
+    "id": "b54-fbd2",
+    "outline": [
+     [
+      612.327380952381,
+      1162.1869047619048
+     ],
+     [
+      696.5297619047619,
+      1030.525
+     ],
+     [
+      828.1916666666666,
+      1024.4011904761905
+     ],
+     [
+      915.4559523809523,
+      1120.8511904761904
+     ],
+     [
+      869.5273809523809,
+      1290.7869047619047
+     ],
+     [
+      681.2202380952381,
+      1316.8130952380952
+     ]
+    ],
+    "facets": 13,
+    "confidence": 5.095337055997677
+   },
+   {
+    "id": "b54-fbd2:1",
+    "outline": [
+     [
+      303.075,
+      1070.3297619047619
+     ],
+     [
+      422.48928571428564,
+      935.6059523809524
+     ],
+     [
+      572.522619047619,
+      958.5702380952381
+     ],
+     [
+      646.0083333333333,
+      1096.3559523809524
+     ],
+     [
+      522.0011904761905,
+      1260.1678571428572
+     ],
+     [
+      349.00357142857143,
+      1241.7964285714286
+     ]
+    ],
+    "facets": 13,
+    "confidence": 5.967629430042506
+   }
+  ],
+  "editHolds": 8,
+  "roles": {
+   "top": 1,
+   "route": 6,
+   "start": 1
+  }
+ },
+ "console": []
+}
