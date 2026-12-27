@@ -1,0 +1,14 @@
+{
+  "repo": "cvg/DeepLSD",
+  "url": "https://github.com/cvg/DeepLSD",
+  "branch": "main",
+  "license": {
+    "key": "mit",
+    "name": "MIT License",
+    "spdx_id": "MIT",
+    "url": "https://api.github.com/licenses/mit",
+    "node_id": "MDc6TGljZW5zZTEz"
+  },
+  "pushed_at": "2026-09-06T14:24:19Z",
+  "commit": "f7d9d6258c0cd25d4f6eea882853565403d289be"
+}

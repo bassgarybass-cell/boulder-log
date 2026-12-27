@@ -1,0 +1,18 @@
+{
+  "image": "wc-render-1",
+  "geometry": "classical fan",
+  "masks": "slimsam",
+  "assisted": true,
+  "objects": [
+    {
+      "kind": "uncertain",
+      "reason": "too few interior lines"
+    },
+    {
+      "kind": "uncertain",
+      "reason": "silhouette not a small polygon"
+    }
+  ],
+  "lines": [],
+  "warning": "Restricted common-junction hypothesis; no annotation or target face count read."
+}

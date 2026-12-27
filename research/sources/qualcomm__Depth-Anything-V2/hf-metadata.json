@@ -1,0 +1,58 @@
+{
+  "_id": "675b53eae358f6a3466d4a67",
+  "id": "qualcomm/Depth-Anything-V2",
+  "private": false,
+  "pipeline_tag": "depth-estimation",
+  "library_name": "pytorch",
+  "tags": [
+    "pytorch",
+    "android",
+    "depth-estimation",
+    "arxiv:2406.09414",
+    "license:mit",
+    "region:us"
+  ],
+  "downloads": 236,
+  "likes": 12,
+  "modelId": "qualcomm/Depth-Anything-V2",
+  "author": "qualcomm",
+  "sha": "994b468760ed7a87f281b26f94e617468915ddfc",
+  "lastModified": "2026-10-07T00:17:44.000Z",
+  "gated": false,
+  "disabled": false,
+  "model-index": null,
+  "config": {},
+  "cardData": {
+    "library_name": "pytorch",
+    "license": "mit",
+    "tags": [
+      "android"
+    ],
+    "pipeline_tag": "depth-estimation"
+  },
+  "siblings": [
+    {
+      "rfilename": ".gitattributes",
+      "blobId": "882d079739c835d03e2c58f1a0f31b6826d1dcb3",
+      "size": 1763
+    },
+    {
+      "rfilename": "LICENSE",
+      "blobId": "51882296e393c881d320813200bf39ecaa1c5939",
+      "size": 121
+    },
+    {
+      "rfilename": "README.md",
+      "blobId": "99518f7ae4b8a43749a35669b937e8cbb88a3720",
+      "size": 11381
+    },
+    {
+      "rfilename": "release_assets.json",
+      "blobId": "f19dc889edfce4994d938517190823424d1b39b8",
+      "size": 2053
+    }
+  ],
+  "spaces": [],
+  "createdAt": "2024-12-12T21:21:46.000Z",
+  "usedStorage": 5817193669
+}

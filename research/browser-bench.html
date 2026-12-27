@@ -1,0 +1,36 @@
+<!doctype html><meta charset="utf-8">
+<title>Local geometry benchmark</title>
+<style>body{background:#181a20;color:#eee;font:16px system-ui;padding:25px}pre{white-space:pre-wrap}</style>
+<h1>Depth Anything V2 Small — local browser measurement</h1>
+<p>Desktop measurement only; no physical phone claim.</p><pre id="log"></pre>
+<script type="module">
+import { pipeline, env, RawImage } from "/node_modules/@huggingface/transformers/dist/transformers.min.js";
+env.allowRemoteModels = false;
+env.allowLocalModels = true;
+env.localModelPath = "/research/models/browser/";
+env.backends.onnx.wasm.wasmPaths = "/node_modules/@huggingface/transformers/dist/";
+env.backends.onnx.wasm.numThreads = 4;
+window.ready = true;
+window.runBench = async (device, dtype) => {
+  const adapter = await navigator.gpu?.requestAdapter();
+  const info = adapter?.info;
+  const result = {device,dtype,userAgent:navigator.userAgent,isolated:crossOriginIsolated,
+    adapter:info ? {vendor:info.vendor,architecture:info.architecture,description:info.description} : null,runs:[]};
+  let t = performance.now();
+  const estimator = await pipeline("depth-estimation","onnx-community/depth-anything-v2-small",{device,dtype});
+  result.localLoadMs = performance.now()-t;
+  for(const name of ["yellow-real","wall-banana","wall-red-blue","wc-render-1","wc-render-2","wc-render-3","wc-render-4","yellow-detail"]){
+    const im = await RawImage.read(`/research/methods/input/${name}.png`);
+    t = performance.now();
+    const out = await estimator(im);
+    const ms = performance.now()-t;
+    const canvas = document.createElement("canvas");
+    canvas.width=out.depth.width;canvas.height=out.depth.height;
+    canvas.getContext("2d").drawImage(out.depth.toCanvas(),0,0);
+    result.runs.push({name,ms,width:out.depth.width,height:out.depth.height,png:canvas.toDataURL()});
+    document.querySelector("#log").textContent += `${device} ${dtype} ${name}: ${ms.toFixed(1)} ms\n`;
+  }
+  await estimator.dispose();
+  return result;
+};
+</script>

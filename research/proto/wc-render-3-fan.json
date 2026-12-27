@@ -1,0 +1,56 @@
+{
+  "image": "wc-render-3",
+  "geometry": "classical fan",
+  "masks": "slimsam",
+  "assisted": true,
+  "objects": [
+    {
+      "kind": "uncertain",
+      "hypothesis": "single interior junction",
+      "accepted": false,
+      "outline": [
+        [
+          325.0,
+          429.0
+        ],
+        [
+          384.0,
+          524.0
+        ],
+        [
+          385.0,
+          552.0
+        ],
+        [
+          358.0,
+          571.0
+        ],
+        [
+          258.0,
+          574.0
+        ],
+        [
+          190.0,
+          506.0
+        ]
+      ],
+      "junction": [
+        296.1692810058594,
+        542.068115234375
+      ],
+      "supported_rays": 2,
+      "ray_coverage": [
+        0,
+        1.0,
+        0,
+        0,
+        0,
+        0.7332362487619959
+      ],
+      "score": 5.733236248761996,
+      "face_count": 0
+    }
+  ],
+  "lines": [],
+  "warning": "Restricted common-junction hypothesis; no annotation or target face count read."
+}

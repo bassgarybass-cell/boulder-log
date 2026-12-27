@@ -1,0 +1,114 @@
+{
+  "image": "yellow-real",
+  "assisted": true,
+  "source": "Explicit transcription of supplied red user annotation; used only in assisted renderer, never in automatic inference.",
+  "face_count": 5,
+  "faces": [
+    {
+      "polygon": [
+        [
+          104,
+          434
+        ],
+        [
+          45,
+          448
+        ],
+        [
+          68,
+          494
+        ],
+        [
+          104,
+          434
+        ]
+      ],
+      "source": "explicit user correction"
+    },
+    {
+      "polygon": [
+        [
+          128,
+          482
+        ],
+        [
+          104,
+          434
+        ],
+        [
+          68,
+          494
+        ],
+        [
+          128,
+          482
+        ]
+      ],
+      "source": "explicit user correction"
+    },
+    {
+      "polygon": [
+        [
+          89,
+          519
+        ],
+        [
+          128,
+          482
+        ],
+        [
+          68,
+          494
+        ],
+        [
+          89,
+          519
+        ]
+      ],
+      "source": "explicit user correction"
+    },
+    {
+      "polygon": [
+        [
+          47,
+          504
+        ],
+        [
+          89,
+          519
+        ],
+        [
+          68,
+          494
+        ],
+        [
+          47,
+          504
+        ]
+      ],
+      "source": "explicit user correction"
+    },
+    {
+      "polygon": [
+        [
+          45,
+          448
+        ],
+        [
+          47,
+          504
+        ],
+        [
+          68,
+          494
+        ],
+        [
+          45,
+          448
+        ]
+      ],
+      "source": "explicit user correction"
+    }
+  ],
+  "warning": "Annotation-assisted rendering, not inferred geometry or an accuracy score."
+}

@@ -1,0 +1,215 @@
+{
+  "_id": "665efd9b720305ae7186001e",
+  "id": "Stable-X/stable-normal-v0-1",
+  "private": false,
+  "library_name": "diffusers",
+  "tags": [
+    "diffusers",
+    "license:apache-2.0",
+    "diffusers:StableNormalPipeline",
+    "region:us"
+  ],
+  "downloads": 15562,
+  "likes": 8,
+  "modelId": "Stable-X/stable-normal-v0-1",
+  "author": "Stable-X",
+  "sha": "4362d11c636ef42ed117dd76984c7f2d83e6abd9",
+  "lastModified": "2024-06-12T11:08:40.000Z",
+  "gated": false,
+  "disabled": false,
+  "model-index": null,
+  "config": {
+    "diffusers": {
+      "_class_name": "StableNormalPipeline"
+    }
+  },
+  "cardData": {
+    "license": "apache-2.0",
+    "library_name": "diffusers"
+  },
+  "siblings": [
+    {
+      "rfilename": ".gitattributes",
+      "blobId": "f6b1f326ca4ab7cf0c8798856f8fe0020ff82d58",
+      "size": 1561
+    },
+    {
+      "rfilename": "README.md",
+      "blobId": "d4626337514b81e542ced49f3bc67295c40e6ad5",
+      "size": 56
+    },
+    {
+      "rfilename": "controlnet/config.json",
+      "blobId": "361d09b0eeb74166ac372cb11e058c80bf253f20",
+      "size": 1355
+    },
+    {
+      "rfilename": "controlnet/controlnetvae.py",
+      "blobId": "cc1c5200556abbd7a030fe0e76060643095c6748",
+      "size": 11660
+    },
+    {
+      "rfilename": "controlnet/diffusion_pytorch_model.bin",
+      "blobId": "ef0e92f050674b1da244605ca202a3f40717a6fe",
+      "size": 1457051786,
+      "lfs": {
+        "sha256": "ac4ca1eab421c7b80e8b80bd37f29b56116aecb63712ed68d469b7620c4ba14d",
+        "size": 1457051786,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "controlnet/diffusion_pytorch_model.fp16.safetensors",
+      "blobId": "0dc0d7cf5dad7df82b4b2fa7cad956bc19bef19b",
+      "size": 728496840,
+      "lfs": {
+        "sha256": "ac412aa024ffbb0b1cbba7e935cbf8cd0eec59dc7f80ed6f1dfacebe669fb19d",
+        "size": 728496840,
+        "pointerSize": 134
+      }
+    },
+    {
+      "rfilename": "dino_controlnet/config.json",
+      "blobId": "8f092b64f8aa42435b7c04ba675b4ec8ca5d8c92",
+      "size": 1555
+    },
+    {
+      "rfilename": "dino_controlnet/diffusion_pytorch_model.bin",
+      "blobId": "ad8a18cf746523e77268c20361a7a378e2558795",
+      "size": 1499469162,
+      "lfs": {
+        "sha256": "a9ef3dca5d6264c8dad5c0adff5100649dddfe3f39d2829743dc4397efc20668",
+        "size": 1499469162,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "dino_controlnet/diffusion_pytorch_model.fp16.safetensors",
+      "blobId": "7d252d78fdd950e7348adfad2d0b58dd98f19d88",
+      "size": 749704376,
+      "lfs": {
+        "sha256": "97a89293403c71b33376a941b98fdb8be5c3cb42ad3b6ce0f34c0fb74a3b0a42",
+        "size": 749704376,
+        "pointerSize": 134
+      }
+    },
+    {
+      "rfilename": "dino_controlnet/dino_controlnetvae.py",
+      "blobId": "c8cce543d4649035e54b6c336c4d50e39a46e983",
+      "size": 16778
+    },
+    {
+      "rfilename": "model_index.json",
+      "blobId": "39592e42387cd8a46789e2b539e58b93950b154e",
+      "size": 695
+    },
+    {
+      "rfilename": "scheduler/scheduler_config.json",
+      "blobId": "7ab7beb1bbfbf5d8eb0814b5fc8e5aac528c7179",
+      "size": 505
+    },
+    {
+      "rfilename": "text_encoder/config.json",
+      "blobId": "6e040e3d7f36e8c7c5048e7faeb9adfc757fffac",
+      "size": 617
+    },
+    {
+      "rfilename": "text_encoder/model.fp16.safetensors",
+      "blobId": "a55e85a6b511d04d31fbcc67af976a8b0adf8030",
+      "size": 680820392,
+      "lfs": {
+        "sha256": "bc1827c465450322616f06dea41596eac7d493f4e95904dcb51f0fc745c4e13f",
+        "size": 680820392,
+        "pointerSize": 134
+      }
+    },
+    {
+      "rfilename": "text_encoder/pytorch_model.bin",
+      "blobId": "e1bb0785e0c276265185732f5c0d7b7c4c621616",
+      "size": 1361674202,
+      "lfs": {
+        "sha256": "a0c8295cf55d93f69f78b72d14d780579bdeca29680dc2ba95b649bb802dd967",
+        "size": 1361674202,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "tokenizer/merges.txt",
+      "blobId": "76e821f1b6f0a9709293c3b6b51ed90980b3166b",
+      "size": 524619
+    },
+    {
+      "rfilename": "tokenizer/special_tokens_map.json",
+      "blobId": "eaf8780e3c90b1af01a8574bf8596a9acebe6858",
+      "size": 574
+    },
+    {
+      "rfilename": "tokenizer/tokenizer_config.json",
+      "blobId": "bd2abe19377557ff5771584921f9b65fa041fef0",
+      "size": 855
+    },
+    {
+      "rfilename": "tokenizer/vocab.json",
+      "blobId": "469be27c5c010538f845f518c4f5e8574c78f7c8",
+      "size": 1059962
+    },
+    {
+      "rfilename": "unet/config.json",
+      "blobId": "261ee67f9ffd7668bcde02c18a7b5481e1c8edc3",
+      "size": 1866
+    },
+    {
+      "rfilename": "unet/diffusion_pytorch_model.bin",
+      "blobId": "5eb018f12e967782dfd15afc193fd420d8977a8d",
+      "size": 3463925558,
+      "lfs": {
+        "sha256": "9f2ece8e991c8bee90c452b92c348aec4ff99a4b24b80ed226809ac114707c3e",
+        "size": 3463925558,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "unet/diffusion_pytorch_model.fp16.safetensors",
+      "blobId": "c6519cb1dea68023931a5b75f0c81001a8f27b53",
+      "size": 1731904736,
+      "lfs": {
+        "sha256": "6138d8250972d1e5b8a13ea8490bba91400ed13c765f41ba07bd639f496a9787",
+        "size": 1731904736,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "vae/config.json",
+      "blobId": "12554bdafbe287bd47d806e121bc239ba8e4822c",
+      "size": 701
+    },
+    {
+      "rfilename": "vae/diffusion_pytorch_model.bin",
+      "blobId": "b077c644e15b0ac38a4c79bd4089d7d20077fefe",
+      "size": 334712578,
+      "lfs": {
+        "sha256": "66d3d118c9806bd5dfc3da5c75f95e71dc57510fd7a3d34b7e8f510fcba3243e",
+        "size": 334712578,
+        "pointerSize": 134
+      }
+    },
+    {
+      "rfilename": "vae/diffusion_pytorch_model.fp16.safetensors",
+      "blobId": "9a75e3c8e7cf4387be816cdebb751fbd5fc4e1e2",
+      "size": 167335342,
+      "lfs": {
+        "sha256": "3e4c08995484ee61270175e9e7a072b66a6e4eeb5f0c266667fe1f45b90daf9a",
+        "size": 167335342,
+        "pointerSize": 134
+      }
+    }
+  ],
+  "spaces": [
+    "Stable-X/StableNormal",
+    "Stable-X/StableNormal_turbo",
+    "simon123905/StableNormal",
+    "slempens/StableNormal_turbo"
+  ],
+  "createdAt": "2024-06-04T11:42:19.000Z",
+  "usedStorage": 12175094972
+}

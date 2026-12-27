@@ -1,0 +1,9 @@
+{
+  "required_fixtures": 7,
+  "additional_detail_crops": 1,
+  "method_panels_per_image": 23,
+  "verified_png_files": 362,
+  "automated_invariant_tests": "....\n----------------------------------------------------------------------\nRan 4 tests in 0.009s\n\nOK",
+  "manual_visual_review": "All eight contact sheets, original grey annotation, full inputs, enlarged reference faces, browser depth sheet and MoGe browser output inspected by the agent.",
+  "limitations": "File checks do not establish geometric accuracy or physical phone performance. See REPORT.md."
+}

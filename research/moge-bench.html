@@ -1,0 +1,40 @@
+<!doctype html><meta charset="utf-8"><title>MoGe ONNX browser experiment</title>
+<style>body{background:#171a20;color:#eee;font:16px system-ui;padding:20px}canvas{width:512px}pre{white-space:pre-wrap}</style>
+<h1>MoGe-2 Small — actual ONNX browser inference</h1><pre id="log"></pre>
+<script type="module">
+import * as ort from "/node_modules/onnxruntime-web/dist/ort.all.bundle.min.mjs";
+ort.env.wasm.wasmPaths="/node_modules/onnxruntime-web/dist/";
+ort.env.wasm.numThreads=4;
+window.ready=true;
+window.runMoge=async(device)=>{
+  const start=performance.now();
+  const session=await ort.InferenceSession.create("/research/models/browser/moge-small.onnx",{executionProviders:[device]});
+  const loadMs=performance.now()-start;
+  const input=new Float32Array(await (await fetch("/research/models/browser/moge-input.f32")).arrayBuffer());
+  const reference=new Float32Array(await (await fetch("/research/models/browser/moge-reference.f32")).arrayBuffer());
+  const tensor=new ort.Tensor("float32",input,[1,3,384,512]);
+  const runs=[];let output;
+  for(let i=0;i<4;i++){
+    const t=performance.now();output=await session.run({image:tensor});
+    await output.normal.getData();
+    runs.push(performance.now()-t);
+  }
+  const normal=await output.normal.getData();
+  let sum=0,max=0,angular=0;const angles=[];
+  for(let i=0;i<normal.length;i++){const d=Math.abs(normal[i]-reference[i]);sum+=d;max=Math.max(max,d);}
+  for(let i=0;i<normal.length;i+=3){
+    const dot=normal[i]*reference[i]+normal[i+1]*reference[i+1]+normal[i+2]*reference[i+2];
+    const norm=Math.hypot(normal[i],normal[i+1],normal[i+2])*Math.hypot(reference[i],reference[i+1],reference[i+2]);
+    const a=Math.acos(Math.min(1,Math.max(-1,dot/Math.max(norm,1e-9))))*180/Math.PI;
+    angles.push(a);angular+=a;
+  }
+  angles.sort((a,b)=>a-b);
+  const canvas=document.createElement("canvas");canvas.width=512;canvas.height=384;
+  const ctx=canvas.getContext("2d");const pixels=ctx.createImageData(512,384);
+  for(let p=0;p<512*384;p++){for(let k=0;k<3;k++)pixels.data[4*p+k]=(normal[3*p+k]+1)*127.5;pixels.data[4*p+3]=255;}
+  ctx.putImageData(pixels,0,0);document.body.append(canvas);
+  const result={device,loadMs,runs,normalMAE:sum/normal.length,normalMaxAbsError:max,meanAngle:angular/angles.length,p95Angle:angles[Math.floor(.95*angles.length)],png:canvas.toDataURL()};
+  document.querySelector("#log").textContent=JSON.stringify({...result,png:undefined},null,2);
+  await session.release();return result;
+};
+</script>

@@ -1,0 +1,14 @@
+{
+  "repo": "YvanYin/Metric3D",
+  "url": "https://github.com/YvanYin/Metric3D",
+  "branch": "main",
+  "license": {
+    "key": "bsd-2-clause",
+    "name": "BSD 2-Clause \"Simplified\" License",
+    "spdx_id": "BSD-2-Clause",
+    "url": "https://api.github.com/licenses/bsd-2-clause",
+    "node_id": "MDc6TGljZW5zZTQ="
+  },
+  "pushed_at": "2025-03-13T07:25:00Z",
+  "commit": "eb5b6fac0dc155e4e52f576e304fbf11655ff339"
+}

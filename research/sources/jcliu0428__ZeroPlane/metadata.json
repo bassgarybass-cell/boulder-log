@@ -1,0 +1,14 @@
+{
+  "repo": "jcliu0428/ZeroPlane",
+  "url": "https://github.com/jcliu0428/ZeroPlane",
+  "branch": "main",
+  "license": {
+    "key": "mit",
+    "name": "MIT License",
+    "spdx_id": "MIT",
+    "url": "https://api.github.com/licenses/mit",
+    "node_id": "MDc6TGljZW5zZTEz"
+  },
+  "pushed_at": "2025-10-06T09:05:23Z",
+  "commit": "c8d7503d27738749a65f702129113b5f38c9c058"
+}

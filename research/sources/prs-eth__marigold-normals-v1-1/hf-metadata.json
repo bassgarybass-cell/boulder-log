@@ -1,0 +1,243 @@
+{
+  "_id": "6716a875ed1a1c6d3d253767",
+  "id": "prs-eth/marigold-normals-v1-1",
+  "private": false,
+  "pipeline_tag": "image-to-image",
+  "library_name": "diffusers",
+  "tags": [
+    "diffusers",
+    "safetensors",
+    "normals estimation",
+    "image analysis",
+    "computer vision",
+    "in-the-wild",
+    "zero-shot",
+    "image-to-image",
+    "en",
+    "arxiv:2505.09358",
+    "arxiv:2312.02145",
+    "license:openrail++",
+    "diffusers:MarigoldNormalsPipeline",
+    "region:us"
+  ],
+  "downloads": 13687,
+  "likes": 11,
+  "modelId": "prs-eth/marigold-normals-v1-1",
+  "author": "prs-eth",
+  "sha": "09cfdd258cb281fa006cf1afcd2284376d16687d",
+  "lastModified": "2025-05-20T07:43:00.000Z",
+  "gated": false,
+  "disabled": false,
+  "model-index": null,
+  "config": {
+    "diffusers": {
+      "_class_name": "MarigoldNormalsPipeline"
+    }
+  },
+  "cardData": {
+    "language": [
+      "en"
+    ],
+    "license": "openrail++",
+    "pipeline_tag": "image-to-image",
+    "library_name": "diffusers",
+    "tags": [
+      "normals estimation",
+      "image analysis",
+      "computer vision",
+      "in-the-wild",
+      "zero-shot"
+    ],
+    "pinned": true
+  },
+  "siblings": [
+    {
+      "rfilename": ".gitattributes",
+      "blobId": "9d16a792d0550807e597a7c3146fa2c41dcd1724",
+      "size": 1590
+    },
+    {
+      "rfilename": "README.md",
+      "blobId": "4cc1ba1b48edadd2ea860d3e8e241f38c9451728",
+      "size": 5510
+    },
+    {
+      "rfilename": "model_index.json",
+      "blobId": "170167eb6747cd196c6998f27f678c46051395df",
+      "size": 512
+    },
+    {
+      "rfilename": "scheduler/scheduler_config.json",
+      "blobId": "ece79362969e0d8a9ded0333156ba96a0f7c2269",
+      "size": 533
+    },
+    {
+      "rfilename": "text_encoder/config.json",
+      "blobId": "9c60528fdcb99a7caf834426a94ea13c56cf422b",
+      "size": 633
+    },
+    {
+      "rfilename": "text_encoder/model.fp16.safetensors",
+      "blobId": "a55e85a6b511d04d31fbcc67af976a8b0adf8030",
+      "size": 680820392,
+      "lfs": {
+        "sha256": "bc1827c465450322616f06dea41596eac7d493f4e95904dcb51f0fc745c4e13f",
+        "size": 680820392,
+        "pointerSize": 134
+      }
+    },
+    {
+      "rfilename": "text_encoder/model.safetensors",
+      "blobId": "c31513bae0f165eab09150e3d1adfde032b1a6da",
+      "size": 1361597016,
+      "lfs": {
+        "sha256": "1e4aa519f64dc6386f88221a66c106a09fa027b47a20cc0e126687695f2a6669",
+        "size": 1361597016,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "text_encoder/pytorch_model.bin",
+      "blobId": "a4ccd982de47235ab9475a5b6e19c4ddd34ed94f",
+      "size": 1361679905,
+      "lfs": {
+        "sha256": "e9c787e9388134c1a25dc69934a51a32a2683b38b8a9b017e1f3a692b8ed6b98",
+        "size": 1361679905,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "text_encoder/pytorch_model.fp16.bin",
+      "blobId": "2fb6822b01cb752ac3be936bbcbec741641d003b",
+      "size": 680899947,
+      "lfs": {
+        "sha256": "bfc767ee894a2d26166aa7c22b7b297a1ff8e246493734490dd048087d4c9c07",
+        "size": 680899947,
+        "pointerSize": 134
+      }
+    },
+    {
+      "rfilename": "tokenizer/merges.txt",
+      "blobId": "76e821f1b6f0a9709293c3b6b51ed90980b3166b",
+      "size": 524619
+    },
+    {
+      "rfilename": "tokenizer/special_tokens_map.json",
+      "blobId": "ae0c5be6f35217e51c4c000fd325d8de0294e99c",
+      "size": 460
+    },
+    {
+      "rfilename": "tokenizer/tokenizer_config.json",
+      "blobId": "bd2abe19377557ff5771584921f9b65fa041fef0",
+      "size": 855
+    },
+    {
+      "rfilename": "tokenizer/vocab.json",
+      "blobId": "469be27c5c010538f845f518c4f5e8574c78f7c8",
+      "size": 1059962
+    },
+    {
+      "rfilename": "unet/config.json",
+      "blobId": "0bbb8fb74cad19bf873d4893bf206fd3789354b5",
+      "size": 1813
+    },
+    {
+      "rfilename": "unet/diffusion_pytorch_model.bin",
+      "blobId": "2774beea1abe7278409c212b3694bfe31de191e6",
+      "size": 3463971173,
+      "lfs": {
+        "sha256": "809ab01f42858fc7f7290b147294ee1ddfaa7e4738b98385e81fe140507da3c1",
+        "size": 3463971173,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "unet/diffusion_pytorch_model.fp16.bin",
+      "blobId": "175e338758b3e365b6db5e4b8135dec681f78db8",
+      "size": 1732130133,
+      "lfs": {
+        "sha256": "7b23a5f976896e375567014d1b1e1e930eb72f4eee8d4e0fdae75637dcbf7f16",
+        "size": 1732130133,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "unet/diffusion_pytorch_model.fp16.safetensors",
+      "blobId": "3cd3f95bf0de26808df75833c478f13a25c55d5e",
+      "size": 1731927776,
+      "lfs": {
+        "sha256": "e90ff52ea6b56275a633cab0138ef8448fb5cffc9c1f283fb13520233b46d947",
+        "size": 1731927776,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "unet/diffusion_pytorch_model.safetensors",
+      "blobId": "ff667d98fb1f5a356580762776208775665d0a2a",
+      "size": 3463772592,
+      "lfs": {
+        "sha256": "b7416d655109a8eeec44799348681f7cebeb1e5328982f904519c6cf7f2bd33f",
+        "size": 3463772592,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "vae/config.json",
+      "blobId": "87cb39197e3d376a794a6b9ae898e39d21de4773",
+      "size": 711
+    },
+    {
+      "rfilename": "vae/diffusion_pytorch_model.bin",
+      "blobId": "70ce5b836154c92a856925cf97ba513e9708a42d",
+      "size": 334715313,
+      "lfs": {
+        "sha256": "a4302e1efa25f3a47ceb7536bc335715ad9d1f203e90c2d25507600d74006e89",
+        "size": 334715313,
+        "pointerSize": 134
+      }
+    },
+    {
+      "rfilename": "vae/diffusion_pytorch_model.fp16.bin",
+      "blobId": "7bd1e43876a5e4710cd00271a03076e03ff557aa",
+      "size": 167405651,
+      "lfs": {
+        "sha256": "44915add42092106e70bffac475aae4283b5e8167a8a0c5f55ccc667ee4ebeb5",
+        "size": 167405651,
+        "pointerSize": 134
+      }
+    },
+    {
+      "rfilename": "vae/diffusion_pytorch_model.fp16.safetensors",
+      "blobId": "9a75e3c8e7cf4387be816cdebb751fbd5fc4e1e2",
+      "size": 167335342,
+      "lfs": {
+        "sha256": "3e4c08995484ee61270175e9e7a072b66a6e4eeb5f0c266667fe1f45b90daf9a",
+        "size": 167335342,
+        "pointerSize": 134
+      }
+    },
+    {
+      "rfilename": "vae/diffusion_pytorch_model.safetensors",
+      "blobId": "90464d67ac7303d0ee4696334df13da130a948ea",
+      "size": 334643276,
+      "lfs": {
+        "sha256": "a1d993488569e928462932c8c38a0760b874d166399b14414135bd9c42df5815",
+        "size": 334643276,
+        "pointerSize": 134
+      }
+    }
+  ],
+  "spaces": [
+    "prs-eth/marigold-normals",
+    "skye6/room_remix-demo",
+    "Moshtark/marigold-normals"
+  ],
+  "createdAt": "2024-10-21T19:16:05.000Z",
+  "safetensors": {
+    "parameters": {
+      "F32": 865922244
+    },
+    "total": 865922244
+  },
+  "usedStorage": 15486041764
+}

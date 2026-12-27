@@ -1,0 +1,14 @@
+{
+  "repo": "ant-research/scalelsd",
+  "url": "https://github.com/ant-research/scalelsd",
+  "branch": "main",
+  "license": {
+    "key": "mit",
+    "name": "MIT License",
+    "spdx_id": "MIT",
+    "url": "https://api.github.com/licenses/mit",
+    "node_id": "MDc6TGljZW5zZTEz"
+  },
+  "pushed_at": "2025-09-25T08:27:13Z",
+  "commit": "e2751fcd0eb82694abeb12ef7ec9d46237e2ca06"
+}

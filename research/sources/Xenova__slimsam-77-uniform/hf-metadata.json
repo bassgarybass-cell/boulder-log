@@ -1,0 +1,186 @@
+{
+  "_id": "659c0ba3c2b6b91355ddeef3",
+  "id": "Xenova/slimsam-77-uniform",
+  "private": false,
+  "pipeline_tag": "mask-generation",
+  "library_name": "transformers.js",
+  "tags": [
+    "transformers.js",
+    "onnx",
+    "sam",
+    "mask-generation",
+    "slimsam",
+    "base_model:nielsr/slimsam-77-uniform",
+    "base_model:quantized:nielsr/slimsam-77-uniform",
+    "license:apache-2.0",
+    "region:us"
+  ],
+  "downloads": 73412,
+  "likes": 30,
+  "modelId": "Xenova/slimsam-77-uniform",
+  "author": "Xenova",
+  "sha": "5850ab45f587c112167512ffef949107115e26a0",
+  "lastModified": "2026-03-18T23:10:20.000Z",
+  "gated": false,
+  "disabled": false,
+  "model-index": null,
+  "config": {
+    "architectures": [
+      "SamModel"
+    ],
+    "model_type": "sam"
+  },
+  "cardData": {
+    "base_model": "nielsr/slimsam-77-uniform",
+    "library_name": "transformers.js",
+    "tags": [
+      "slimsam"
+    ],
+    "license": "apache-2.0"
+  },
+  "transformersInfo": {
+    "auto_model": "AutoModelForMaskGeneration",
+    "pipeline_tag": "mask-generation",
+    "processor": "AutoProcessor"
+  },
+  "siblings": [
+    {
+      "rfilename": ".gitattributes",
+      "blobId": "a6344aac8c09253b3b630fb776ae94478aa0275b",
+      "size": 1519
+    },
+    {
+      "rfilename": "README.md",
+      "blobId": "dff14a772474251dbaa3920e4bebb2d84e5d3ad5",
+      "size": 2987
+    },
+    {
+      "rfilename": "config.json",
+      "blobId": "b69eda4ef734658139fd9d27f35a1a16130ef8cf",
+      "size": 379
+    },
+    {
+      "rfilename": "onnx/prompt_encoder_mask_decoder.onnx",
+      "blobId": "4e776c6953c72313eca0f0eb2926507c2ea1cddb",
+      "size": 16557892,
+      "lfs": {
+        "sha256": "f4514391764fbd56e08e119060d874ecd7d52994bfb1968af159e12d4943b5bb",
+        "size": 16557892,
+        "pointerSize": 133
+      }
+    },
+    {
+      "rfilename": "onnx/prompt_encoder_mask_decoder_fp16.onnx",
+      "blobId": "ac2c413daf433fa54b2a2f8e277dc785b302ebda",
+      "size": 8550118,
+      "lfs": {
+        "sha256": "df24d49a6f1a5dc0dbbecd84ca0fff9f14c76e63b81fd35c2b92c1321b007f71",
+        "size": 8550118,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "onnx/prompt_encoder_mask_decoder_quantized.onnx",
+      "blobId": "430e4af96d8d8686891782f8d2b4b403deafbba3",
+      "size": 4903810,
+      "lfs": {
+        "sha256": "cb90b279f549d2cab7fd6e20c38522438c65d84bdcca3d2a764cff7d857fdce2",
+        "size": 4903810,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "onnx/vision_encoder.onnx",
+      "blobId": "ffadfe19621630bdaac0c7bef0974d4bdc0dc17d",
+      "size": 23276014,
+      "lfs": {
+        "sha256": "9f8433273a6750b587779baa0cf5508111001bf7e7acfcf585d370139fd366d0",
+        "size": 23276014,
+        "pointerSize": 133
+      }
+    },
+    {
+      "rfilename": "onnx/vision_encoder_fp16.onnx",
+      "blobId": "29df2bae9f7609be0d3d451c2e9c2a00b566499e",
+      "size": 12170657,
+      "lfs": {
+        "sha256": "11aaeb49c75e7b3f4cbf8a32c2c819406520c6b3affb4068ff474b2240c8aa38",
+        "size": 12170657,
+        "pointerSize": 133
+      }
+    },
+    {
+      "rfilename": "onnx/vision_encoder_quantized.onnx",
+      "blobId": "99e5c13218bdc81e53578d0375b1ae88371a9a13",
+      "size": 8882165,
+      "lfs": {
+        "sha256": "cce23c7b2e5d4f330932738fb67ba518e04b0d99ccdd1cccd22a7da4e01f2971",
+        "size": 8882165,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "preprocessor_config.json",
+      "blobId": "732fbaf0c512b97d8d9161f51bc157bfb2873d12",
+      "size": 466
+    },
+    {
+      "rfilename": "quantize_config.json",
+      "blobId": "c831786bdd30dd10602ebf1efd4826c51feddfcd",
+      "size": 2017
+    }
+  ],
+  "spaces": [
+    "Xenova/segment-anything-web",
+    "Xenova/segment-anything-webgpu",
+    "webml-community/segment-anything-webgpu",
+    "bestofaiml/mask-generation",
+    "Huiwenshi/segment-anything-webgpu",
+    "abgunaydin/enter-the-painting",
+    "CREA-OF-Orticoltura-e-Florovivaismo/Computer_Vision_in_agricoltura",
+    "rehanhaider/segment-anything-web",
+    "stack86/segment-anything-web",
+    "marlonbarrios/segment-anything-web",
+    "ganeshkamath89/segment-anything-web",
+    "suredream/segment_ui",
+    "itembox/segment-anything-webgpu",
+    "rehanhaider/segment-anything-webgpu",
+    "seawolf2357/segment-anything-webgpu",
+    "artwl/sam-demo",
+    "AhmedMagdy7/segment-anything-webgpu",
+    "lime-j/segment-anything-web",
+    "Jchamo/segment-anything-web",
+    "sezer91/segment-anything",
+    "sezer91/segment-anything-webgpu",
+    "tommaso-b-bianchi/cad-da-foto-demo",
+    "sincereGelding2/segment-anything-web",
+    "relievedTermite6/segment-anything-web",
+    "trustingEland7/segment-anything-web",
+    "brainyBass4/segment-anything-web",
+    "peacefulJerky3/segment-anything-web",
+    "forsakenCordial3/segment-anything-web",
+    "murkyDove1/segment-anything-web",
+    "resolvedRhino7/segment-anything-web",
+    "trustingCoconut9/segment-anything-web",
+    "panickyLlama7/segment-anything-web",
+    "worldlySeahorse4/segment-anything-web",
+    "needfulLemur0/segment-anything-web",
+    "contentMagpie8/segment-anything-web",
+    "chicEland9/segment-anything-web",
+    "panickyTermite2/segment-anything-web",
+    "peacefulTortoise4/segment-anything-web",
+    "anxiousPudding9/segment-anything-web",
+    "jubilantSeagull2/segment-anything-web",
+    "boastfulRelish0/segment-anything-web",
+    "sheepishTuna9/segment-anything-web",
+    "artisticGranola2/segment-anything-web",
+    "crummyPepper0/segment-anything-web",
+    "ajp-ajayjpillai/SpellixIS",
+    "mildPear5/segment-anything-web",
+    "holisticPear0/segment-anything-web",
+    "drdata/segment-anything-webgpu",
+    "CREA-OF-Orticoltura-e-Florovivaismo/TEST_scuole"
+  ],
+  "createdAt": "2024-01-08T14:50:11.000Z",
+  "usedStorage": 171172062
+}

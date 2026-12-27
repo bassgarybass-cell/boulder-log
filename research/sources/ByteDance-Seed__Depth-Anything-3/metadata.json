@@ -1,0 +1,14 @@
+{
+  "repo": "ByteDance-Seed/Depth-Anything-3",
+  "url": "https://github.com/ByteDance-Seed/Depth-Anything-3",
+  "branch": "main",
+  "license": {
+    "key": "apache-2.0",
+    "name": "Apache License 2.0",
+    "spdx_id": "Apache-2.0",
+    "url": "https://api.github.com/licenses/apache-2.0",
+    "node_id": "MDc6TGljZW5zZTI="
+  },
+  "pushed_at": "2026-07-27T06:07:26Z",
+  "commit": "3d835ec1a5802d64a8b8b15f817a1ab54809bfe4"
+}

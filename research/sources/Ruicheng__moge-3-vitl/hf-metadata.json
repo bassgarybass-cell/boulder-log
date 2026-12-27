@@ -1,0 +1,53 @@
+{
+  "_id": "6a840ba29987530216a01722",
+  "id": "Ruicheng/moge-3-vitl",
+  "private": false,
+  "pipeline_tag": "depth-estimation",
+  "tags": [
+    "depth-estimation",
+    "license:mit",
+    "region:us"
+  ],
+  "downloads": 0,
+  "likes": 6,
+  "modelId": "Ruicheng/moge-3-vitl",
+  "author": "Ruicheng",
+  "sha": "184008f877d7ad1ad4c2cd2182a9bd1f63d0e5be",
+  "lastModified": "2026-09-02T08:24:16.000Z",
+  "gated": false,
+  "disabled": false,
+  "model-index": null,
+  "config": {},
+  "cardData": {
+    "license": "mit",
+    "pipeline_tag": "depth-estimation"
+  },
+  "siblings": [
+    {
+      "rfilename": ".gitattributes",
+      "blobId": "a6344aac8c09253b3b630fb776ae94478aa0275b",
+      "size": 1519
+    },
+    {
+      "rfilename": "README.md",
+      "blobId": "be0405423409301ec873ededb81f6db9deb32a8f",
+      "size": 51
+    },
+    {
+      "rfilename": "model.pt",
+      "blobId": "a36ad0625267c0f556013b9da11691cca48d4219",
+      "size": 1481333394,
+      "lfs": {
+        "sha256": "9b41b7b9f65ad80aab7ad686f5e9cc0d1fd33f1964022618dfbcd52fc1fb7925",
+        "size": 1481333394,
+        "pointerSize": 135
+      }
+    }
+  ],
+  "spaces": [
+    "charlesjvt/MoGe-3",
+    "pedrorivillalopez/InteriorMogge5"
+  ],
+  "createdAt": "2026-08-18T07:37:06.000Z",
+  "usedStorage": 1481333394
+}

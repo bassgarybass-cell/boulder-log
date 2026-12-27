@@ -1,0 +1,163 @@
+{
+  "_note": "Coarse human boxes for a controlled mask comparison and optional assisted prototype. Normalized to preprocessed image. No vertices or face counts supplied.",
+  "yellow-real": [
+    {
+      "id": "grey-support",
+      "box": [
+        0.1,
+        0.55,
+        0.375,
+        0.685
+      ]
+    },
+    {
+      "id": "yellow-left",
+      "box": [
+        0.255,
+        0.62,
+        0.56,
+        0.77
+      ]
+    },
+    {
+      "id": "yellow-right",
+      "box": [
+        0.51,
+        0.66,
+        0.79,
+        0.79
+      ]
+    }
+  ],
+  "yellow-detail": [
+    {
+      "id": "grey-support",
+      "box": [
+        0.04,
+        0.07,
+        0.4,
+        0.56
+      ]
+    },
+    {
+      "id": "yellow-left",
+      "box": [
+        0.24,
+        0.34,
+        0.66,
+        0.88
+      ]
+    },
+    {
+      "id": "yellow-right",
+      "box": [
+        0.61,
+        0.5,
+        0.98,
+        0.98
+      ]
+    }
+  ],
+  "wall-banana": [
+    {
+      "id": "teal-left",
+      "box": [
+        0.395,
+        0.3,
+        0.525,
+        0.555
+      ]
+    },
+    {
+      "id": "teal-right",
+      "box": [
+        0.52,
+        0.215,
+        0.655,
+        0.475
+      ]
+    },
+    {
+      "id": "black-volume",
+      "box": [
+        0.2,
+        0.235,
+        0.37,
+        0.355
+      ]
+    }
+  ],
+  "wall-red-blue": [
+    {
+      "id": "red-volume",
+      "box": [
+        0.075,
+        0.295,
+        0.37,
+        0.485
+      ]
+    },
+    {
+      "id": "blue-volume",
+      "box": [
+        0.48,
+        0.33,
+        0.62,
+        0.46
+      ]
+    }
+  ],
+  "wc-render-1": [
+    {
+      "id": "purple-left",
+      "box": [
+        0.59,
+        0.28,
+        0.7,
+        0.42
+      ]
+    },
+    {
+      "id": "teal-bottom",
+      "box": [
+        0.155,
+        0.64,
+        0.27,
+        0.75
+      ]
+    }
+  ],
+  "wc-render-2": [
+    {
+      "id": "black-left",
+      "box": [
+        0.13,
+        0.48,
+        0.3,
+        0.61
+      ]
+    }
+  ],
+  "wc-render-3": [
+    {
+      "id": "lower-volume",
+      "box": [
+        0.24,
+        0.55,
+        0.56,
+        0.75
+      ]
+    }
+  ],
+  "wc-render-4": [
+    {
+      "id": "red-left",
+      "box": [
+        0.06,
+        0.45,
+        0.25,
+        0.61
+      ]
+    }
+  ]
+}

@@ -1,0 +1,148 @@
+{
+  "image": "yellow-detail",
+  "geometry": "classical fan",
+  "masks": "slimsam",
+  "assisted": true,
+  "objects": [
+    {
+      "kind": "uncertain",
+      "hypothesis": "single interior junction",
+      "accepted": false,
+      "outline": [
+        [
+          293.0,
+          196.0
+        ],
+        [
+          179.0,
+          311.0
+        ],
+        [
+          54.0,
+          269.0
+        ],
+        [
+          28.0,
+          227.0
+        ],
+        [
+          51.0,
+          101.0
+        ],
+        [
+          198.0,
+          65.0
+        ]
+      ],
+      "junction": [
+        125.43612670898438,
+        243.88589477539062
+      ],
+      "supported_rays": 3,
+      "ray_coverage": [
+        0.10702099529991171,
+        0.5930207100973653,
+        0.8518080226820997,
+        0,
+        0.12724228411958283,
+        0.41328153279028124
+      ],
+      "score": 8.09237354498924,
+      "face_count": 0
+    },
+    {
+      "kind": "uncertain",
+      "hypothesis": "single interior junction",
+      "accepted": false,
+      "outline": [
+        [
+          298.0,
+          205.0
+        ],
+        [
+          436.0,
+          230.0
+        ],
+        [
+          494.0,
+          353.0
+        ],
+        [
+          404.0,
+          497.0
+        ],
+        [
+          230.0,
+          465.0
+        ],
+        [
+          192.0,
+          307.0
+        ]
+      ],
+      "junction": [
+        293.8743896484375,
+        239.1614990234375
+      ],
+      "supported_rays": 1,
+      "ray_coverage": [
+        0.9349840326239499,
+        0,
+        0.07944112072267645,
+        0,
+        0,
+        0
+      ],
+      "score": 3.014425153346626,
+      "face_count": 0
+    },
+    {
+      "kind": "uncertain",
+      "hypothesis": "single interior junction",
+      "accepted": false,
+      "outline": [
+        [
+          653.0,
+          295.0
+        ],
+        [
+          736.0,
+          384.0
+        ],
+        [
+          702.0,
+          533.0
+        ],
+        [
+          532.0,
+          552.0
+        ],
+        [
+          474.0,
+          401.0
+        ],
+        [
+          545.0,
+          302.0
+        ]
+      ],
+      "junction": [
+        507.22833251953125,
+        402.287109375
+      ],
+      "supported_rays": 1,
+      "ray_coverage": [
+        0,
+        0.060968636337304066,
+        0,
+        0,
+        1.0,
+        0
+      ],
+      "score": 3.060968636337304,
+      "face_count": 0
+    }
+  ],
+  "lines": [],
+  "warning": "Restricted common-junction hypothesis; no annotation or target face count read."
+}

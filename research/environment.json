@@ -1,0 +1,10 @@
+{
+  "python": "3.12.15",
+  "platform": "macOS-26.6.1-arm64-arm-64bit",
+  "processor": "Apple M5 Pro",
+  "memory_bytes": 51539607552,
+  "macos": "26.6.1",
+  "browser": "Chrome 155, Apple Metal adapter; headless WebGPU explicitly enabled",
+  "scope": "Local research worktree only; no physical phone or cloud deployment",
+  "timing_snapshot_note": "timings.json summarizes the latest successful image/method inference samples; runs.jsonl preserves earlier attempts and reruns."
+}

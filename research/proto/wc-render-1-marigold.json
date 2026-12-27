@@ -1,0 +1,219 @@
+{
+  "image": "wc-render-1",
+  "geometry": "marigold",
+  "line_method": "deeplsd",
+  "masks": "sam2",
+  "assisted": true,
+  "objects": [
+    {
+      "kind": "uncertain",
+      "face_count": 1,
+      "supported_face_count": 0,
+      "faces": [
+        {
+          "id": 1,
+          "area": 3242,
+          "normal": [
+            0.11717033386230469,
+            -0.1024475023150444,
+            0.9878135919570923
+          ],
+          "median_angle": 0.1266687959432602,
+          "p90_angle": 0.26899635791778564,
+          "plane_consistent": null,
+          "polygon": [
+            [
+              [
+                529,
+                218
+              ],
+              [
+                457,
+                286
+              ],
+              [
+                476,
+                306
+              ],
+              [
+                502,
+                309
+              ],
+              [
+                509,
+                306
+              ],
+              [
+                528,
+                238
+              ]
+            ]
+          ]
+        }
+      ],
+      "regularization": null,
+      "normal_spread_p90": 0.24469420313835144,
+      "median_gradient": 0.013988226652145386,
+      "gradient_p90": 0.02616957575082779,
+      "prompt_index": 0
+    },
+    {
+      "kind": "uncertain",
+      "face_count": 1,
+      "supported_face_count": 0,
+      "faces": [
+        {
+          "id": 1,
+          "area": 3487,
+          "normal": [
+            0.11277760565280914,
+            -0.0931675061583519,
+            0.989242672920227
+          ],
+          "median_angle": 0.15195107460021973,
+          "p90_angle": 0.41561833024024963,
+          "plane_consistent": null,
+          "polygon": [
+            [
+              [
+                145,
+                499
+              ],
+              [
+                133,
+                507
+              ],
+              [
+                128,
+                518
+              ],
+              [
+                129,
+                538
+              ],
+              [
+                140,
+                552
+              ],
+              [
+                153,
+                558
+              ],
+              [
+                168,
+                559
+              ],
+              [
+                193,
+                546
+              ],
+              [
+                199,
+                528
+              ],
+              [
+                196,
+                517
+              ],
+              [
+                188,
+                508
+              ],
+              [
+                164,
+                498
+              ]
+            ]
+          ]
+        }
+      ],
+      "regularization": null,
+      "normal_spread_p90": 0.3465020954608917,
+      "median_gradient": 0.00989117007702589,
+      "gradient_p90": 0.046393703669309616,
+      "prompt_index": 1
+    }
+  ],
+  "wall_regions": [
+    {
+      "id": 1,
+      "area": 465210,
+      "normal": [
+        0.11023394763469696,
+        -0.09517510235309601,
+        0.9893382787704468
+      ],
+      "median_angle": 0.5051296353340149,
+      "p90_angle": 1.1083581447601318
+    },
+    {
+      "id": 2,
+      "area": 113727,
+      "normal": [
+        -0.013134715147316456,
+        -0.9241451621055603,
+        0.38181570172309875
+      ],
+      "median_angle": 0.5059038400650024,
+      "p90_angle": 3.347435235977173
+    }
+  ],
+  "lines": [
+    {
+      "endpoints": [
+        [
+          538.2026977539062,
+          169.96690368652344
+        ],
+        [
+          236.58316040039062,
+          134.3461456298828
+        ]
+      ],
+      "angle": 55.750343322753906,
+      "support": 1.0,
+      "sharpness": 0.843923807144165,
+      "length": 303.71563720703125
+    },
+    {
+      "endpoints": [
+        [
+          258.1086730957031,
+          133.634033203125
+        ],
+        [
+          0.6152088046073914,
+          134.9307861328125
+        ]
+      ],
+      "angle": 55.50186538696289,
+      "support": 1.0,
+      "sharpness": 0.8828155398368835,
+      "length": 257.4967346191406
+    },
+    {
+      "endpoints": [
+        [
+          765.822021484375,
+          154.68003845214844
+        ],
+        [
+          536.9718017578125,
+          170.75311279296875
+        ]
+      ],
+      "angle": 56.2620735168457,
+      "support": 1.0,
+      "sharpness": 0.8520566821098328,
+      "length": 229.41395568847656
+    }
+  ],
+  "seconds": 0.3649142496287823,
+  "gated_line_count_before_scale_filter": 3,
+  "parameters": {
+    "normal_merge_degrees": 12,
+    "min_face_area_fraction": 0.05,
+    "min_wall_line_fraction": 0.14
+  },
+  "warning": "Single-image geometry proposals; not measured ground truth. No annotation read."
+}

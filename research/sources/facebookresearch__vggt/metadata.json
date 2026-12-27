@@ -1,0 +1,14 @@
+{
+  "repo": "facebookresearch/vggt",
+  "url": "https://github.com/facebookresearch/vggt",
+  "branch": "main",
+  "license": {
+    "key": "other",
+    "name": "Other",
+    "spdx_id": "NOASSERTION",
+    "url": null,
+    "node_id": "MDc6TGljZW5zZTA="
+  },
+  "pushed_at": "2026-05-19T03:39:39Z",
+  "commit": "a288dd0f14786c93483e45524328726ab7b1b4ce"
+}

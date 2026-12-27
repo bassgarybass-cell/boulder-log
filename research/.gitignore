@@ -1,0 +1,9 @@
+.bootstrap/
+.venv/
+.python/
+.cache/
+vendor/
+models/
+raw/
+*.log
+__pycache__/

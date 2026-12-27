@@ -1,0 +1,159 @@
+{
+  "image": "wc-render-4",
+  "geometry": "moge-l",
+  "line_method": "deeplsd",
+  "masks": "sam2",
+  "assisted": true,
+  "objects": [
+    {
+      "kind": "curved",
+      "normal_spread_p90": 36.99790954589844,
+      "median_gradient": 0.6860815286636353,
+      "gradient_p90": 1.7567532062530518,
+      "reason": "distributed normal variation; retain smooth surface",
+      "prompt_index": 0
+    }
+  ],
+  "wall_regions": [
+    {
+      "id": 1,
+      "area": 302636,
+      "normal": [
+        0.002866589929908514,
+        0.00699277687817812,
+        -0.9999714493751526
+      ],
+      "median_angle": 1.5593433380126953,
+      "p90_angle": 4.333319664001465,
+      "plane": {
+        "normal": [
+          0.00750495120882988,
+          0.005915198475122452,
+          -0.999954342842102
+        ],
+        "offset": 2.7919037342071533,
+        "inlier_fraction": 0.85,
+        "median_relative_residual": 0.002693908056244254,
+        "threshold_relative": 0.008
+      }
+    },
+    {
+      "id": 2,
+      "area": 18717,
+      "normal": [
+        0.006830298807471991,
+        -0.9931800961494446,
+        0.1163899153470993
+      ],
+      "median_angle": 1.2308286428451538,
+      "p90_angle": 6.338800430297852,
+      "plane": {
+        "normal": [
+          0.003728482872247696,
+          0.9836381077766418,
+          -0.18011699616909027
+        ],
+        "offset": -0.46720993518829346,
+        "inlier_fraction": 0.99875,
+        "median_relative_residual": 0.0008744772057980299,
+        "threshold_relative": 0.008
+      }
+    },
+    {
+      "id": 3,
+      "area": 32011,
+      "normal": [
+        -0.013901902362704277,
+        0.32832005620002747,
+        -0.9444642663002014
+      ],
+      "median_angle": 5.434297561645508,
+      "p90_angle": 11.650816917419434,
+      "plane": {
+        "normal": [
+          -0.006330164149403572,
+          0.4810059368610382,
+          -0.8766945004463196
+        ],
+        "offset": 4.419162750244141,
+        "inlier_fraction": 0.98125,
+        "median_relative_residual": 0.0024096863344311714,
+        "threshold_relative": 0.008
+      }
+    }
+  ],
+  "lines": [
+    {
+      "endpoints": [
+        [
+          720.6259155273438,
+          658.625732421875
+        ],
+        [
+          100.61872100830078,
+          659.794921875
+        ]
+      ],
+      "angle": 95.96888732910156,
+      "support": 1.0,
+      "sharpness": 0.951993465423584,
+      "length": 620.00830078125
+    },
+    {
+      "endpoints": [
+        [
+          299.94610595703125,
+          169.739013671875
+        ],
+        [
+          446.00225830078125,
+          171.84402465820312
+        ]
+      ],
+      "angle": 10.140094757080078,
+      "support": 1.0,
+      "sharpness": 0.7580484747886658,
+      "length": 146.07131958007812
+    },
+    {
+      "endpoints": [
+        [
+          149.2415313720703,
+          445.62225341796875
+        ],
+        [
+          191.1725311279297,
+          413.5321044921875
+        ]
+      ],
+      "angle": 36.71192932128906,
+      "support": 1.0,
+      "sharpness": 1.0295906066894531,
+      "length": 52.80138397216797
+    },
+    {
+      "endpoints": [
+        [
+          104.85018920898438,
+          440.69781494140625
+        ],
+        [
+          147.78062438964844,
+          444.48602294921875
+        ]
+      ],
+      "angle": 29.56857681274414,
+      "support": 1.0,
+      "sharpness": 1.3565630912780762,
+      "length": 43.09724807739258
+    }
+  ],
+  "seconds": 0.26200562436133623,
+  "gated_line_count_before_scale_filter": 29,
+  "parameters": {
+    "normal_merge_degrees": 12,
+    "min_face_area_fraction": 0.05,
+    "min_wall_line_fraction": 0.14
+  },
+  "warning": "Single-image geometry proposals; not measured ground truth. No annotation read."
+}

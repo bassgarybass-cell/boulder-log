@@ -1,0 +1,14 @@
+{
+  "repo": "zhou13/lcnn",
+  "url": "https://github.com/zhou13/lcnn",
+  "branch": "master",
+  "license": {
+    "key": "mit",
+    "name": "MIT License",
+    "spdx_id": "MIT",
+    "url": "https://api.github.com/licenses/mit",
+    "node_id": "MDc6TGljZW5zZTEz"
+  },
+  "pushed_at": "2024-08-12T06:03:47Z",
+  "commit": "175fb798f1083836f359b41544a149168fe08fd3"
+}

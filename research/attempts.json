@@ -1,0 +1,33 @@
+{
+  "elsed": {
+    "status": "Local CMake/OpenCV build resolved; actual inference completed all eight inputs",
+    "observed_error": "RuntimeError: CMake must be installed to build the following extensions: pyelsed",
+    "local_log": "logs/elsed-build.log",
+    "substitute": "OpenCV EdgeDrawing was run and is labelled separately, never as ELSED",
+    "resolution": "scripts/build_elsed.py; OpenCV 4.12 core/imgproc and modern pybind11, all local. Detector algorithm sources unchanged."
+  },
+  "metric3d": {
+    "status": "all eight inputs completed",
+    "compatibility_changes": [
+      "Use the module parameter device for depth-bin tensor allocation",
+      "Use the module parameter device for the default mesh-grid allocation"
+    ],
+    "implementation": "scripts/run_metric.py",
+    "limitation": "canonical depth retained; unknown focal length prevents a measured metric-depth claim"
+  },
+  "browser_depth": {
+    "status": "both WASM q8 and WebGPU fp16 completed all eight inputs",
+    "resolved_harness_errors": [
+      "Use the bundled transformers.min.js rather than the bare-import browser source build",
+      "Enable local model loading while keeping remote loading disabled",
+      "Copy the returned OffscreenCanvas into an HTML canvas for PNG serialization"
+    ],
+    "evidence": "browser-results.json"
+  },
+  "model_downloads": {
+    "status": "all executed candidate weights downloaded",
+    "method": "Pinned Hugging Face revisions and LFS SHA-256 verification; strict HTTP ranges used for slow downloads",
+    "github_weights": "Pinned raw GitHub URLs, strict byte-range checks, observed SHA-256 recorded under sources",
+    "excluded_from_commit": "weights, raw arrays, caches, venvs and vendored source"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "_id": "684817de41ab6448517eeee9",
+  "id": "Ruicheng/moge-2-vits-normal",
+  "private": false,
+  "pipeline_tag": "depth-estimation",
+  "tags": [
+    "depth-estimation",
+    "base_model:facebook/dinov2-small",
+    "base_model:finetune:facebook/dinov2-small",
+    "license:mit",
+    "region:us"
+  ],
+  "downloads": 0,
+  "likes": 3,
+  "modelId": "Ruicheng/moge-2-vits-normal",
+  "author": "Ruicheng",
+  "sha": "26b477f41595707c5db6770294c0d1721e8ed4ed",
+  "lastModified": "2026-09-02T08:26:10.000Z",
+  "gated": false,
+  "disabled": false,
+  "model-index": null,
+  "config": {},
+  "cardData": {
+    "license": "mit",
+    "base_model": [
+      "facebook/dinov2-small"
+    ],
+    "pipeline_tag": "depth-estimation"
+  },
+  "siblings": [
+    {
+      "rfilename": ".gitattributes",
+      "blobId": "a6344aac8c09253b3b630fb776ae94478aa0275b",
+      "size": 1519
+    },
+    {
+      "rfilename": "README.md",
+      "blobId": "6431ce4c3bbe001b58a9cd3a38ba6e3d023d8718",
+      "size": 87
+    },
+    {
+      "rfilename": "model.pt",
+      "blobId": "eb670479e115cbb33264441032a13aea8ecc688f",
+      "size": 140550416,
+      "lfs": {
+        "sha256": "79a16621928c2bf0ed04659218c55c01075e950507f40bb3332fb4c873d3e1dc",
+        "size": 140550416,
+        "pointerSize": 134
+      }
+    }
+  ],
+  "spaces": [
+    "pablovela5620/depth-compare",
+    "prithivMLmods/Map-Anything-v1",
+    "happy0612/GeoNeXt",
+    "ColamanAI/Map-anything-seg",
+    "GabrielSalem/Map-Anything-v1",
+    "hugging-apps/g2g-inter-group-pose"
+  ],
+  "createdAt": "2025-06-10T11:32:46.000Z",
+  "usedStorage": 140550416
+}

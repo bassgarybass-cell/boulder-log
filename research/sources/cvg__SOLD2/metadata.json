@@ -1,0 +1,14 @@
+{
+  "repo": "cvg/SOLD2",
+  "url": "https://github.com/cvg/SOLD2",
+  "branch": "main",
+  "license": {
+    "key": "mit",
+    "name": "MIT License",
+    "spdx_id": "MIT",
+    "url": "https://api.github.com/licenses/mit",
+    "node_id": "MDc6TGljZW5zZTEz"
+  },
+  "pushed_at": "2023-12-26T07:52:56Z",
+  "commit": "b2e49f24511afe7f910d7e8f0623902c6b00dc6c"
+}

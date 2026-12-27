@@ -1,0 +1,14 @@
+{
+  "repo": "DepthAnything/Depth-Anything-V2",
+  "url": "https://github.com/DepthAnything/Depth-Anything-V2",
+  "branch": "main",
+  "license": {
+    "key": "apache-2.0",
+    "name": "Apache License 2.0",
+    "spdx_id": "Apache-2.0",
+    "url": "https://api.github.com/licenses/apache-2.0",
+    "node_id": "MDc6TGljZW5zZTI="
+  },
+  "pushed_at": "2026-03-24T10:59:06Z",
+  "commit": "a561b849ebae10a6f5ef49e26c83cbbcd36c71bf"
+}

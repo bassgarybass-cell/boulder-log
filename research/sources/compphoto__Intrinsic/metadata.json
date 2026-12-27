@@ -1,0 +1,14 @@
+{
+  "repo": "compphoto/Intrinsic",
+  "url": "https://github.com/compphoto/Intrinsic",
+  "branch": "main",
+  "license": {
+    "key": "other",
+    "name": "Other",
+    "spdx_id": "NOASSERTION",
+    "url": null,
+    "node_id": "MDc6TGljZW5zZTA="
+  },
+  "pushed_at": "2026-04-03T01:24:31Z",
+  "commit": "1a93aafaaf7dbe11be7ec86323d9a06e5950966d"
+}

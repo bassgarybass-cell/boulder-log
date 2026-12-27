@@ -1,0 +1,14 @@
+{
+  "repo": "iago-suarez/ELSED",
+  "url": "https://github.com/iago-suarez/ELSED",
+  "branch": "main",
+  "license": {
+    "key": "apache-2.0",
+    "name": "Apache License 2.0",
+    "spdx_id": "Apache-2.0",
+    "url": "https://api.github.com/licenses/apache-2.0",
+    "node_id": "MDc6TGljZW5zZTI="
+  },
+  "pushed_at": "2026-07-26T19:37:29Z",
+  "commit": "1878213b2f5f06a9261d8b1838f53d48e5fd128d"
+}

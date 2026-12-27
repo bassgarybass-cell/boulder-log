@@ -1,0 +1,126 @@
+[
+  {
+    "device": "wasm",
+    "dtype": "q8",
+    "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/155.0.0.0 Safari/537.36",
+    "isolated": true,
+    "adapter": {
+      "vendor": "apple",
+      "architecture": "metal-3",
+      "description": ""
+    },
+    "runs": [
+      {
+        "name": "yellow-real",
+        "ms": 420.9400005340576,
+        "width": 353,
+        "height": 768
+      },
+      {
+        "name": "wall-banana",
+        "ms": 1248.125,
+        "width": 768,
+        "height": 576
+      },
+      {
+        "name": "wall-red-blue",
+        "ms": 1250.5749998092651,
+        "width": 576,
+        "height": 768
+      },
+      {
+        "name": "wc-render-1",
+        "ms": 752.5500001907349,
+        "width": 768,
+        "height": 768
+      },
+      {
+        "name": "wc-render-2",
+        "ms": 746.4750003814697,
+        "width": 768,
+        "height": 768
+      },
+      {
+        "name": "wc-render-3",
+        "ms": 737.7150001525879,
+        "width": 768,
+        "height": 768
+      },
+      {
+        "name": "wc-render-4",
+        "ms": 750.9750003814697,
+        "width": 768,
+        "height": 768
+      },
+      {
+        "name": "yellow-detail",
+        "ms": 1129.8549995422363,
+        "width": 768,
+        "height": 576
+      }
+    ],
+    "localLoadMs": 416.0950002670288
+  },
+  {
+    "device": "webgpu",
+    "dtype": "fp16",
+    "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/155.0.0.0 Safari/537.36",
+    "isolated": true,
+    "adapter": {
+      "vendor": "apple",
+      "architecture": "metal-3",
+      "description": ""
+    },
+    "runs": [
+      {
+        "name": "yellow-real",
+        "ms": 65.84500026702881,
+        "width": 353,
+        "height": 768
+      },
+      {
+        "name": "wall-banana",
+        "ms": 199.4650001525879,
+        "width": 768,
+        "height": 576
+      },
+      {
+        "name": "wall-red-blue",
+        "ms": 146.71000003814697,
+        "width": 576,
+        "height": 768
+      },
+      {
+        "name": "wc-render-1",
+        "ms": 135.5349998474121,
+        "width": 768,
+        "height": 768
+      },
+      {
+        "name": "wc-render-2",
+        "ms": 58.045000076293945,
+        "width": 768,
+        "height": 768
+      },
+      {
+        "name": "wc-render-3",
+        "ms": 58.27000045776367,
+        "width": 768,
+        "height": 768
+      },
+      {
+        "name": "wc-render-4",
+        "ms": 58.36999988555908,
+        "width": 768,
+        "height": 768
+      },
+      {
+        "name": "yellow-detail",
+        "ms": 73.90999984741211,
+        "width": 768,
+        "height": 576
+      }
+    ],
+    "localLoadMs": 198.47500038146973
+  }
+]

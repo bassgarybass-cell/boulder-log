@@ -1,0 +1,14 @@
+{
+  "repo": "IceTTTb/PlaneTR3D",
+  "url": "https://github.com/IceTTTb/PlaneTR3D",
+  "branch": "master",
+  "license": {
+    "key": "apache-2.0",
+    "name": "Apache License 2.0",
+    "spdx_id": "Apache-2.0",
+    "url": "https://api.github.com/licenses/apache-2.0",
+    "node_id": "MDc6TGljZW5zZTI="
+  },
+  "pushed_at": "2023-02-09T12:26:47Z",
+  "commit": "5bd74bac235448f9ea194a2c39cd92fa5d3a3090"
+}

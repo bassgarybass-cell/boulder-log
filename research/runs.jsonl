@@ -1,0 +1,419 @@
+{"event": "inference", "method": "lsd", "image": "yellow-real", "device": "cpu", "seconds": 0.01733104046434164, "size": [353, 768], "count": 416}
+{"event": "inference", "method": "edge-drawing", "image": "yellow-real", "device": "cpu", "seconds": 0.005560458637773991, "size": [353, 768], "count": 300}
+{"event": "inference", "method": "slic", "image": "yellow-real", "device": "cpu", "seconds": 0.10120362509042025, "size": [353, 768], "count": 228}
+{"event": "inference", "method": "chroma-lsd", "image": "yellow-real", "device": "cpu", "seconds": 0.011287875473499298, "size": [353, 768], "count": 120}
+{"event": "inference", "method": "lsd", "image": "wall-banana", "device": "cpu", "seconds": 0.020718165673315525, "size": [768, 576], "count": 797}
+{"event": "inference", "method": "edge-drawing", "image": "wall-banana", "device": "cpu", "seconds": 0.007427333854138851, "size": [768, 576], "count": 725}
+{"event": "inference", "method": "slic", "image": "wall-banana", "device": "cpu", "seconds": 0.1596322925761342, "size": [768, 576], "count": 206}
+{"event": "inference", "method": "chroma-lsd", "image": "wall-banana", "device": "cpu", "seconds": 0.020029750652611256, "size": [768, 576], "count": 397}
+{"event": "inference", "method": "lsd", "image": "wall-red-blue", "device": "cpu", "seconds": 0.022164417430758476, "size": [576, 768], "count": 735}
+{"event": "inference", "method": "edge-drawing", "image": "wall-red-blue", "device": "cpu", "seconds": 0.006687541492283344, "size": [576, 768], "count": 671}
+{"event": "inference", "method": "slic", "image": "wall-red-blue", "device": "cpu", "seconds": 0.1574119171127677, "size": [576, 768], "count": 208}
+{"event": "inference", "method": "chroma-lsd", "image": "wall-red-blue", "device": "cpu", "seconds": 0.02008987497538328, "size": [576, 768], "count": 351}
+{"event": "inference", "method": "lsd", "image": "wc-render-1", "device": "cpu", "seconds": 0.0180700421333313, "size": [768, 768], "count": 305}
+{"event": "inference", "method": "edge-drawing", "image": "wc-render-1", "device": "cpu", "seconds": 0.005265415646135807, "size": [768, 768], "count": 304}
+{"event": "inference", "method": "slic", "image": "wc-render-1", "device": "cpu", "seconds": 0.23051149956882, "size": [768, 768], "count": 242}
+{"event": "inference", "method": "chroma-lsd", "image": "wc-render-1", "device": "cpu", "seconds": 0.02193854097276926, "size": [768, 768], "count": 236}
+{"event": "inference", "method": "lsd", "image": "wc-render-2", "device": "cpu", "seconds": 0.017153166234493256, "size": [768, 768], "count": 226}
+{"event": "inference", "method": "edge-drawing", "image": "wc-render-2", "device": "cpu", "seconds": 0.0049242498353123665, "size": [768, 768], "count": 213}
+{"event": "inference", "method": "slic", "image": "wc-render-2", "device": "cpu", "seconds": 0.199068708345294, "size": [768, 768], "count": 231}
+{"event": "inference", "method": "chroma-lsd", "image": "wc-render-2", "device": "cpu", "seconds": 0.018815250135958195, "size": [768, 768], "count": 55}
+{"event": "inference", "method": "lsd", "image": "wc-render-3", "device": "cpu", "seconds": 0.017488500103354454, "size": [768, 768], "count": 382}
+{"event": "inference", "method": "edge-drawing", "image": "wc-render-3", "device": "cpu", "seconds": 0.0053475406020879745, "size": [768, 768], "count": 395}
+{"event": "inference", "method": "slic", "image": "wc-render-3", "device": "cpu", "seconds": 0.1998161654919386, "size": [768, 768], "count": 229}
+{"event": "inference", "method": "chroma-lsd", "image": "wc-render-3", "device": "cpu", "seconds": 0.01996670849621296, "size": [768, 768], "count": 117}
+{"event": "inference", "method": "lsd", "image": "wc-render-4", "device": "cpu", "seconds": 0.018609208054840565, "size": [768, 768], "count": 373}
+{"event": "inference", "method": "edge-drawing", "image": "wc-render-4", "device": "cpu", "seconds": 0.004655040800571442, "size": [768, 768], "count": 329}
+{"event": "inference", "method": "slic", "image": "wc-render-4", "device": "cpu", "seconds": 0.20789312478154898, "size": [768, 768], "count": 222}
+{"event": "inference", "method": "chroma-lsd", "image": "wc-render-4", "device": "cpu", "seconds": 0.01865291688591242, "size": [768, 768], "count": 203}
+{"event": "inference", "method": "lsd", "image": "yellow-detail", "device": "cpu", "seconds": 0.015263959765434265, "size": [768, 576], "count": 283}
+{"event": "inference", "method": "edge-drawing", "image": "yellow-detail", "device": "cpu", "seconds": 0.004835417494177818, "size": [768, 576], "count": 282}
+{"event": "inference", "method": "slic", "image": "yellow-detail", "device": "cpu", "seconds": 0.14913070853799582, "size": [768, 576], "count": 237}
+{"event": "inference", "method": "chroma-lsd", "image": "yellow-detail", "device": "cpu", "seconds": 0.01891404204070568, "size": [768, 576], "count": 100}
+{"event": "load", "method": "moge-s", "model": "Ruicheng/moge-2-vits-normal", "device": "mps", "seconds": 283.89301466662437}
+{"event": "inference", "method": "moge-s", "image": "yellow-real", "device": "mps", "seconds": 3.516515292227268, "size": [353, 768], "finite": {"points": 1.0, "intrinsics": 1.0, "depth": 1.0, "mask": 1.0, "normal": 1.0}}
+{"event": "inference", "method": "moge-s", "image": "wall-banana", "device": "mps", "seconds": 0.3194880001246929, "size": [768, 576], "finite": {"points": 1.0, "intrinsics": 1.0, "depth": 1.0, "mask": 1.0, "normal": 1.0}}
+{"event": "inference", "method": "moge-s", "image": "wall-red-blue", "device": "mps", "seconds": 0.2378229582682252, "size": [576, 768], "finite": {"points": 1.0, "intrinsics": 1.0, "depth": 1.0, "mask": 1.0, "normal": 1.0}}
+{"event": "inference", "method": "moge-s", "image": "wc-render-1", "device": "mps", "seconds": 0.17282225005328655, "size": [768, 768], "finite": {"points": 0.6257731119791666, "intrinsics": 1.0, "depth": 0.6257731119791666, "mask": 1.0, "normal": 1.0}}
+{"event": "inference", "method": "moge-s", "image": "wc-render-2", "device": "mps", "seconds": 0.1319660833105445, "size": [768, 768], "finite": {"points": 0.9186994764539931, "intrinsics": 1.0, "depth": 0.9186994764539931, "mask": 1.0, "normal": 1.0}}
+{"event": "inference", "method": "moge-s", "image": "wc-render-3", "device": "mps", "seconds": 0.1349523337557912, "size": [768, 768], "finite": {"points": 0.6994611952039931, "intrinsics": 1.0, "depth": 0.6994611952039931, "mask": 1.0, "normal": 1.0}}
+{"event": "inference", "method": "moge-s", "image": "wc-render-4", "device": "mps", "seconds": 0.11968404240906239, "size": [768, 768], "finite": {"points": 0.6215074327256944, "intrinsics": 1.0, "depth": 0.6215074327256944, "mask": 1.0, "normal": 1.0}}
+{"event": "inference", "method": "moge-s", "image": "yellow-detail", "device": "mps", "seconds": 0.353536082431674, "size": [768, 576], "finite": {"points": 1.0, "intrinsics": 1.0, "depth": 1.0, "mask": 1.0, "normal": 1.0}}
+{"event": "load", "method": "dav2", "model": "depth-anything/Depth-Anything-V2-Small-hf", "device": "mps", "seconds": 451.44738916680217}
+{"event": "inference", "method": "dav2", "image": "yellow-real", "device": "mps", "seconds": 0.9636428337544203, "size": [353, 768], "finite": {"depth": 1.0}}
+{"event": "inference", "method": "dav2", "image": "wall-banana", "device": "mps", "seconds": 0.12548791617155075, "size": [768, 576], "finite": {"depth": 1.0}}
+{"event": "inference", "method": "dav2", "image": "wall-red-blue", "device": "mps", "seconds": 0.06395129207521677, "size": [576, 768], "finite": {"depth": 1.0}}
+{"event": "inference", "method": "dav2", "image": "wc-render-1", "device": "mps", "seconds": 0.11939662415534258, "size": [768, 768], "finite": {"depth": 1.0}}
+{"event": "inference", "method": "dav2", "image": "wc-render-2", "device": "mps", "seconds": 0.030051790177822113, "size": [768, 768], "finite": {"depth": 1.0}}
+{"event": "inference", "method": "dav2", "image": "wc-render-3", "device": "mps", "seconds": 0.030583499930799007, "size": [768, 768], "finite": {"depth": 1.0}}
+{"event": "inference", "method": "dav2", "image": "wc-render-4", "device": "mps", "seconds": 0.030197500251233578, "size": [768, 768], "finite": {"depth": 1.0}}
+{"event": "inference", "method": "dav2", "image": "yellow-detail", "device": "mps", "seconds": 0.04110450018197298, "size": [768, 576], "finite": {"depth": 1.0}}
+{"event": "prototype", "image": "yellow-real", "geometry": "moge-s", "masks": "none", "seconds": 0.2863384587690234, "line_count": 25, "objects": []}
+{"event": "prototype", "image": "wall-banana", "geometry": "moge-s", "masks": "none", "seconds": 0.21723079215735197, "line_count": 58, "objects": []}
+{"event": "prototype", "image": "wall-red-blue", "geometry": "moge-s", "masks": "none", "seconds": 0.2119759162887931, "line_count": 58, "objects": []}
+{"event": "prototype", "image": "wc-render-1", "geometry": "moge-s", "masks": "none", "seconds": 0.22659829165786505, "line_count": 7, "objects": []}
+{"event": "prototype", "image": "wc-render-2", "geometry": "moge-s", "masks": "none", "seconds": 0.22568929195404053, "line_count": 13, "objects": []}
+{"event": "prototype", "image": "wc-render-3", "geometry": "moge-s", "masks": "none", "seconds": 0.23513987474143505, "line_count": 6, "objects": []}
+{"event": "prototype", "image": "wc-render-4", "geometry": "moge-s", "masks": "none", "seconds": 0.22432187478989363, "line_count": 15, "objects": []}
+{"event": "prototype", "image": "yellow-detail", "geometry": "moge-s", "masks": "none", "seconds": 0.21574966609477997, "line_count": 48, "objects": []}
+{"event": "load", "method": "slimsam", "model": "Zigeng/SlimSAM-uniform-77", "device": "mps", "seconds": 2.4964544996619225}
+{"event": "error", "method": "slimsam", "image": "yellow-real", "error": "TypeError(\"Cannot convert a MPS Tensor to float64 dtype as the MPS framework doesn't support float64. Please use float32 instead.\")"}
+{"event": "error", "method": "slimsam", "image": "wall-banana", "error": "TypeError(\"Cannot convert a MPS Tensor to float64 dtype as the MPS framework doesn't support float64. Please use float32 instead.\")"}
+{"event": "error", "method": "slimsam", "image": "wall-red-blue", "error": "TypeError(\"Cannot convert a MPS Tensor to float64 dtype as the MPS framework doesn't support float64. Please use float32 instead.\")"}
+{"event": "error", "method": "slimsam", "image": "wc-render-1", "error": "TypeError(\"Cannot convert a MPS Tensor to float64 dtype as the MPS framework doesn't support float64. Please use float32 instead.\")"}
+{"event": "error", "method": "slimsam", "image": "wc-render-2", "error": "TypeError(\"Cannot convert a MPS Tensor to float64 dtype as the MPS framework doesn't support float64. Please use float32 instead.\")"}
+{"event": "error", "method": "slimsam", "image": "wc-render-3", "error": "TypeError(\"Cannot convert a MPS Tensor to float64 dtype as the MPS framework doesn't support float64. Please use float32 instead.\")"}
+{"event": "error", "method": "slimsam", "image": "wc-render-4", "error": "TypeError(\"Cannot convert a MPS Tensor to float64 dtype as the MPS framework doesn't support float64. Please use float32 instead.\")"}
+{"event": "error", "method": "slimsam", "image": "yellow-detail", "error": "TypeError(\"Cannot convert a MPS Tensor to float64 dtype as the MPS framework doesn't support float64. Please use float32 instead.\")"}
+{"event": "load", "method": "slimsam", "model": "Zigeng/SlimSAM-uniform-77", "device": "mps", "seconds": 3.0493360413238406}
+{"event": "inference", "method": "slimsam", "image": "yellow-real", "device": "mps", "seconds": 3.9837754173204303, "scores": [[0.9297049045562744, 0.88704514503479, 0.7915645837783813], [0.9845418334007263, 0.987323522567749, 0.9493544101715088], [0.9886212348937988, 0.9924212694168091, 0.9268636703491211]], "prompt_count": 3, "prompt_type": "human boxes; no facets"}
+{"event": "inference", "method": "slimsam", "image": "wall-banana", "device": "mps", "seconds": 0.5413531670346856, "scores": [[0.9973951578140259, 1.0050562620162964, 1.0019906759262085], [0.977906346321106, 0.9843319654464722, 0.9834325313568115], [0.8490173816680908, 0.8641585111618042, 0.8125869035720825]], "prompt_count": 3, "prompt_type": "human boxes; no facets"}
+{"event": "inference", "method": "slimsam", "image": "wall-red-blue", "device": "mps", "seconds": 0.5360067915171385, "scores": [[0.6574503183364868, 0.7171624302864075, 0.7110095024108887], [0.946612536907196, 0.9160110354423523, 0.6668767929077148]], "prompt_count": 2, "prompt_type": "human boxes; no facets"}
+{"event": "inference", "method": "slimsam", "image": "wc-render-1", "device": "mps", "seconds": 0.3917692080140114, "scores": [[0.9781286716461182, 0.9831298589706421, 0.970353364944458], [0.9824776649475098, 0.9940045475959778, 0.9682662487030029]], "prompt_count": 2, "prompt_type": "human boxes; no facets"}
+{"event": "inference", "method": "slimsam", "image": "wc-render-2", "device": "mps", "seconds": 0.94106649979949, "scores": [[0.9715582132339478, 0.9748212695121765, 0.7329095602035522]], "prompt_count": 1, "prompt_type": "human boxes; no facets"}
+{"event": "inference", "method": "slimsam", "image": "wc-render-3", "device": "mps", "seconds": 0.5208065835759044, "scores": [[0.9673000574111938, 0.9271026253700256, 0.729534387588501]], "prompt_count": 1, "prompt_type": "human boxes; no facets"}
+{"event": "inference", "method": "slimsam", "image": "wc-render-4", "device": "mps", "seconds": 0.38777654245495796, "scores": [[0.9928414821624756, 1.000327229499817, 0.9179705381393433]], "prompt_count": 1, "prompt_type": "human boxes; no facets"}
+{"event": "inference", "method": "slimsam", "image": "yellow-detail", "device": "mps", "seconds": 0.3944774167612195, "scores": [[0.9759197235107422, 0.9606664180755615, 0.932186484336853], [1.0042059421539307, 0.999798595905304, 0.925178050994873], [0.9892838597297668, 0.9952962398529053, 0.976578950881958]], "prompt_count": 3, "prompt_type": "human boxes; no facets"}
+{"event": "prototype", "image": "yellow-real", "geometry": "moge-s", "masks": "slimsam", "seconds": 0.5025112917646766, "line_count": 25, "objects": [{"kind": "uncertain", "faces": 1}, {"kind": "planes", "faces": 10}, {"kind": "planes", "faces": 8}]}
+{"event": "prototype", "image": "wall-banana", "geometry": "moge-s", "masks": "slimsam", "seconds": 0.48454387579113245, "line_count": 58, "objects": [{"kind": "curved", "faces": null}, {"kind": "planes", "faces": 10}, {"kind": "planes", "faces": 3}]}
+{"event": "prototype", "image": "wall-red-blue", "geometry": "moge-s", "masks": "slimsam", "seconds": 0.3738544164225459, "line_count": 58, "objects": [{"kind": "planes", "faces": 3}, {"kind": "uncertain", "faces": 1}]}
+{"event": "prototype", "image": "wc-render-1", "geometry": "moge-s", "masks": "slimsam", "seconds": 0.33358754217624664, "line_count": 7, "objects": [{"kind": "uncertain", "faces": 1}, {"kind": "curved", "faces": null}]}
+{"event": "prototype", "image": "wc-render-2", "geometry": "moge-s", "masks": "slimsam", "seconds": 0.4088863329961896, "line_count": 13, "objects": [{"kind": "planes", "faces": 10}]}
+{"event": "prototype", "image": "wc-render-3", "geometry": "moge-s", "masks": "slimsam", "seconds": 0.3225103747099638, "line_count": 6, "objects": [{"kind": "uncertain", "faces": 1}]}
+{"event": "prototype", "image": "wc-render-4", "geometry": "moge-s", "masks": "slimsam", "seconds": 0.2519705416634679, "line_count": 15, "objects": [{"kind": "curved", "faces": null}]}
+{"event": "prototype", "image": "yellow-detail", "geometry": "moge-s", "masks": "slimsam", "seconds": 0.6272463332861662, "line_count": 48, "objects": [{"kind": "planes", "faces": 2}, {"kind": "planes", "faces": 7}, {"kind": "planes", "faces": 9}]}
+{"event": "load", "method": "sam2", "model": "facebook/sam2.1-hiera-tiny", "device": "mps", "seconds": 16.259722707793117}
+{"event": "inference", "method": "sam2", "image": "yellow-real", "device": "mps", "seconds": 1.4322338746860623, "scores": [[0.8791435956954956, 0.8801882863044739, 0.9276448488235474], [0.9469870328903198, 0.9793327450752258, 0.9827240109443665], [0.9627875089645386, 0.9777047634124756, 0.9841234087944031]], "prompt_count": 3, "prompt_type": "human boxes; no facets"}
+{"event": "inference", "method": "sam2", "image": "wall-banana", "device": "mps", "seconds": 0.13435149937868118, "scores": [[0.9817242622375488, 0.9882140159606934, 0.9910855889320374], [0.9730163216590881, 0.9785964488983154, 0.9844079613685608], [0.779015302658081, 0.8307501077651978, 0.8946489691734314]], "prompt_count": 3, "prompt_type": "human boxes; no facets"}
+{"event": "inference", "method": "sam2", "image": "wall-red-blue", "device": "mps", "seconds": 0.09428574983030558, "scores": [[0.84709233045578, 0.9543555974960327, 0.9789797067642212], [0.9106644988059998, 0.9540109634399414, 0.9524579644203186]], "prompt_count": 2, "prompt_type": "human boxes; no facets"}
+{"event": "inference", "method": "sam2", "image": "wc-render-1", "device": "mps", "seconds": 0.09591191541403532, "scores": [[0.8651506304740906, 0.9752081632614136, 0.9788534045219421], [0.9143911600112915, 0.9746962189674377, 0.9790933132171631]], "prompt_count": 2, "prompt_type": "human boxes; no facets"}
+{"event": "inference", "method": "sam2", "image": "wc-render-2", "device": "mps", "seconds": 0.09071816690266132, "scores": [[0.3375381827354431, 0.8852693438529968, 0.7621476054191589]], "prompt_count": 1, "prompt_type": "human boxes; no facets"}
+{"event": "inference", "method": "sam2", "image": "wc-render-3", "device": "mps", "seconds": 0.09127262514084578, "scores": [[0.8267026543617249, 0.5752073526382446, 0.857502818107605]], "prompt_count": 1, "prompt_type": "human boxes; no facets"}
+{"event": "inference", "method": "sam2", "image": "wc-render-4", "device": "mps", "seconds": 0.09161170851439238, "scores": [[0.8882787823677063, 0.9751011729240417, 0.9853481650352478]], "prompt_count": 1, "prompt_type": "human boxes; no facets"}
+{"event": "inference", "method": "sam2", "image": "yellow-detail", "device": "mps", "seconds": 0.09891575016081333, "scores": [[0.9528226852416992, 0.9128857254981995, 0.9683228731155396], [0.9803466796875, 0.9613848924636841, 0.9842987060546875], [0.9581851363182068, 0.9701038002967834, 0.9823435544967651]], "prompt_count": 3, "prompt_type": "human boxes; no facets"}
+{"event": "load", "method": "slimsam", "model": "Zigeng/SlimSAM-uniform-77", "device": "mps", "seconds": 3.130507417023182}
+{"event": "inference", "method": "slimsam", "image": "yellow-real", "device": "mps", "seconds": 4.135037708096206, "scores": [[0.9297049045562744, 0.88704514503479, 0.7915645837783813], [0.9845418334007263, 0.987323522567749, 0.9493544101715088], [0.9886212348937988, 0.9924212694168091, 0.9268636703491211]], "prompt_count": 3, "prompt_type": "human boxes; no facets"}
+{"event": "inference", "method": "slimsam", "image": "wall-banana", "device": "mps", "seconds": 0.5457221250981092, "scores": [[0.9973951578140259, 1.0050562620162964, 1.0019906759262085], [0.977906346321106, 0.9843319654464722, 0.9834325313568115], [0.8490173816680908, 0.8641585111618042, 0.8125869035720825]], "prompt_count": 3, "prompt_type": "human boxes; no facets"}
+{"event": "inference", "method": "slimsam", "image": "wall-red-blue", "device": "mps", "seconds": 0.510493416339159, "scores": [[0.9627023935317993, 0.922761857509613, 0.8355348110198975], [0.9705073833465576, 0.9845549464225769, 0.9830936193466187]], "prompt_count": 2, "prompt_type": "human boxes; no facets"}
+{"event": "inference", "method": "slimsam", "image": "wc-render-1", "device": "mps", "seconds": 0.7463069586083293, "scores": [[0.9781286716461182, 0.9831298589706421, 0.970353364944458], [0.9824776649475098, 0.9940045475959778, 0.9682662487030029]], "prompt_count": 2, "prompt_type": "human boxes; no facets"}
+{"event": "inference", "method": "slimsam", "image": "wc-render-2", "device": "mps", "seconds": 1.1797096254304051, "scores": [[0.9715582132339478, 0.9748212695121765, 0.7329095602035522]], "prompt_count": 1, "prompt_type": "human boxes; no facets"}
+{"event": "inference", "method": "slimsam", "image": "wc-render-3", "device": "mps", "seconds": 0.8263293337076902, "scores": [[0.9673000574111938, 0.9271026253700256, 0.729534387588501]], "prompt_count": 1, "prompt_type": "human boxes; no facets"}
+{"event": "inference", "method": "slimsam", "image": "wc-render-4", "device": "mps", "seconds": 0.4565627919510007, "scores": [[0.9928414821624756, 1.000327229499817, 0.9179705381393433]], "prompt_count": 1, "prompt_type": "human boxes; no facets"}
+{"event": "inference", "method": "slimsam", "image": "yellow-detail", "device": "mps", "seconds": 0.37923670932650566, "scores": [[0.9759197235107422, 0.9606664180755615, 0.932186484336853], [1.0042059421539307, 0.999798595905304, 0.925178050994873], [0.9892838597297668, 0.9952962398529053, 0.976578950881958]], "prompt_count": 3, "prompt_type": "human boxes; no facets"}
+{"event": "prototype", "image": "yellow-real", "geometry": "moge-s", "masks": "slimsam", "seconds": 0.403913333080709, "line_count": 25, "objects": [{"kind": "uncertain", "faces": 1}, {"kind": "planes", "faces": 10}, {"kind": "curved", "faces": null}]}
+{"event": "prototype", "image": "wall-banana", "geometry": "moge-s", "masks": "slimsam", "seconds": 0.33993858378380537, "line_count": 58, "objects": [{"kind": "curved", "faces": null}, {"kind": "curved", "faces": null}, {"kind": "planes", "faces": 3}]}
+{"event": "prototype", "image": "wall-red-blue", "geometry": "moge-s", "masks": "slimsam", "seconds": 0.30084474943578243, "line_count": 58, "objects": [{"kind": "curved", "faces": null}, {"kind": "uncertain", "faces": 1}]}
+{"event": "prototype", "image": "wc-render-1", "geometry": "moge-s", "masks": "slimsam", "seconds": 0.3379402495920658, "line_count": 7, "objects": [{"kind": "uncertain", "faces": 1}, {"kind": "curved", "faces": null}]}
+{"event": "prototype", "image": "wc-render-2", "geometry": "moge-s", "masks": "slimsam", "seconds": 0.27660104259848595, "line_count": 13, "objects": [{"kind": "curved", "faces": null}]}
+{"event": "prototype", "image": "wc-render-3", "geometry": "moge-s", "masks": "slimsam", "seconds": 0.2940669571980834, "line_count": 6, "objects": [{"kind": "uncertain", "faces": 1}]}
+{"event": "prototype", "image": "wc-render-4", "geometry": "moge-s", "masks": "slimsam", "seconds": 0.25365070812404156, "line_count": 15, "objects": [{"kind": "curved", "faces": null}]}
+{"event": "prototype", "image": "yellow-detail", "geometry": "moge-s", "masks": "slimsam", "seconds": 0.5919852498918772, "line_count": 48, "objects": [{"kind": "planes", "faces": 2}, {"kind": "planes", "faces": 7}, {"kind": "planes", "faces": 9}]}
+{"event": "prototype", "image": "yellow-real", "geometry": "moge-s", "masks": "sam2", "seconds": 0.47040416579693556, "line_count": 25, "objects": [{"kind": "uncertain", "faces": 1}, {"kind": "planes", "faces": 9}, {"kind": "curved", "faces": null}]}
+{"event": "prototype", "image": "wall-banana", "geometry": "moge-s", "masks": "sam2", "seconds": 0.43686495814472437, "line_count": 58, "objects": [{"kind": "curved", "faces": null}, {"kind": "curved", "faces": null}, {"kind": "planes", "faces": 6}]}
+{"event": "prototype", "image": "wall-red-blue", "geometry": "moge-s", "masks": "sam2", "seconds": 0.3422082085162401, "line_count": 58, "objects": [{"kind": "curved", "faces": null}, {"kind": "uncertain", "faces": 1}]}
+{"event": "prototype", "image": "wc-render-1", "geometry": "moge-s", "masks": "sam2", "seconds": 0.3880223333835602, "line_count": 7, "objects": [{"kind": "uncertain", "faces": 1}, {"kind": "curved", "faces": null}]}
+{"event": "prototype", "image": "wc-render-2", "geometry": "moge-s", "masks": "sam2", "seconds": 0.29731062427163124, "line_count": 13, "objects": [{"kind": "curved", "faces": null}]}
+{"event": "prototype", "image": "wc-render-3", "geometry": "moge-s", "masks": "sam2", "seconds": 0.3450910830870271, "line_count": 6, "objects": [{"kind": "uncertain", "faces": 1}]}
+{"event": "prototype", "image": "wc-render-4", "geometry": "moge-s", "masks": "sam2", "seconds": 0.275434416718781, "line_count": 15, "objects": [{"kind": "curved", "faces": null}]}
+{"event": "prototype", "image": "yellow-detail", "geometry": "moge-s", "masks": "sam2", "seconds": 0.6808186247944832, "line_count": 48, "objects": [{"kind": "planes", "faces": 3}, {"kind": "planes", "faces": 8}, {"kind": "planes", "faces": 9}]}
+{"event": "load", "method": "deeplsd", "seconds": 0.19994679186493158, "device": "mps"}
+{"event": "inference", "method": "deeplsd", "image": "yellow-real", "seconds": 0.3432469591498375, "device": "mps", "count": 163}
+{"event": "inference", "method": "deeplsd", "image": "wall-banana", "seconds": 0.1627962924540043, "device": "mps", "count": 350}
+{"event": "inference", "method": "deeplsd", "image": "wall-red-blue", "seconds": 0.15015937481075525, "device": "mps", "count": 305}
+{"event": "inference", "method": "deeplsd", "image": "wc-render-1", "seconds": 0.17854512482881546, "device": "mps", "count": 157}
+{"event": "inference", "method": "deeplsd", "image": "wc-render-2", "seconds": 0.15413804072886705, "device": "mps", "count": 101}
+{"event": "inference", "method": "deeplsd", "image": "wc-render-3", "seconds": 0.16134154237806797, "device": "mps", "count": 191}
+{"event": "inference", "method": "deeplsd", "image": "wc-render-4", "seconds": 0.15644970815628767, "device": "mps", "count": 160}
+{"event": "inference", "method": "deeplsd", "image": "yellow-detail", "seconds": 0.11936150025576353, "device": "mps", "count": 139}
+{"event": "prototype", "image": "yellow-real", "geometry": "moge-s", "masks": "sam2", "seconds": 0.489286333322525, "line_count": 27, "objects": [{"kind": "uncertain", "faces": 1}, {"kind": "planes", "faces": 9}, {"kind": "curved", "faces": null}]}
+{"event": "prototype", "image": "wall-banana", "geometry": "moge-s", "masks": "sam2", "seconds": 0.4860542081296444, "line_count": 61, "objects": [{"kind": "curved", "faces": null}, {"kind": "curved", "faces": null}, {"kind": "planes", "faces": 6}]}
+{"event": "prototype", "image": "wall-red-blue", "geometry": "moge-s", "masks": "sam2", "seconds": 0.35726699978113174, "line_count": 62, "objects": [{"kind": "curved", "faces": null}, {"kind": "uncertain", "faces": 1}]}
+{"event": "prototype", "image": "wc-render-1", "geometry": "moge-s", "masks": "sam2", "seconds": 0.40337962470948696, "line_count": 7, "objects": [{"kind": "uncertain", "faces": 1}, {"kind": "curved", "faces": null}]}
+{"event": "prototype", "image": "wc-render-2", "geometry": "moge-s", "masks": "sam2", "seconds": 0.26453554164618254, "line_count": 13, "objects": [{"kind": "curved", "faces": null}]}
+{"event": "prototype", "image": "wc-render-3", "geometry": "moge-s", "masks": "sam2", "seconds": 0.2995402915403247, "line_count": 8, "objects": [{"kind": "uncertain", "faces": 1}]}
+{"event": "prototype", "image": "wc-render-4", "geometry": "moge-s", "masks": "sam2", "seconds": 0.23915649950504303, "line_count": 18, "objects": [{"kind": "curved", "faces": null}]}
+{"event": "prototype", "image": "yellow-detail", "geometry": "moge-s", "masks": "sam2", "seconds": 0.6964822094887495, "line_count": 49, "objects": [{"kind": "planes", "faces": 3}, {"kind": "planes", "faces": 8}, {"kind": "planes", "faces": 8}]}
+{"event": "load", "method": "sold2", "seconds": 0.9053149176761508, "device": "mps"}
+{"event": "load", "method": "moge-l", "model": "Ruicheng/moge-2-vitl-normal", "device": "mps", "seconds": 3.2877894174307585}
+{"event": "inference", "method": "sold2", "image": "yellow-real", "seconds": 2.489849708043039, "device": "mps", "count": 113}
+{"event": "inference", "method": "sold2", "image": "wall-banana", "seconds": 0.7503820843994617, "device": "mps", "count": 111}
+{"event": "inference", "method": "moge-l", "image": "yellow-real", "device": "mps", "seconds": 1.6218380825594068, "size": [353, 768], "finite": {"points": 1.0, "intrinsics": 1.0, "depth": 1.0, "mask": 1.0, "normal": 1.0}}
+{"event": "inference", "method": "sold2", "image": "wall-red-blue", "seconds": 1.2217721669003367, "device": "mps", "count": 146}
+{"event": "inference", "method": "moge-l", "image": "wall-banana", "device": "mps", "seconds": 0.40353658329695463, "size": [768, 576], "finite": {"points": 1.0, "intrinsics": 1.0, "depth": 1.0, "mask": 1.0, "normal": 1.0}}
+{"event": "inference", "method": "sold2", "image": "wc-render-1", "seconds": 0.7251001251861453, "device": "mps", "count": 123}
+{"event": "inference", "method": "moge-l", "image": "wall-red-blue", "device": "mps", "seconds": 0.4620624165982008, "size": [576, 768], "finite": {"points": 1.0, "intrinsics": 1.0, "depth": 1.0, "mask": 1.0, "normal": 1.0}}
+{"event": "inference", "method": "sold2", "image": "wc-render-2", "seconds": 0.7066443348303437, "device": "mps", "count": 101}
+{"event": "inference", "method": "moge-l", "image": "wc-render-1", "device": "mps", "seconds": 0.36911920830607414, "size": [768, 768], "finite": {"points": 0.6244252522786459, "intrinsics": 1.0, "depth": 0.6244252522786459, "mask": 1.0, "normal": 1.0}}
+{"event": "inference", "method": "sold2", "image": "wc-render-3", "seconds": 0.8121903333812952, "device": "mps", "count": 168}
+{"event": "inference", "method": "moge-l", "image": "wc-render-2", "device": "mps", "seconds": 0.3422823753207922, "size": [768, 768], "finite": {"points": 0.9666307237413194, "intrinsics": 1.0, "depth": 0.9666307237413194, "mask": 1.0, "normal": 1.0}}
+{"event": "inference", "method": "sold2", "image": "wc-render-4", "seconds": 0.7604052908718586, "device": "mps", "count": 53}
+{"event": "inference", "method": "moge-l", "image": "wc-render-3", "device": "mps", "seconds": 0.35857429169118404, "size": [768, 768], "finite": {"points": 0.8315633138020834, "intrinsics": 1.0, "depth": 0.8315633138020834, "mask": 1.0, "normal": 1.0}}
+{"event": "inference", "method": "sold2", "image": "yellow-detail", "seconds": 0.6367459585890174, "device": "mps", "count": 67}
+{"event": "inference", "method": "moge-l", "image": "wc-render-4", "device": "mps", "seconds": 0.37052191607654095, "size": [768, 768], "finite": {"points": 0.6942409939236112, "intrinsics": 1.0, "depth": 0.6942409939236112, "mask": 1.0, "normal": 1.0}}
+{"event": "inference", "method": "moge-l", "image": "yellow-detail", "device": "mps", "seconds": 0.34164233319461346, "size": [768, 576], "finite": {"points": 1.0, "intrinsics": 1.0, "depth": 1.0, "mask": 1.0, "normal": 1.0}}
+{"event": "load", "method": "metric3d", "device": "mps", "seconds": 1.1503942497074604}
+{"event": "inference", "method": "metric3d", "image": "yellow-real", "seconds": 1.0456592496484518, "device": "mps", "depth_units": "canonical; camera focal unknown"}
+{"event": "inference", "method": "metric3d", "image": "wall-banana", "seconds": 0.2067395830526948, "device": "mps", "depth_units": "canonical; camera focal unknown"}
+{"event": "inference", "method": "metric3d", "image": "wall-red-blue", "seconds": 0.17471929173916578, "device": "mps", "depth_units": "canonical; camera focal unknown"}
+{"event": "inference", "method": "metric3d", "image": "wc-render-1", "seconds": 0.17020600009709597, "device": "mps", "depth_units": "canonical; camera focal unknown"}
+{"event": "inference", "method": "metric3d", "image": "wc-render-2", "seconds": 0.1737231658771634, "device": "mps", "depth_units": "canonical; camera focal unknown"}
+{"event": "inference", "method": "metric3d", "image": "wc-render-3", "seconds": 0.17394945863634348, "device": "mps", "depth_units": "canonical; camera focal unknown"}
+{"event": "inference", "method": "metric3d", "image": "wc-render-4", "seconds": 0.1934485835954547, "device": "mps", "depth_units": "canonical; camera focal unknown"}
+{"event": "inference", "method": "metric3d", "image": "yellow-detail", "seconds": 0.1724775405600667, "device": "mps", "depth_units": "canonical; camera focal unknown"}
+{"event": "prototype", "image": "yellow-real", "geometry": "moge-l", "masks": "sam2", "seconds": 0.6141410414129496, "line_count": 39, "objects": [{"kind": "planes", "faces": 6}, {"kind": "planes", "faces": 9}, {"kind": "planes", "faces": 7}]}
+{"event": "prototype", "image": "wall-banana", "geometry": "moge-l", "masks": "sam2", "seconds": 0.479178374633193, "line_count": 70, "objects": [{"kind": "curved", "faces": null}, {"kind": "curved", "faces": null}, {"kind": "planes", "faces": 7}]}
+{"event": "prototype", "image": "wall-red-blue", "geometry": "moge-l", "masks": "sam2", "seconds": 0.6151042087003589, "line_count": 98, "objects": [{"kind": "planes", "faces": 8}, {"kind": "planes", "faces": 3}]}
+{"event": "prototype", "image": "wc-render-1", "geometry": "moge-l", "masks": "sam2", "seconds": 0.39993083477020264, "line_count": 23, "objects": [{"kind": "uncertain", "faces": 1}, {"kind": "curved", "faces": null}]}
+{"event": "prototype", "image": "wc-render-2", "geometry": "moge-l", "masks": "sam2", "seconds": 0.33866191655397415, "line_count": 28, "objects": [{"kind": "curved", "faces": null}]}
+{"event": "prototype", "image": "wc-render-3", "geometry": "moge-l", "masks": "sam2", "seconds": 0.34810666646808386, "line_count": 45, "objects": [{"kind": "curved", "faces": null}]}
+{"event": "prototype", "image": "wc-render-4", "geometry": "moge-l", "masks": "sam2", "seconds": 0.2753190007060766, "line_count": 29, "objects": [{"kind": "curved", "faces": null}]}
+{"event": "prototype", "image": "yellow-detail", "geometry": "moge-l", "masks": "sam2", "seconds": 0.988499166443944, "line_count": 49, "objects": [{"kind": "planes", "faces": 8}, {"kind": "planes", "faces": 8}, {"kind": "planes", "faces": 9}]}
+{"event": "prototype", "image": "yellow-real", "geometry": "metric3d", "masks": "sam2", "seconds": 0.4564044578000903, "line_count": 29, "objects": [{"kind": "uncertain", "faces": 1}, {"kind": "planes", "faces": 2}, {"kind": "planes", "faces": 2}]}
+{"event": "prototype", "image": "wall-banana", "geometry": "metric3d", "masks": "sam2", "seconds": 0.45195925049483776, "line_count": 64, "objects": [{"kind": "curved", "faces": null}, {"kind": "curved", "faces": null}, {"kind": "planes", "faces": 8}]}
+{"event": "prototype", "image": "wall-red-blue", "geometry": "metric3d", "masks": "sam2", "seconds": 0.4150370005518198, "line_count": 108, "objects": [{"kind": "curved", "faces": null}, {"kind": "planes", "faces": 10}]}
+{"event": "prototype", "image": "wc-render-1", "geometry": "metric3d", "masks": "sam2", "seconds": 0.41133395954966545, "line_count": 26, "objects": [{"kind": "uncertain", "faces": 1}, {"kind": "curved", "faces": null}]}
+{"event": "prototype", "image": "wc-render-2", "geometry": "metric3d", "masks": "sam2", "seconds": 0.48056770861148834, "line_count": 6, "objects": [{"kind": "uncertain", "faces": 1}]}
+{"event": "prototype", "image": "wc-render-3", "geometry": "metric3d", "masks": "sam2", "seconds": 0.45310499984771013, "line_count": 5, "objects": [{"kind": "uncertain", "faces": 1}]}
+{"event": "prototype", "image": "wc-render-4", "geometry": "metric3d", "masks": "sam2", "seconds": 0.26638704258948565, "line_count": 24, "objects": [{"kind": "curved", "faces": null}]}
+{"event": "prototype", "image": "yellow-detail", "geometry": "metric3d", "masks": "sam2", "seconds": 0.3452092921361327, "line_count": 36, "objects": [{"kind": "planes", "faces": 2}, {"kind": "curved", "faces": null}, {"kind": "curved", "faces": null}]}
+{"event": "postprocess", "method": "dav2-derived", "image": "yellow-real", "seconds": 0.40354591608047485, "assumptions": "relative inverse depth normalized to 0.5..1.5; 60 degree FOV; no metric calibration"}
+{"event": "postprocess", "method": "dav2-derived", "image": "wall-banana", "seconds": 0.5733574582263827, "assumptions": "relative inverse depth normalized to 0.5..1.5; 60 degree FOV; no metric calibration"}
+{"event": "postprocess", "method": "dav2-derived", "image": "wall-red-blue", "seconds": 0.6387207088992, "assumptions": "relative inverse depth normalized to 0.5..1.5; 60 degree FOV; no metric calibration"}
+{"event": "postprocess", "method": "dav2-derived", "image": "wc-render-1", "seconds": 0.8585964990779757, "assumptions": "relative inverse depth normalized to 0.5..1.5; 60 degree FOV; no metric calibration"}
+{"event": "postprocess", "method": "dav2-derived", "image": "wc-render-2", "seconds": 0.8685723748058081, "assumptions": "relative inverse depth normalized to 0.5..1.5; 60 degree FOV; no metric calibration"}
+{"event": "postprocess", "method": "dav2-derived", "image": "wc-render-3", "seconds": 0.7939294585958123, "assumptions": "relative inverse depth normalized to 0.5..1.5; 60 degree FOV; no metric calibration"}
+{"event": "postprocess", "method": "dav2-derived", "image": "wc-render-4", "seconds": 0.8569522500038147, "assumptions": "relative inverse depth normalized to 0.5..1.5; 60 degree FOV; no metric calibration"}
+{"event": "postprocess", "method": "dav2-derived", "image": "yellow-detail", "seconds": 0.5569277498871088, "assumptions": "relative inverse depth normalized to 0.5..1.5; 60 degree FOV; no metric calibration"}
+{"event": "prototype", "image": "yellow-real", "geometry": "dav2-derived", "masks": "slimsam", "seconds": 0.49553962517529726, "line_count": 54, "objects": [{"kind": "planes", "faces": 6}, {"kind": "curved", "faces": null}, {"kind": "curved", "faces": null}]}
+{"event": "prototype", "image": "wall-banana", "geometry": "dav2-derived", "masks": "slimsam", "seconds": 0.5311324177309871, "line_count": 82, "objects": [{"kind": "curved", "faces": null}, {"kind": "curved", "faces": null}, {"kind": "planes", "faces": 8}]}
+{"event": "prototype", "image": "wall-red-blue", "geometry": "dav2-derived", "masks": "slimsam", "seconds": 0.4314735000953078, "line_count": 135, "objects": [{"kind": "curved", "faces": null}, {"kind": "curved", "faces": null}]}
+{"event": "load", "method": "efficientsam", "device": "mps", "seconds": 0.1348474584519863}
+{"event": "prototype", "image": "wc-render-1", "geometry": "dav2-derived", "masks": "slimsam", "seconds": 0.48416008334606886, "line_count": 66, "objects": [{"kind": "curved", "faces": null}, {"kind": "curved", "faces": null}]}
+{"event": "inference", "method": "efficientsam", "image": "yellow-real", "device": "mps", "seconds": 0.38976916670799255, "prompt_count": 3, "prompt_type": "human boxes; no facets"}
+{"event": "inference", "method": "efficientsam", "image": "wall-banana", "device": "mps", "seconds": 0.0924068745225668, "prompt_count": 3, "prompt_type": "human boxes; no facets"}
+{"event": "inference", "method": "efficientsam", "image": "wall-red-blue", "device": "mps", "seconds": 0.08709608297795057, "prompt_count": 2, "prompt_type": "human boxes; no facets"}
+{"event": "prototype", "image": "wc-render-2", "geometry": "dav2-derived", "masks": "slimsam", "seconds": 0.3953606244176626, "line_count": 46, "objects": [{"kind": "curved", "faces": null}]}
+{"event": "inference", "method": "efficientsam", "image": "wc-render-1", "device": "mps", "seconds": 0.08705129195004702, "prompt_count": 2, "prompt_type": "human boxes; no facets"}
+{"event": "prototype", "image": "wc-render-3", "geometry": "dav2-derived", "masks": "slimsam", "seconds": 0.45862504094839096, "line_count": 88, "objects": [{"kind": "curved", "faces": null}]}
+{"event": "inference", "method": "efficientsam", "image": "wc-render-2", "device": "mps", "seconds": 0.4250744581222534, "prompt_count": 1, "prompt_type": "human boxes; no facets"}
+{"event": "inference", "method": "efficientsam", "image": "wc-render-3", "device": "mps", "seconds": 0.08755025081336498, "prompt_count": 1, "prompt_type": "human boxes; no facets"}
+{"event": "inference", "method": "efficientsam", "image": "wc-render-4", "device": "mps", "seconds": 0.08248679153621197, "prompt_count": 1, "prompt_type": "human boxes; no facets"}
+{"event": "prototype", "image": "wc-render-4", "geometry": "dav2-derived", "masks": "slimsam", "seconds": 0.4023455837741494, "line_count": 66, "objects": [{"kind": "curved", "faces": null}]}
+{"event": "inference", "method": "efficientsam", "image": "yellow-detail", "device": "mps", "seconds": 0.08767400030046701, "prompt_count": 3, "prompt_type": "human boxes; no facets"}
+{"event": "prototype", "image": "yellow-detail", "geometry": "dav2-derived", "masks": "slimsam", "seconds": 0.8348380420356989, "line_count": 77, "objects": [{"kind": "planes", "faces": 8}, {"kind": "planes", "faces": 9}, {"kind": "planes", "faces": 8}]}
+{"event": "load", "method": "mobilesam", "device": "mps", "seconds": 0.9262649165466428}
+{"event": "inference", "method": "mobilesam", "image": "yellow-real", "device": "mps", "seconds": 0.6876733750104904, "prompt_count": 3, "prompt_type": "human boxes; no facets"}
+{"event": "inference", "method": "mobilesam", "image": "wall-banana", "device": "mps", "seconds": 0.07858287543058395, "prompt_count": 3, "prompt_type": "human boxes; no facets"}
+{"event": "inference", "method": "mobilesam", "image": "wall-red-blue", "device": "mps", "seconds": 0.09614375047385693, "prompt_count": 2, "prompt_type": "human boxes; no facets"}
+{"event": "inference", "method": "mobilesam", "image": "wc-render-1", "device": "mps", "seconds": 0.05283570755273104, "prompt_count": 2, "prompt_type": "human boxes; no facets"}
+{"event": "inference", "method": "mobilesam", "image": "wc-render-2", "device": "mps", "seconds": 0.14833237417042255, "prompt_count": 1, "prompt_type": "human boxes; no facets"}
+{"event": "inference", "method": "mobilesam", "image": "wc-render-3", "device": "mps", "seconds": 0.048692790791392326, "prompt_count": 1, "prompt_type": "human boxes; no facets"}
+{"event": "inference", "method": "mobilesam", "image": "wc-render-4", "device": "mps", "seconds": 0.04699595831334591, "prompt_count": 1, "prompt_type": "human boxes; no facets"}
+{"event": "inference", "method": "mobilesam", "image": "yellow-detail", "device": "mps", "seconds": 0.07578945811837912, "prompt_count": 3, "prompt_type": "human boxes; no facets"}
+{"event": "load", "method": "marigold", "model": "prs-eth/marigold-normals-v1-1", "device": "mps", "seconds": 5.470269459299743}
+{"event": "inference", "method": "marigold", "image": "yellow-real", "device": "mps", "seconds": 5.992700042203069, "size": [353, 768], "finite": {"normal": 1.0}}
+{"event": "inference", "method": "marigold", "image": "wall-banana", "device": "mps", "seconds": 2.746710875071585, "size": [768, 576], "finite": {"normal": 1.0}}
+{"event": "inference", "method": "marigold", "image": "wall-red-blue", "device": "mps", "seconds": 1.2800115421414375, "size": [576, 768], "finite": {"normal": 1.0}}
+{"event": "inference", "method": "marigold", "image": "wc-render-1", "device": "mps", "seconds": 1.2061157077550888, "size": [768, 768], "finite": {"normal": 1.0}}
+{"event": "inference", "method": "marigold", "image": "wc-render-2", "device": "mps", "seconds": 0.9283247496932745, "size": [768, 768], "finite": {"normal": 1.0}}
+{"event": "inference", "method": "marigold", "image": "wc-render-3", "device": "mps", "seconds": 0.9462665831670165, "size": [768, 768], "finite": {"normal": 1.0}}
+{"event": "inference", "method": "marigold", "image": "wc-render-4", "device": "mps", "seconds": 0.9517493341118097, "size": [768, 768], "finite": {"normal": 1.0}}
+{"event": "inference", "method": "marigold", "image": "yellow-detail", "device": "mps", "seconds": 0.7069462081417441, "size": [768, 576], "finite": {"normal": 1.0}}
+{"event": "prototype", "image": "yellow-real", "geometry": "marigold", "masks": "sam2", "seconds": 0.3891367493197322, "line_count": 25, "objects": [{"kind": "uncertain", "faces": 1}, {"kind": "planes", "faces": 4}, {"kind": "uncertain", "faces": 1}]}
+{"event": "prototype", "image": "wall-banana", "geometry": "marigold", "masks": "sam2", "seconds": 0.6678938744589686, "line_count": 54, "objects": [{"kind": "planes", "faces": 10}, {"kind": "planes", "faces": 9}, {"kind": "planes", "faces": 6}]}
+{"event": "prototype", "image": "wall-red-blue", "geometry": "marigold", "masks": "sam2", "seconds": 0.4198017083108425, "line_count": 36, "objects": [{"kind": "planes", "faces": 5}, {"kind": "planes", "faces": 2}]}
+{"event": "prototype", "image": "wc-render-1", "geometry": "marigold", "masks": "sam2", "seconds": 0.3332117088139057, "line_count": 3, "objects": [{"kind": "uncertain", "faces": 1}, {"kind": "uncertain", "faces": 1}]}
+{"event": "prototype", "image": "wc-render-2", "geometry": "marigold", "masks": "sam2", "seconds": 0.23505875002592802, "line_count": 19, "objects": [{"kind": "curved", "faces": null}]}
+{"event": "prototype", "image": "wc-render-3", "geometry": "marigold", "masks": "sam2", "seconds": 0.2753570005297661, "line_count": 16, "objects": [{"kind": "uncertain", "faces": 1}]}
+{"event": "prototype", "image": "wc-render-4", "geometry": "marigold", "masks": "sam2", "seconds": 0.3000727500766516, "line_count": 6, "objects": [{"kind": "planes", "faces": 2}]}
+{"event": "prototype", "image": "yellow-detail", "geometry": "marigold", "masks": "sam2", "seconds": 0.5738171674311161, "line_count": 63, "objects": [{"kind": "planes", "faces": 7}, {"kind": "planes", "faces": 7}, {"kind": "planes", "faces": 6}]}
+{"event": "prototype", "image": "yellow-real", "geometry": "dav2-derived", "masks": "slimsam", "seconds": 0.3508143341168761, "line_count": 54, "objects": [{"kind": "uncertain", "faces": 1}, {"kind": "curved", "faces": null}, {"kind": "curved", "faces": null}]}
+{"event": "prototype", "image": "wall-banana", "geometry": "dav2-derived", "masks": "slimsam", "seconds": 0.4285384165123105, "line_count": 82, "objects": [{"kind": "curved", "faces": null}, {"kind": "curved", "faces": null}, {"kind": "planes", "faces": 6}]}
+{"event": "prototype", "image": "wall-red-blue", "geometry": "dav2-derived", "masks": "slimsam", "seconds": 0.348279582336545, "line_count": 135, "objects": [{"kind": "curved", "faces": null}, {"kind": "curved", "faces": null}]}
+{"event": "prototype", "image": "wc-render-1", "geometry": "dav2-derived", "masks": "slimsam", "seconds": 0.4199934583157301, "line_count": 66, "objects": [{"kind": "curved", "faces": null}, {"kind": "curved", "faces": null}]}
+{"event": "prototype", "image": "wc-render-2", "geometry": "dav2-derived", "masks": "slimsam", "seconds": 0.33372979145497084, "line_count": 46, "objects": [{"kind": "curved", "faces": null}]}
+{"event": "prototype", "image": "wc-render-3", "geometry": "dav2-derived", "masks": "slimsam", "seconds": 0.40132658276706934, "line_count": 88, "objects": [{"kind": "curved", "faces": null}]}
+{"event": "prototype", "image": "wc-render-4", "geometry": "dav2-derived", "masks": "slimsam", "seconds": 0.3556474596261978, "line_count": 66, "objects": [{"kind": "curved", "faces": null}]}
+{"event": "prototype", "image": "yellow-detail", "geometry": "dav2-derived", "masks": "slimsam", "seconds": 0.717952249571681, "line_count": 77, "objects": [{"kind": "planes", "faces": 8}, {"kind": "planes", "faces": 8}, {"kind": "planes", "faces": 7}]}
+{"event": "prototype", "image": "yellow-real", "geometry": "moge-s", "masks": "sam2", "seconds": 0.3934482494369149, "line_count": 27, "objects": [{"kind": "uncertain", "faces": 1}, {"kind": "planes", "faces": 9}, {"kind": "curved", "faces": null}]}
+{"event": "prototype", "image": "wall-banana", "geometry": "moge-s", "masks": "sam2", "seconds": 0.35910683311522007, "line_count": 61, "objects": [{"kind": "curved", "faces": null}, {"kind": "curved", "faces": null}, {"kind": "planes", "faces": 4}]}
+{"event": "prototype", "image": "wall-red-blue", "geometry": "moge-s", "masks": "sam2", "seconds": 0.28940833266824484, "line_count": 62, "objects": [{"kind": "curved", "faces": null}, {"kind": "uncertain", "faces": 1}]}
+{"event": "prototype", "image": "wc-render-1", "geometry": "moge-s", "masks": "sam2", "seconds": 0.31052529253065586, "line_count": 7, "objects": [{"kind": "uncertain", "faces": 1}, {"kind": "curved", "faces": null}]}
+{"event": "prototype", "image": "wc-render-2", "geometry": "moge-s", "masks": "sam2", "seconds": 0.25988550018519163, "line_count": 13, "objects": [{"kind": "curved", "faces": null}]}
+{"event": "prototype", "image": "wc-render-3", "geometry": "moge-s", "masks": "sam2", "seconds": 0.3039774168282747, "line_count": 8, "objects": [{"kind": "uncertain", "faces": 1}]}
+{"event": "prototype", "image": "wc-render-4", "geometry": "moge-s", "masks": "sam2", "seconds": 0.23576395958662033, "line_count": 18, "objects": [{"kind": "curved", "faces": null}]}
+{"event": "prototype", "image": "yellow-detail", "geometry": "moge-s", "masks": "sam2", "seconds": 0.5974679999053478, "line_count": 49, "objects": [{"kind": "uncertain", "faces": 1}, {"kind": "planes", "faces": 8}, {"kind": "planes", "faces": 7}]}
+{"event": "prototype", "image": "yellow-real", "geometry": "moge-l", "masks": "sam2", "seconds": 0.5218404587358236, "line_count": 39, "objects": [{"kind": "planes", "faces": 4}, {"kind": "planes", "faces": 7}, {"kind": "planes", "faces": 6}]}
+{"event": "prototype", "image": "wall-banana", "geometry": "moge-l", "masks": "sam2", "seconds": 0.36607945803552866, "line_count": 70, "objects": [{"kind": "curved", "faces": null}, {"kind": "curved", "faces": null}, {"kind": "planes", "faces": 4}]}
+{"event": "prototype", "image": "wall-red-blue", "geometry": "moge-l", "masks": "sam2", "seconds": 0.4215974994003773, "line_count": 98, "objects": [{"kind": "planes", "faces": 4}, {"kind": "planes", "faces": 2}]}
+{"event": "prototype", "image": "wc-render-1", "geometry": "moge-l", "masks": "sam2", "seconds": 0.29826429206877947, "line_count": 23, "objects": [{"kind": "uncertain", "faces": 1}, {"kind": "curved", "faces": null}]}
+{"event": "prototype", "image": "wc-render-2", "geometry": "moge-l", "masks": "sam2", "seconds": 0.2854880830273032, "line_count": 28, "objects": [{"kind": "curved", "faces": null}]}
+{"event": "prototype", "image": "wc-render-3", "geometry": "moge-l", "masks": "sam2", "seconds": 0.2741757920011878, "line_count": 45, "objects": [{"kind": "curved", "faces": null}]}
+{"event": "prototype", "image": "wc-render-4", "geometry": "moge-l", "masks": "sam2", "seconds": 0.24161658249795437, "line_count": 29, "objects": [{"kind": "curved", "faces": null}]}
+{"event": "prototype", "image": "yellow-detail", "geometry": "moge-l", "masks": "sam2", "seconds": 0.6635834584012628, "line_count": 49, "objects": [{"kind": "planes", "faces": 5}, {"kind": "planes", "faces": 8}, {"kind": "planes", "faces": 8}]}
+{"event": "prototype", "image": "yellow-real", "geometry": "marigold", "masks": "sam2", "seconds": 0.3366685826331377, "line_count": 25, "objects": [{"kind": "uncertain", "faces": 1}, {"kind": "uncertain", "faces": 1}, {"kind": "uncertain", "faces": 1}]}
+{"event": "prototype", "image": "wall-banana", "geometry": "marigold", "masks": "sam2", "seconds": 0.5727923344820738, "line_count": 54, "objects": [{"kind": "planes", "faces": 9}, {"kind": "planes", "faces": 8}, {"kind": "planes", "faces": 4}]}
+{"event": "prototype", "image": "wall-red-blue", "geometry": "marigold", "masks": "sam2", "seconds": 0.34756291657686234, "line_count": 36, "objects": [{"kind": "planes", "faces": 4}, {"kind": "uncertain", "faces": 1}]}
+{"event": "prototype", "image": "wc-render-1", "geometry": "marigold", "masks": "sam2", "seconds": 0.3142110826447606, "line_count": 3, "objects": [{"kind": "uncertain", "faces": 1}, {"kind": "uncertain", "faces": 1}]}
+{"event": "prototype", "image": "wc-render-2", "geometry": "marigold", "masks": "sam2", "seconds": 0.2316511245444417, "line_count": 19, "objects": [{"kind": "curved", "faces": null}]}
+{"event": "prototype", "image": "wc-render-3", "geometry": "marigold", "masks": "sam2", "seconds": 0.2515904577448964, "line_count": 16, "objects": [{"kind": "uncertain", "faces": 1}]}
+{"event": "prototype", "image": "wc-render-4", "geometry": "marigold", "masks": "sam2", "seconds": 0.2593730827793479, "line_count": 6, "objects": [{"kind": "uncertain", "faces": 1}]}
+{"event": "prototype", "image": "yellow-detail", "geometry": "marigold", "masks": "sam2", "seconds": 0.5108085833489895, "line_count": 63, "objects": [{"kind": "planes", "faces": 5}, {"kind": "planes", "faces": 7}, {"kind": "planes", "faces": 4}]}
+{"event": "prototype", "image": "yellow-real", "geometry": "metric3d", "masks": "sam2", "seconds": 0.31083487533032894, "line_count": 29, "objects": [{"kind": "uncertain", "faces": 1}, {"kind": "uncertain", "faces": 1}, {"kind": "uncertain", "faces": 1}]}
+{"event": "prototype", "image": "wall-banana", "geometry": "metric3d", "masks": "sam2", "seconds": 0.3148856656625867, "line_count": 64, "objects": [{"kind": "curved", "faces": null}, {"kind": "curved", "faces": null}, {"kind": "planes", "faces": 3}]}
+{"event": "prototype", "image": "wall-red-blue", "geometry": "metric3d", "masks": "sam2", "seconds": 0.31688562501221895, "line_count": 108, "objects": [{"kind": "curved", "faces": null}, {"kind": "planes", "faces": 5}]}
+{"event": "prototype", "image": "wc-render-1", "geometry": "metric3d", "masks": "sam2", "seconds": 0.31642545759677887, "line_count": 26, "objects": [{"kind": "uncertain", "faces": 1}, {"kind": "curved", "faces": null}]}
+{"event": "prototype", "image": "wc-render-2", "geometry": "metric3d", "masks": "sam2", "seconds": 0.2895919168367982, "line_count": 6, "objects": [{"kind": "uncertain", "faces": 1}]}
+{"event": "prototype", "image": "wc-render-3", "geometry": "metric3d", "masks": "sam2", "seconds": 0.29675754252821207, "line_count": 5, "objects": [{"kind": "uncertain", "faces": 1}]}
+{"event": "prototype", "image": "wc-render-4", "geometry": "metric3d", "masks": "sam2", "seconds": 0.23885120823979378, "line_count": 24, "objects": [{"kind": "curved", "faces": null}]}
+{"event": "prototype", "image": "yellow-detail", "geometry": "metric3d", "masks": "sam2", "seconds": 0.28322033397853374, "line_count": 36, "objects": [{"kind": "planes", "faces": 2}, {"kind": "curved", "faces": null}, {"kind": "curved", "faces": null}]}
+{"event": "assisted-render", "method": "planar-graph", "image": "yellow-detail", "seconds": 0.07003699988126755, "face_count": 5}
+{"event": "assisted-render", "method": "planar-graph", "image": "yellow-real", "seconds": 0.04180483240634203, "face_count": 5}
+{"event": "postprocess", "method": "dav2-derived", "image": "yellow-real", "seconds": 0.3707187920808792, "assumptions": "2nd/98th inverse-depth percentiles mapped to 0.5/1.5 without clipping; 60 degree FOV; no metric calibration"}
+{"event": "postprocess", "method": "dav2-derived", "image": "wall-banana", "seconds": 0.5530350413173437, "assumptions": "2nd/98th inverse-depth percentiles mapped to 0.5/1.5 without clipping; 60 degree FOV; no metric calibration"}
+{"event": "postprocess", "method": "dav2-derived", "image": "wall-red-blue", "seconds": 0.5992591669782996, "assumptions": "2nd/98th inverse-depth percentiles mapped to 0.5/1.5 without clipping; 60 degree FOV; no metric calibration"}
+{"event": "postprocess", "method": "dav2-derived", "image": "wc-render-1", "seconds": 0.8184727504849434, "assumptions": "2nd/98th inverse-depth percentiles mapped to 0.5/1.5 without clipping; 60 degree FOV; no metric calibration"}
+{"event": "postprocess", "method": "dav2-derived", "image": "wc-render-2", "seconds": 0.80943604093045, "assumptions": "2nd/98th inverse-depth percentiles mapped to 0.5/1.5 without clipping; 60 degree FOV; no metric calibration"}
+{"event": "postprocess", "method": "dav2-derived", "image": "wc-render-3", "seconds": 0.7550830831751227, "assumptions": "2nd/98th inverse-depth percentiles mapped to 0.5/1.5 without clipping; 60 degree FOV; no metric calibration"}
+{"event": "postprocess", "method": "dav2-derived", "image": "wc-render-4", "seconds": 0.8178540421649814, "assumptions": "2nd/98th inverse-depth percentiles mapped to 0.5/1.5 without clipping; 60 degree FOV; no metric calibration"}
+{"event": "postprocess", "method": "dav2-derived", "image": "yellow-detail", "seconds": 0.5330639574676752, "assumptions": "2nd/98th inverse-depth percentiles mapped to 0.5/1.5 without clipping; 60 degree FOV; no metric calibration"}
+{"event": "prototype", "image": "yellow-real", "geometry": "dav2-derived", "masks": "slimsam", "seconds": 0.3872560830786824, "line_count": 22, "objects": [{"kind": "uncertain", "faces": 1}, {"kind": "curved", "faces": null}, {"kind": "curved", "faces": null}]}
+{"event": "prototype", "image": "wall-banana", "geometry": "dav2-derived", "masks": "slimsam", "seconds": 0.46072587464004755, "line_count": 13, "objects": [{"kind": "curved", "faces": null}, {"kind": "curved", "faces": null}, {"kind": "planes", "faces": 6}]}
+{"event": "prototype", "image": "wall-red-blue", "geometry": "dav2-derived", "masks": "slimsam", "seconds": 0.3584274584427476, "line_count": 24, "objects": [{"kind": "curved", "faces": null}, {"kind": "curved", "faces": null}]}
+{"event": "prototype", "image": "wc-render-1", "geometry": "dav2-derived", "masks": "slimsam", "seconds": 0.46844283305108547, "line_count": 24, "objects": [{"kind": "curved", "faces": null}, {"kind": "curved", "faces": null}]}
+{"event": "prototype", "image": "wc-render-2", "geometry": "dav2-derived", "masks": "slimsam", "seconds": 0.34058254212141037, "line_count": 15, "objects": [{"kind": "curved", "faces": null}]}
+{"event": "prototype", "image": "wc-render-3", "geometry": "dav2-derived", "masks": "slimsam", "seconds": 0.39875666704028845, "line_count": 34, "objects": [{"kind": "curved", "faces": null}]}
+{"event": "prototype", "image": "wc-render-4", "geometry": "dav2-derived", "masks": "slimsam", "seconds": 0.381505792029202, "line_count": 13, "objects": [{"kind": "curved", "faces": null}]}
+{"event": "prototype", "image": "yellow-detail", "geometry": "dav2-derived", "masks": "slimsam", "seconds": 0.815456791780889, "line_count": 47, "objects": [{"kind": "planes", "faces": 8}, {"kind": "planes", "faces": 8}, {"kind": "planes", "faces": 7}]}
+{"event": "prototype", "image": "yellow-real", "geometry": "dav2-derived", "masks": "none", "seconds": 0.2572872918099165, "line_count": 16, "objects": []}
+{"event": "prototype", "image": "wall-banana", "geometry": "dav2-derived", "masks": "none", "seconds": 0.24568629078567028, "line_count": 6, "objects": []}
+{"event": "prototype", "image": "wall-red-blue", "geometry": "dav2-derived", "masks": "none", "seconds": 0.31020116712898016, "line_count": 14, "objects": []}
+{"event": "prototype", "image": "wc-render-1", "geometry": "dav2-derived", "masks": "none", "seconds": 0.3620960423722863, "line_count": 22, "objects": []}
+{"event": "prototype", "image": "wc-render-2", "geometry": "dav2-derived", "masks": "none", "seconds": 0.3025413751602173, "line_count": 12, "objects": []}
+{"event": "prototype", "image": "wc-render-3", "geometry": "dav2-derived", "masks": "none", "seconds": 0.391894000582397, "line_count": 25, "objects": []}
+{"event": "prototype", "image": "wc-render-4", "geometry": "dav2-derived", "masks": "none", "seconds": 0.352443334646523, "line_count": 13, "objects": []}
+{"event": "prototype", "image": "yellow-detail", "geometry": "dav2-derived", "masks": "none", "seconds": 0.3088781666010618, "line_count": 15, "objects": []}
+{"event": "prototype", "image": "yellow-real", "geometry": "moge-s", "masks": "sam2", "seconds": 0.44044366758316755, "line_count": 15, "objects": [{"kind": "uncertain", "faces": 1}, {"kind": "planes", "faces": 9}, {"kind": "curved", "faces": null}]}
+{"event": "prototype", "image": "wall-banana", "geometry": "moge-s", "masks": "sam2", "seconds": 0.38980658259242773, "line_count": 16, "objects": [{"kind": "curved", "faces": null}, {"kind": "curved", "faces": null}, {"kind": "planes", "faces": 4}]}
+{"event": "prototype", "image": "wall-red-blue", "geometry": "moge-s", "masks": "sam2", "seconds": 0.3141901670023799, "line_count": 13, "objects": [{"kind": "curved", "faces": null}, {"kind": "uncertain", "faces": 1}]}
+{"event": "prototype", "image": "wc-render-1", "geometry": "moge-s", "masks": "sam2", "seconds": 0.37290225084871054, "line_count": 3, "objects": [{"kind": "uncertain", "faces": 1}, {"kind": "curved", "faces": null}]}
+{"event": "prototype", "image": "wc-render-2", "geometry": "moge-s", "masks": "sam2", "seconds": 0.2754462920129299, "line_count": 3, "objects": [{"kind": "curved", "faces": null}]}
+{"event": "prototype", "image": "wc-render-3", "geometry": "moge-s", "masks": "sam2", "seconds": 0.3350440002977848, "line_count": 3, "objects": [{"kind": "uncertain", "faces": 1}]}
+{"event": "prototype", "image": "wc-render-4", "geometry": "moge-s", "masks": "sam2", "seconds": 0.25468058325350285, "line_count": 4, "objects": [{"kind": "curved", "faces": null}]}
+{"event": "prototype", "image": "yellow-detail", "geometry": "moge-s", "masks": "sam2", "seconds": 0.6916365828365088, "line_count": 48, "objects": [{"kind": "uncertain", "faces": 1}, {"kind": "planes", "faces": 8}, {"kind": "planes", "faces": 7}]}
+{"event": "prototype", "image": "yellow-real", "geometry": "moge-l", "masks": "sam2", "seconds": 0.618933416903019, "line_count": 22, "objects": [{"kind": "planes", "faces": 4}, {"kind": "planes", "faces": 7}, {"kind": "planes", "faces": 6}]}
+{"event": "prototype", "image": "wall-banana", "geometry": "moge-l", "masks": "sam2", "seconds": 0.4170864997431636, "line_count": 21, "objects": [{"kind": "curved", "faces": null}, {"kind": "curved", "faces": null}, {"kind": "planes", "faces": 4}]}
+{"event": "prototype", "image": "wall-red-blue", "geometry": "moge-l", "masks": "sam2", "seconds": 0.4823316251859069, "line_count": 16, "objects": [{"kind": "planes", "faces": 4}, {"kind": "planes", "faces": 2}]}
+{"event": "prototype", "image": "wc-render-1", "geometry": "moge-l", "masks": "sam2", "seconds": 0.32754908315837383, "line_count": 6, "objects": [{"kind": "uncertain", "faces": 1}, {"kind": "curved", "faces": null}]}
+{"event": "prototype", "image": "wc-render-2", "geometry": "moge-l", "masks": "sam2", "seconds": 0.31278191693127155, "line_count": 10, "objects": [{"kind": "curved", "faces": null}]}
+{"event": "prototype", "image": "wc-render-3", "geometry": "moge-l", "masks": "sam2", "seconds": 0.3226584168151021, "line_count": 21, "objects": [{"kind": "curved", "faces": null}]}
+{"event": "prototype", "image": "wc-render-4", "geometry": "moge-l", "masks": "sam2", "seconds": 0.26200562436133623, "line_count": 4, "objects": [{"kind": "curved", "faces": null}]}
+{"event": "prototype", "image": "yellow-detail", "geometry": "moge-l", "masks": "sam2", "seconds": 0.7422432908788323, "line_count": 44, "objects": [{"kind": "planes", "faces": 5}, {"kind": "planes", "faces": 8}, {"kind": "planes", "faces": 8}]}
+{"event": "prototype", "image": "yellow-real", "geometry": "marigold", "masks": "sam2", "seconds": 0.34215054102241993, "line_count": 10, "objects": [{"kind": "uncertain", "faces": 1}, {"kind": "uncertain", "faces": 1}, {"kind": "uncertain", "faces": 1}]}
+{"event": "prototype", "image": "wall-banana", "geometry": "marigold", "masks": "sam2", "seconds": 0.6845295000821352, "line_count": 22, "objects": [{"kind": "planes", "faces": 9}, {"kind": "planes", "faces": 8}, {"kind": "planes", "faces": 4}]}
+{"event": "prototype", "image": "wall-red-blue", "geometry": "marigold", "masks": "sam2", "seconds": 0.4592336667701602, "line_count": 11, "objects": [{"kind": "planes", "faces": 4}, {"kind": "uncertain", "faces": 1}]}
+{"event": "prototype", "image": "wc-render-1", "geometry": "marigold", "masks": "sam2", "seconds": 0.3649142496287823, "line_count": 3, "objects": [{"kind": "uncertain", "faces": 1}, {"kind": "uncertain", "faces": 1}]}
+{"event": "prototype", "image": "wc-render-2", "geometry": "marigold", "masks": "sam2", "seconds": 0.257687708362937, "line_count": 10, "objects": [{"kind": "curved", "faces": null}]}
+{"event": "prototype", "image": "wc-render-3", "geometry": "marigold", "masks": "sam2", "seconds": 0.28255899995565414, "line_count": 13, "objects": [{"kind": "uncertain", "faces": 1}]}
+{"event": "prototype", "image": "wc-render-4", "geometry": "marigold", "masks": "sam2", "seconds": 0.2999956673011184, "line_count": 4, "objects": [{"kind": "uncertain", "faces": 1}]}
+{"event": "prototype", "image": "yellow-detail", "geometry": "marigold", "masks": "sam2", "seconds": 0.5458399578928947, "line_count": 55, "objects": [{"kind": "planes", "faces": 5}, {"kind": "planes", "faces": 7}, {"kind": "planes", "faces": 4}]}
+{"event": "prototype", "image": "yellow-real", "geometry": "metric3d", "masks": "sam2", "seconds": 0.3226339165121317, "line_count": 14, "objects": [{"kind": "uncertain", "faces": 1}, {"kind": "uncertain", "faces": 1}, {"kind": "uncertain", "faces": 1}]}
+{"event": "prototype", "image": "wall-banana", "geometry": "metric3d", "masks": "sam2", "seconds": 0.3256488339975476, "line_count": 16, "objects": [{"kind": "curved", "faces": null}, {"kind": "curved", "faces": null}, {"kind": "planes", "faces": 3}]}
+{"event": "prototype", "image": "wall-red-blue", "geometry": "metric3d", "masks": "sam2", "seconds": 0.3321107495576143, "line_count": 17, "objects": [{"kind": "curved", "faces": null}, {"kind": "planes", "faces": 5}]}
+{"event": "prototype", "image": "wc-render-1", "geometry": "metric3d", "masks": "sam2", "seconds": 0.3650792082771659, "line_count": 8, "objects": [{"kind": "uncertain", "faces": 1}, {"kind": "curved", "faces": null}]}
+{"event": "prototype", "image": "wc-render-2", "geometry": "metric3d", "masks": "sam2", "seconds": 0.357038333080709, "line_count": 3, "objects": [{"kind": "uncertain", "faces": 1}]}
+{"event": "prototype", "image": "wc-render-3", "geometry": "metric3d", "masks": "sam2", "seconds": 0.36433312483131886, "line_count": 3, "objects": [{"kind": "uncertain", "faces": 1}]}
+{"event": "prototype", "image": "wc-render-4", "geometry": "metric3d", "masks": "sam2", "seconds": 0.24286470748484135, "line_count": 7, "objects": [{"kind": "curved", "faces": null}]}
+{"event": "prototype", "image": "yellow-detail", "geometry": "metric3d", "masks": "sam2", "seconds": 0.30127091612666845, "line_count": 33, "objects": [{"kind": "planes", "faces": 2}, {"kind": "curved", "faces": null}, {"kind": "curved", "faces": null}]}
+{"event": "inference", "method": "lsd", "image": "yellow-real", "device": "cpu", "seconds": 0.012329124845564365, "size": [353, 768], "count": 416}
+{"event": "inference", "method": "edge-drawing", "image": "yellow-real", "device": "cpu", "seconds": 0.005784541368484497, "size": [353, 768], "count": 300}
+{"event": "inference", "method": "slic", "image": "yellow-real", "device": "cpu", "seconds": 0.10267050005495548, "size": [353, 768], "count": 228}
+{"event": "inference", "method": "chroma-lsd", "image": "yellow-real", "device": "cpu", "seconds": 0.010998709127306938, "size": [353, 768], "count": 120}
+{"event": "inference", "method": "lsd", "image": "wall-banana", "device": "cpu", "seconds": 0.021031499840319157, "size": [768, 576], "count": 797}
+{"event": "inference", "method": "edge-drawing", "image": "wall-banana", "device": "cpu", "seconds": 0.008231374435126781, "size": [768, 576], "count": 725}
+{"event": "inference", "method": "slic", "image": "wall-banana", "device": "cpu", "seconds": 0.17031333316117525, "size": [768, 576], "count": 206}
+{"event": "inference", "method": "chroma-lsd", "image": "wall-banana", "device": "cpu", "seconds": 0.021220499649643898, "size": [768, 576], "count": 397}
+{"event": "inference", "method": "lsd", "image": "wall-red-blue", "device": "cpu", "seconds": 0.0210875840857625, "size": [576, 768], "count": 735}
+{"event": "inference", "method": "edge-drawing", "image": "wall-red-blue", "device": "cpu", "seconds": 0.0075002918019890785, "size": [576, 768], "count": 671}
+{"event": "inference", "method": "slic", "image": "wall-red-blue", "device": "cpu", "seconds": 0.16317220777273178, "size": [576, 768], "count": 208}
+{"event": "inference", "method": "chroma-lsd", "image": "wall-red-blue", "device": "cpu", "seconds": 0.0211050845682621, "size": [576, 768], "count": 351}
+{"event": "inference", "method": "lsd", "image": "wc-render-1", "device": "cpu", "seconds": 0.01671649981290102, "size": [768, 768], "count": 305}
+{"event": "inference", "method": "edge-drawing", "image": "wc-render-1", "device": "cpu", "seconds": 0.004817167297005653, "size": [768, 768], "count": 304}
+{"event": "inference", "method": "slic", "image": "wc-render-1", "device": "cpu", "seconds": 0.2215551659464836, "size": [768, 768], "count": 242}
+{"event": "inference", "method": "chroma-lsd", "image": "wc-render-1", "device": "cpu", "seconds": 0.020744208246469498, "size": [768, 768], "count": 236}
+{"event": "inference", "method": "lsd", "image": "wc-render-2", "device": "cpu", "seconds": 0.018042624928057194, "size": [768, 768], "count": 226}
+{"event": "inference", "method": "edge-drawing", "image": "wc-render-2", "device": "cpu", "seconds": 0.004550124518573284, "size": [768, 768], "count": 213}
+{"event": "inference", "method": "slic", "image": "wc-render-2", "device": "cpu", "seconds": 0.21355545800179243, "size": [768, 768], "count": 231}
+{"event": "inference", "method": "chroma-lsd", "image": "wc-render-2", "device": "cpu", "seconds": 0.02093120850622654, "size": [768, 768], "count": 55}
+{"event": "inference", "method": "lsd", "image": "wc-render-3", "device": "cpu", "seconds": 0.018486209213733673, "size": [768, 768], "count": 382}
+{"event": "inference", "method": "edge-drawing", "image": "wc-render-3", "device": "cpu", "seconds": 0.00652754120528698, "size": [768, 768], "count": 395}
+{"event": "inference", "method": "slic", "image": "wc-render-3", "device": "cpu", "seconds": 0.211668667383492, "size": [768, 768], "count": 229}
+{"event": "inference", "method": "chroma-lsd", "image": "wc-render-3", "device": "cpu", "seconds": 0.020457709208130836, "size": [768, 768], "count": 117}
+{"event": "inference", "method": "lsd", "image": "wc-render-4", "device": "cpu", "seconds": 0.016546624712646008, "size": [768, 768], "count": 373}
+{"event": "inference", "method": "edge-drawing", "image": "wc-render-4", "device": "cpu", "seconds": 0.004882334731519222, "size": [768, 768], "count": 329}
+{"event": "inference", "method": "slic", "image": "wc-render-4", "device": "cpu", "seconds": 0.23476704210042953, "size": [768, 768], "count": 222}
+{"event": "inference", "method": "chroma-lsd", "image": "wc-render-4", "device": "cpu", "seconds": 0.020837082527577877, "size": [768, 768], "count": 203}
+{"event": "inference", "method": "lsd", "image": "yellow-detail", "device": "cpu", "seconds": 0.015985541976988316, "size": [768, 576], "count": 283}
+{"event": "inference", "method": "edge-drawing", "image": "yellow-detail", "device": "cpu", "seconds": 0.005599583499133587, "size": [768, 576], "count": 282}
+{"event": "inference", "method": "slic", "image": "yellow-detail", "device": "cpu", "seconds": 0.15709066670387983, "size": [768, 576], "count": 237}
+{"event": "inference", "method": "chroma-lsd", "image": "yellow-detail", "device": "cpu", "seconds": 0.01766066625714302, "size": [768, 576], "count": 100}
+{"event": "load", "method": "dav2", "model": "depth-anything/Depth-Anything-V2-Small-hf", "device": "mps", "seconds": 3.002299833111465}
+{"event": "inference", "method": "dav2", "image": "yellow-real", "device": "mps", "seconds": 0.29157029278576374, "size": [353, 768], "finite": {"depth": 1.0}}
+{"event": "inference", "method": "dav2", "image": "wall-banana", "device": "mps", "seconds": 0.06492399983108044, "size": [768, 576], "finite": {"depth": 1.0}}
+{"event": "inference", "method": "dav2", "image": "wall-red-blue", "device": "mps", "seconds": 0.056586749851703644, "size": [576, 768], "finite": {"depth": 1.0}}
+{"event": "inference", "method": "dav2", "image": "wc-render-1", "device": "mps", "seconds": 0.06842145789414644, "size": [768, 768], "finite": {"depth": 1.0}}
+{"event": "inference", "method": "dav2", "image": "wc-render-2", "device": "mps", "seconds": 0.03137583285570145, "size": [768, 768], "finite": {"depth": 1.0}}
+{"event": "inference", "method": "dav2", "image": "wc-render-3", "device": "mps", "seconds": 0.031151290982961655, "size": [768, 768], "finite": {"depth": 1.0}}
+{"event": "inference", "method": "dav2", "image": "wc-render-4", "device": "mps", "seconds": 0.031843625009059906, "size": [768, 768], "finite": {"depth": 1.0}}
+{"event": "inference", "method": "dav2", "image": "yellow-detail", "device": "mps", "seconds": 0.04301112424582243, "size": [768, 576], "finite": {"depth": 1.0}}
+{"event": "load", "method": "slimsam", "model": "Zigeng/SlimSAM-uniform-77", "device": "mps", "seconds": 0.5702371243387461}
+{"event": "inference", "method": "slimsam", "image": "yellow-real", "device": "mps", "seconds": 0.5737270414829254, "scores": [[0.9297049045562744, 0.88704514503479, 0.7915645837783813], [0.9845418334007263, 0.987323522567749, 0.9493544101715088], [0.9886212348937988, 0.9924212694168091, 0.9268636703491211]], "prompt_count": 3, "prompt_type": "human boxes; no facets"}
+{"event": "inference", "method": "slimsam", "image": "wall-banana", "device": "mps", "seconds": 0.39031108282506466, "scores": [[0.9973951578140259, 1.0050562620162964, 1.0019906759262085], [0.977906346321106, 0.9843319654464722, 0.9834325313568115], [0.8490173816680908, 0.8641585111618042, 0.8125869035720825]], "prompt_count": 3, "prompt_type": "human boxes; no facets"}
+{"event": "inference", "method": "slimsam", "image": "wall-red-blue", "device": "mps", "seconds": 0.38794191647320986, "scores": [[0.9627023935317993, 0.922761857509613, 0.8355348110198975], [0.9705073833465576, 0.9845549464225769, 0.9830936193466187]], "prompt_count": 2, "prompt_type": "human boxes; no facets"}
+{"event": "inference", "method": "slimsam", "image": "wc-render-1", "device": "mps", "seconds": 0.3885178752243519, "scores": [[0.9781286716461182, 0.9831298589706421, 0.970353364944458], [0.9824776649475098, 0.9940045475959778, 0.9682662487030029]], "prompt_count": 2, "prompt_type": "human boxes; no facets"}
+{"event": "inference", "method": "slimsam", "image": "wc-render-2", "device": "mps", "seconds": 0.38196425046771765, "scores": [[0.9715582132339478, 0.9748212695121765, 0.7329095602035522]], "prompt_count": 1, "prompt_type": "human boxes; no facets"}
+{"event": "inference", "method": "slimsam", "image": "wc-render-3", "device": "mps", "seconds": 0.38839566707611084, "scores": [[0.9673000574111938, 0.9271026253700256, 0.729534387588501]], "prompt_count": 1, "prompt_type": "human boxes; no facets"}
+{"event": "inference", "method": "slimsam", "image": "wc-render-4", "device": "mps", "seconds": 0.38158791698515415, "scores": [[0.9928414821624756, 1.000327229499817, 0.9179705381393433]], "prompt_count": 1, "prompt_type": "human boxes; no facets"}
+{"event": "inference", "method": "slimsam", "image": "yellow-detail", "device": "mps", "seconds": 0.3897881656885147, "scores": [[0.9759197235107422, 0.9606664180755615, 0.932186484336853], [1.0042059421539307, 0.999798595905304, 0.925178050994873], [0.9892838597297668, 0.9952962398529053, 0.976578950881958]], "prompt_count": 3, "prompt_type": "human boxes; no facets"}
+{"event": "postprocess", "method": "dav2-derived", "image": "yellow-real", "seconds": 0.37917833402752876, "assumptions": "2nd/98th inverse-depth percentiles mapped to 0.5/1.5 without clipping; 60 degree FOV; no metric calibration"}
+{"event": "postprocess", "method": "dav2-derived", "image": "wall-banana", "seconds": 0.563728790730238, "assumptions": "2nd/98th inverse-depth percentiles mapped to 0.5/1.5 without clipping; 60 degree FOV; no metric calibration"}
+{"event": "postprocess", "method": "dav2-derived", "image": "wall-red-blue", "seconds": 0.6001503746956587, "assumptions": "2nd/98th inverse-depth percentiles mapped to 0.5/1.5 without clipping; 60 degree FOV; no metric calibration"}
+{"event": "postprocess", "method": "dav2-derived", "image": "wc-render-1", "seconds": 0.8434669999405742, "assumptions": "2nd/98th inverse-depth percentiles mapped to 0.5/1.5 without clipping; 60 degree FOV; no metric calibration"}
+{"event": "postprocess", "method": "dav2-derived", "image": "wc-render-2", "seconds": 0.8266082499176264, "assumptions": "2nd/98th inverse-depth percentiles mapped to 0.5/1.5 without clipping; 60 degree FOV; no metric calibration"}
+{"event": "postprocess", "method": "dav2-derived", "image": "wc-render-3", "seconds": 0.7756885420531034, "assumptions": "2nd/98th inverse-depth percentiles mapped to 0.5/1.5 without clipping; 60 degree FOV; no metric calibration"}
+{"event": "postprocess", "method": "dav2-derived", "image": "wc-render-4", "seconds": 0.819480917416513, "assumptions": "2nd/98th inverse-depth percentiles mapped to 0.5/1.5 without clipping; 60 degree FOV; no metric calibration"}
+{"event": "postprocess", "method": "dav2-derived", "image": "yellow-detail", "seconds": 0.5459373751655221, "assumptions": "2nd/98th inverse-depth percentiles mapped to 0.5/1.5 without clipping; 60 degree FOV; no metric calibration"}
+{"event": "prototype", "image": "yellow-real", "geometry": "dav2-derived", "masks": "slimsam", "seconds": 0.3480430832132697, "line_count": 22, "objects": [{"kind": "uncertain", "faces": 1}, {"kind": "curved", "faces": null}, {"kind": "curved", "faces": null}]}
+{"event": "prototype", "image": "wall-banana", "geometry": "dav2-derived", "masks": "slimsam", "seconds": 0.44318208284676075, "line_count": 13, "objects": [{"kind": "curved", "faces": null}, {"kind": "curved", "faces": null}, {"kind": "planes", "faces": 6}]}
+{"event": "prototype", "image": "wall-red-blue", "geometry": "dav2-derived", "masks": "slimsam", "seconds": 0.3428757078945637, "line_count": 24, "objects": [{"kind": "curved", "faces": null}, {"kind": "curved", "faces": null}]}
+{"event": "prototype", "image": "wc-render-1", "geometry": "dav2-derived", "masks": "slimsam", "seconds": 0.45735904201865196, "line_count": 24, "objects": [{"kind": "curved", "faces": null}, {"kind": "curved", "faces": null}]}
+{"event": "prototype", "image": "wc-render-2", "geometry": "dav2-derived", "masks": "slimsam", "seconds": 0.34537345822900534, "line_count": 15, "objects": [{"kind": "curved", "faces": null}]}
+{"event": "prototype", "image": "wc-render-3", "geometry": "dav2-derived", "masks": "slimsam", "seconds": 0.3972047921270132, "line_count": 34, "objects": [{"kind": "curved", "faces": null}]}
+{"event": "prototype", "image": "wc-render-4", "geometry": "dav2-derived", "masks": "slimsam", "seconds": 0.3601144999265671, "line_count": 13, "objects": [{"kind": "curved", "faces": null}]}
+{"event": "prototype", "image": "yellow-detail", "geometry": "dav2-derived", "masks": "slimsam", "seconds": 0.7487823748961091, "line_count": 47, "objects": [{"kind": "planes", "faces": 8}, {"kind": "planes", "faces": 8}, {"kind": "planes", "faces": 7}]}
+{"event": "prototype", "image": "yellow-real", "geometry": "dav2-derived", "masks": "none", "seconds": 0.2566114170476794, "line_count": 16, "objects": []}
+{"event": "prototype", "image": "wall-banana", "geometry": "dav2-derived", "masks": "none", "seconds": 0.25250879116356373, "line_count": 6, "objects": []}
+{"event": "prototype", "image": "wall-red-blue", "geometry": "dav2-derived", "masks": "none", "seconds": 0.2909506671130657, "line_count": 14, "objects": []}
+{"event": "prototype", "image": "wc-render-1", "geometry": "dav2-derived", "masks": "none", "seconds": 0.35144125018268824, "line_count": 22, "objects": []}
+{"event": "prototype", "image": "wc-render-2", "geometry": "dav2-derived", "masks": "none", "seconds": 0.29628245811909437, "line_count": 12, "objects": []}
+{"event": "prototype", "image": "wc-render-3", "geometry": "dav2-derived", "masks": "none", "seconds": 0.39964091684669256, "line_count": 25, "objects": []}
+{"event": "prototype", "image": "wc-render-4", "geometry": "dav2-derived", "masks": "none", "seconds": 0.32795970886945724, "line_count": 13, "objects": []}
+{"event": "prototype", "image": "yellow-detail", "geometry": "dav2-derived", "masks": "none", "seconds": 0.28084683418273926, "line_count": 15, "objects": []}
+{"event": "assisted-render", "method": "planar-graph", "image": "yellow-detail", "seconds": 0.06425329111516476, "face_count": 5}
+{"event": "assisted-render", "method": "planar-graph", "image": "yellow-real", "seconds": 0.045122249983251095, "face_count": 5}
+{"event": "prototype", "method": "fan", "image": "yellow-real", "seconds": 0.06382970791310072, "objects": [{"kind": "uncertain", "face_count": 0, "supported_rays": 2}, {"kind": "uncertain", "face_count": 0, "supported_rays": 1}, {"kind": "uncertain", "face_count": 0, "supported_rays": 2}]}
+{"event": "prototype", "method": "fan", "image": "wall-banana", "seconds": 0.05436687543988228, "objects": [{"kind": "uncertain", "face_count": null, "supported_rays": null}, {"kind": "uncertain", "face_count": 0, "supported_rays": 1}, {"kind": "uncertain", "face_count": null, "supported_rays": null}]}
+{"event": "prototype", "method": "fan", "image": "wall-red-blue", "seconds": 0.06254095863550901, "objects": [{"kind": "planes", "face_count": 5, "supported_rays": 4}, {"kind": "uncertain", "face_count": 0, "supported_rays": 0}]}
+{"event": "prototype", "method": "fan", "image": "wc-render-1", "seconds": 0.05900187510997057, "objects": [{"kind": "uncertain", "face_count": null, "supported_rays": null}, {"kind": "uncertain", "face_count": null, "supported_rays": null}]}
+{"event": "prototype", "method": "fan", "image": "wc-render-2", "seconds": 0.06175254192203283, "objects": [{"kind": "uncertain", "face_count": 0, "supported_rays": 2}]}
+{"event": "prototype", "method": "fan", "image": "wc-render-3", "seconds": 0.06976379081606865, "objects": [{"kind": "uncertain", "face_count": 0, "supported_rays": 2}]}
+{"event": "prototype", "method": "fan", "image": "wc-render-4", "seconds": 0.056056875735521317, "objects": [{"kind": "uncertain", "face_count": null, "supported_rays": null}]}
+{"event": "prototype", "method": "fan", "image": "yellow-detail", "seconds": 0.09612983372062445, "objects": [{"kind": "uncertain", "face_count": 0, "supported_rays": 3}, {"kind": "uncertain", "face_count": 0, "supported_rays": 1}, {"kind": "uncertain", "face_count": 0, "supported_rays": 1}]}
+{"event": "inference", "method": "elsed", "image": "yellow-real", "device": "cpu", "seconds": 0.0019622500985860825, "count": 156}
+{"event": "inference", "method": "elsed", "image": "wall-banana", "device": "cpu", "seconds": 0.0020555825904011726, "count": 325}
+{"event": "inference", "method": "elsed", "image": "wall-red-blue", "device": "cpu", "seconds": 0.0018427502363920212, "count": 331}
+{"event": "inference", "method": "elsed", "image": "wc-render-1", "device": "cpu", "seconds": 0.00154112558811903, "count": 152}
+{"event": "inference", "method": "elsed", "image": "wc-render-2", "device": "cpu", "seconds": 0.0017267493531107903, "count": 111}
+{"event": "inference", "method": "elsed", "image": "wc-render-3", "device": "cpu", "seconds": 0.0013243341818451881, "count": 209}
+{"event": "inference", "method": "elsed", "image": "wc-render-4", "device": "cpu", "seconds": 0.0013938331976532936, "count": 166}
+{"event": "inference", "method": "elsed", "image": "yellow-detail", "device": "cpu", "seconds": 0.0014762496575713158, "count": 134}

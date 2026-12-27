@@ -1,0 +1,200 @@
+[
+  {
+    "image": "yellow-real",
+    "method": "deeplsd",
+    "groups": [
+      {
+        "vp_homogeneous_centered": [
+          -0.8418641530402512,
+          -0.15726417621292862,
+          -0.516268076396255
+        ],
+        "support_count": 9,
+        "weighted_support": 1179.9171142578125
+      }
+    ],
+    "warning": "These are image direction consensuses, not validated wall folds or calibrated 3D axes."
+  },
+  {
+    "image": "wall-banana",
+    "method": "deeplsd",
+    "groups": [
+      {
+        "vp_homogeneous_centered": [
+          0.9719376202436978,
+          0.20928002363308582,
+          0.10742036149237548
+        ],
+        "support_count": 17,
+        "weighted_support": 1792.3468017578125
+      },
+      {
+        "vp_homogeneous_centered": [
+          -0.4602765472428417,
+          -0.009563445739822127,
+          0.8877240790717515
+        ],
+        "support_count": 9,
+        "weighted_support": 1071.20263671875
+      },
+      {
+        "vp_homogeneous_centered": [
+          -0.6126446842176501,
+          0.2297102836901628,
+          0.756240488513304
+        ],
+        "support_count": 10,
+        "weighted_support": 751.4074096679688
+      }
+    ],
+    "warning": "These are image direction consensuses, not validated wall folds or calibrated 3D axes."
+  },
+  {
+    "image": "wall-red-blue",
+    "method": "deeplsd",
+    "groups": [
+      {
+        "vp_homogeneous_centered": [
+          -0.756294404790536,
+          0.38157961074648705,
+          -0.5314280515225821
+        ],
+        "support_count": 10,
+        "weighted_support": 1416.4757080078125
+      },
+      {
+        "vp_homogeneous_centered": [
+          0.9917169328248947,
+          0.07046542263278026,
+          0.10738784550202615
+        ],
+        "support_count": 14,
+        "weighted_support": 1349.6317138671875
+      },
+      {
+        "vp_homogeneous_centered": [
+          0.04577094916178236,
+          -0.0648619071238494,
+          -0.9968439964292741
+        ],
+        "support_count": 7,
+        "weighted_support": 785.87646484375
+      }
+    ],
+    "warning": "These are image direction consensuses, not validated wall folds or calibrated 3D axes."
+  },
+  {
+    "image": "wc-render-1",
+    "method": "deeplsd",
+    "groups": [
+      {
+        "vp_homogeneous_centered": [
+          -0.34017321052164995,
+          -0.2998445485092006,
+          -0.8912774167298904
+        ],
+        "support_count": 5,
+        "weighted_support": 1063.7364501953125
+      },
+      {
+        "vp_homogeneous_centered": [
+          -0.6283894391916479,
+          0.6567198515754517,
+          -0.4169481373733703
+        ],
+        "support_count": 5,
+        "weighted_support": 846.4705810546875
+      },
+      {
+        "vp_homogeneous_centered": [
+          -0.18068943425130704,
+          0.1990874706098239,
+          -0.9631798935796599
+        ],
+        "support_count": 5,
+        "weighted_support": 462.25164794921875
+      }
+    ],
+    "warning": "These are image direction consensuses, not validated wall folds or calibrated 3D axes."
+  },
+  {
+    "image": "wc-render-2",
+    "method": "deeplsd",
+    "groups": [],
+    "warning": "These are image direction consensuses, not validated wall folds or calibrated 3D axes."
+  },
+  {
+    "image": "wc-render-3",
+    "method": "deeplsd",
+    "groups": [
+      {
+        "vp_homogeneous_centered": [
+          0.9981241385375459,
+          0.05344565022788754,
+          0.02986246038758887
+        ],
+        "support_count": 11,
+        "weighted_support": 1331.1998291015625
+      },
+      {
+        "vp_homogeneous_centered": [
+          0.3406314392433238,
+          0.3776658927611484,
+          0.8610102763869584
+        ],
+        "support_count": 6,
+        "weighted_support": 837.3642578125
+      },
+      {
+        "vp_homogeneous_centered": [
+          0.15498534970917882,
+          -0.11368840152546363,
+          0.9813533964551753
+        ],
+        "support_count": 4,
+        "weighted_support": 696.7257690429688
+      }
+    ],
+    "warning": "These are image direction consensuses, not validated wall folds or calibrated 3D axes."
+  },
+  {
+    "image": "wc-render-4",
+    "method": "deeplsd",
+    "groups": [],
+    "warning": "These are image direction consensuses, not validated wall folds or calibrated 3D axes."
+  },
+  {
+    "image": "yellow-detail",
+    "method": "deeplsd",
+    "groups": [
+      {
+        "vp_homogeneous_centered": [
+          -0.3921657243122826,
+          -0.2185164234978463,
+          0.8935639973366948
+        ],
+        "support_count": 8,
+        "weighted_support": 1000.286865234375
+      },
+      {
+        "vp_homogeneous_centered": [
+          -0.4068134302364202,
+          -0.23151057089318278,
+          -0.8836886830462354
+        ],
+        "support_count": 10,
+        "weighted_support": 949.9555053710938
+      },
+      {
+        "vp_homogeneous_centered": [
+          0.48124908869265137,
+          -0.4214318584894284,
+          0.7686315783798108
+        ],
+        "support_count": 5,
+        "weighted_support": 643.9312744140625
+      }
+    ],
+    "warning": "These are image direction consensuses, not validated wall folds or calibrated 3D axes."
+  }
+]

@@ -1,0 +1,38 @@
+{
+  "_id": "6871371235ac731a1c53a29d",
+  "id": "Ruicheng/moge-2-vits-normal-onnx",
+  "private": false,
+  "tags": [
+    "onnx",
+    "region:us"
+  ],
+  "downloads": 0,
+  "likes": 1,
+  "modelId": "Ruicheng/moge-2-vits-normal-onnx",
+  "author": "Ruicheng",
+  "sha": "e50ffda41565591092adea54c6ac83d6212e1e23",
+  "lastModified": "2025-07-11T16:10:10.000Z",
+  "gated": false,
+  "disabled": false,
+  "config": {},
+  "siblings": [
+    {
+      "rfilename": ".gitattributes",
+      "blobId": "a6344aac8c09253b3b630fb776ae94478aa0275b",
+      "size": 1519
+    },
+    {
+      "rfilename": "model.onnx",
+      "blobId": "f48d06c35998814c0dc2e19274509c78f11b3462",
+      "size": 140852051,
+      "lfs": {
+        "sha256": "24eacb5dc7a2c54c7bc98f7de085ffbed79ad006ea5b664c2c2cdc02ff3a52f0",
+        "size": 140852051,
+        "pointerSize": 134
+      }
+    }
+  ],
+  "spaces": [],
+  "createdAt": "2025-07-11T16:08:50.000Z",
+  "usedStorage": 140852051
+}

@@ -1,0 +1,64 @@
+{
+  "image": "wall-banana",
+  "geometry": "classical fan",
+  "masks": "slimsam",
+  "assisted": true,
+  "objects": [
+    {
+      "kind": "uncertain",
+      "reason": "silhouette not a small polygon"
+    },
+    {
+      "kind": "uncertain",
+      "hypothesis": "single interior junction",
+      "accepted": false,
+      "outline": [
+        [
+          458.0,
+          132.0
+        ],
+        [
+          489.0,
+          169.0
+        ],
+        [
+          482.0,
+          226.0
+        ],
+        [
+          449.0,
+          260.0
+        ],
+        [
+          398.0,
+          266.0
+        ],
+        [
+          411.0,
+          139.0
+        ]
+      ],
+      "junction": [
+        420.9603271484375,
+        170.15660095214844
+      ],
+      "supported_rays": 1,
+      "ray_coverage": [
+        0,
+        0,
+        0,
+        0.028936185586709125,
+        0,
+        0.9033237025193442
+      ],
+      "score": 2.9322598881060533,
+      "face_count": 0
+    },
+    {
+      "kind": "uncertain",
+      "reason": "too few interior lines"
+    }
+  ],
+  "lines": [],
+  "warning": "Restricted common-junction hypothesis; no annotation or target face count read."
+}

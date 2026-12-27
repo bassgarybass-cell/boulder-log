@@ -1,0 +1,7 @@
+{
+  "repo": "opencv/opencv",
+  "tag": "4.12.0",
+  "commit": "49486f61fb25722cbcf586b7f4320921d46fb38e",
+  "archive": "https://codeload.github.com/opencv/opencv/tar.gz/49486f61fb25722cbcf586b7f4320921d46fb38e",
+  "sha256": "8f00b42869ab2836be36090f6631ae4c38ba59171e22a69a8e0f92f8ef1771d4"
+}

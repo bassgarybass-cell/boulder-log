@@ -1,0 +1,83 @@
+{
+  "_id": "684816e9c96753eb989ee0a0",
+  "id": "Ruicheng/moge-2-vitl-normal",
+  "private": false,
+  "pipeline_tag": "depth-estimation",
+  "tags": [
+    "depth-estimation",
+    "base_model:facebook/dinov2-large",
+    "base_model:finetune:facebook/dinov2-large",
+    "license:mit",
+    "region:us"
+  ],
+  "downloads": 0,
+  "likes": 23,
+  "modelId": "Ruicheng/moge-2-vitl-normal",
+  "author": "Ruicheng",
+  "sha": "cb0e8bbd6b1e243589717c78e750b1ba4c093acf",
+  "lastModified": "2026-09-02T08:25:09.000Z",
+  "gated": false,
+  "disabled": false,
+  "model-index": null,
+  "config": {},
+  "cardData": {
+    "license": "mit",
+    "base_model": [
+      "facebook/dinov2-large"
+    ],
+    "pipeline_tag": "depth-estimation"
+  },
+  "siblings": [
+    {
+      "rfilename": ".gitattributes",
+      "blobId": "a6344aac8c09253b3b630fb776ae94478aa0275b",
+      "size": 1519
+    },
+    {
+      "rfilename": "README.md",
+      "blobId": "dda8a55a7cefea4d521948774cbf68bdd1d5f6e6",
+      "size": 87
+    },
+    {
+      "rfilename": "model.pt",
+      "blobId": "363e817a0beb0943c82b041d6ee64a5452f4d003",
+      "size": 1323815904,
+      "lfs": {
+        "sha256": "280741fd09bc3f403ccff9967784c2a391b52d2c0742ae3efdb21d9f90cc1a01",
+        "size": 1323815904,
+        "pointerSize": 135
+      }
+    }
+  ],
+  "spaces": [
+    "Ruicheng/MoGe-2",
+    "gangweix/Pixel-Perfect-Depth",
+    "pablovela5620/depth-compare",
+    "prithivMLmods/Map-Anything-v1",
+    "Daniellesry/DKT",
+    "charlesjvt/MoGe-3",
+    "Daniellesry/DKT-Depth",
+    "Daniellesry/DKT-Normal",
+    "sysu111/PXDepth-Demo",
+    "qq456cvb/UniPose9D",
+    "JohnChiu/Liszt_HistogramViewer",
+    "hcarrion/DermDepth",
+    "hugging-apps/uniworld-view-nvs",
+    "ColamanAI/Map-anything-seg",
+    "samrobertsondev/moge-3d-ply",
+    "uuuuu/DKT-Depth",
+    "sergfedchin/gestures-demo",
+    "SW-Yoon/Extend3D",
+    "sciencellama/MoGe-2",
+    "GabrielSalem/Map-Anything-v1",
+    "modventures/room-visualizer",
+    "modventures/floor-visualizer-gpu",
+    "shroysha/connectedkits-hyworld-hf",
+    "Yosun/MoGe-2-2026",
+    "Wenluo/lingbot-vla-2-a7-lite-o6",
+    "modventures/room-visualizer-v2",
+    "hugging-apps/g2g-inter-group-pose"
+  ],
+  "createdAt": "2025-06-10T11:28:41.000Z",
+  "usedStorage": 2647631808
+}

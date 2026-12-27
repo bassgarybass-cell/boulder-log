@@ -1,0 +1,14 @@
+{
+  "repo": "NVlabs/planercnn",
+  "url": "https://github.com/NVlabs/planercnn",
+  "branch": "master",
+  "license": {
+    "key": "other",
+    "name": "Other",
+    "spdx_id": "NOASSERTION",
+    "url": null,
+    "node_id": "MDc6TGljZW5zZTA="
+  },
+  "pushed_at": "2022-10-09T13:44:59Z",
+  "commit": "2698414a44eaa164f5174f7fe3c87dfc4d5dea3b"
+}

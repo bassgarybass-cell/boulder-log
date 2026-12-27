@@ -1,0 +1,14 @@
+{
+  "repo": "SJingjia/PlaneRecTR",
+  "url": "https://github.com/SJingjia/PlaneRecTR",
+  "branch": "main",
+  "license": {
+    "key": "apache-2.0",
+    "name": "Apache License 2.0",
+    "spdx_id": "Apache-2.0",
+    "url": "https://api.github.com/licenses/apache-2.0",
+    "node_id": "MDc6TGljZW5zZTI="
+  },
+  "pushed_at": "2024-09-11T02:24:20Z",
+  "commit": "3e11535ac8a1850e06121d440a8d64d46539c3ad"
+}

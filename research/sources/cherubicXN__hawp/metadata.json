@@ -1,0 +1,14 @@
+{
+  "repo": "cherubicXN/hawp",
+  "url": "https://github.com/cherubicXN/hawp",
+  "branch": "main",
+  "license": {
+    "key": "mit",
+    "name": "MIT License",
+    "spdx_id": "MIT",
+    "url": "https://api.github.com/licenses/mit",
+    "node_id": "MDc6TGljZW5zZTEz"
+  },
+  "pushed_at": "2024-02-26T03:46:40Z",
+  "commit": "92ae446875ef9296fc95de7313519aabd638ebb5"
+}

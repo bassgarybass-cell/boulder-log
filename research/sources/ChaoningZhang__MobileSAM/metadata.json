@@ -1,0 +1,14 @@
+{
+  "repo": "ChaoningZhang/MobileSAM",
+  "url": "https://github.com/ChaoningZhang/MobileSAM",
+  "branch": "master",
+  "license": {
+    "key": "apache-2.0",
+    "name": "Apache License 2.0",
+    "spdx_id": "Apache-2.0",
+    "url": "https://api.github.com/licenses/apache-2.0",
+    "node_id": "MDc6TGljZW5zZTI="
+  },
+  "pushed_at": "2026-05-05T11:00:13Z",
+  "commit": "f706ad9c4eb7f219c00d9050e46328518ffb65d2"
+}

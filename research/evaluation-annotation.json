@@ -1,0 +1,9 @@
+{
+  "note": "Evaluation only. Approximate transcription of the user's five-face topology onto the 768x576 yellow-detail crop. Not read by inference/prototype. Pixel-level metrics are illustrative, not a calibrated benchmark.",
+  "image": "yellow-detail",
+  "outer": [[46,100],[222,57],[295,202],[178,312],[50,267]],
+  "junction": [113,239],
+  "shadow_edge_not_a_fold": [[222,70],[201,222]],
+  "occluding_hold_disks": [[119,211,17],[141,234,18]],
+  "boundary_tolerance_px": 6
+}

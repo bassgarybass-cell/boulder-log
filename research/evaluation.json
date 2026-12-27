@@ -1,0 +1,302 @@
+[
+  {
+    "method": "dav2-derived",
+    "adjacent_face_normal_separation_deg": [
+      12.067508503174857,
+      77.63254974489413,
+      67.91648191459413,
+      55.46903387457339,
+      85.9289565139401
+    ],
+    "within_face_p90_spread_deg": [
+      21.111095293683086,
+      25.520212028730892,
+      50.87830751558937,
+      8.169309808586732,
+      9.692369219440401
+    ],
+    "note": "Normal separation/spread only. No ground-truth 3-D normal angles available."
+  },
+  {
+    "method": "moge-s",
+    "adjacent_face_normal_separation_deg": [
+      0.40782424807548523,
+      8.080361366271973,
+      10.174054145812988,
+      13.457306861877441,
+      6.442324638366699
+    ],
+    "within_face_p90_spread_deg": [
+      1.8077521324157715,
+      3.6137173175811768,
+      6.949916362762451,
+      7.910704135894775,
+      3.7499568462371826
+    ],
+    "note": "Normal separation/spread only. No ground-truth 3-D normal angles available."
+  },
+  {
+    "method": "moge-l",
+    "adjacent_face_normal_separation_deg": [
+      36.82709503173828,
+      37.666770935058594,
+      40.81014633178711,
+      45.005516052246094,
+      41.2138786315918
+    ],
+    "within_face_p90_spread_deg": [
+      7.520055770874023,
+      8.490617752075195,
+      5.874869346618652,
+      2.8250489234924316,
+      5.605808258056641
+    ],
+    "note": "Normal separation/spread only. No ground-truth 3-D normal angles available."
+  },
+  {
+    "method": "metric3d",
+    "adjacent_face_normal_separation_deg": [
+      0.521520733833313,
+      8.655509948730469,
+      51.78469467163086,
+      40.95290756225586,
+      19.776140213012695
+    ],
+    "within_face_p90_spread_deg": [
+      1.0219202041625977,
+      2.4957613945007324,
+      8.570426940917969,
+      9.436986923217773,
+      7.222502708435059
+    ],
+    "note": "Normal separation/spread only. No ground-truth 3-D normal angles available."
+  },
+  {
+    "method": "marigold",
+    "adjacent_face_normal_separation_deg": [
+      22.03829002380371,
+      35.619747161865234,
+      52.58230209350586,
+      46.84507369995117,
+      40.93242263793945
+    ],
+    "within_face_p90_spread_deg": [
+      2.9476613998413086,
+      3.74947190284729,
+      11.342219352722168,
+      4.719764232635498,
+      3.7151236534118652
+    ],
+    "note": "Normal separation/spread only. No ground-truth 3-D normal angles available."
+  },
+  {
+    "method": "lsd",
+    "boundary_recall": 0.6095764272559853,
+    "boundary_precision": 0.5374592833876222,
+    "boundary_f1": 0.5712507533403725,
+    "false_shadow_coverage": 0.9934640522875817
+  },
+  {
+    "method": "edge-drawing",
+    "boundary_recall": 0.8047882136279927,
+    "boundary_precision": 0.6416184971098265,
+    "boundary_f1": 0.713999730112279,
+    "false_shadow_coverage": 0.9084967320261438
+  },
+  {
+    "method": "elsed",
+    "boundary_recall": 0.6132596685082873,
+    "boundary_precision": 0.5616197183098591,
+    "boundary_f1": 0.586304812581087,
+    "false_shadow_coverage": 0.9019607843137255
+  },
+  {
+    "method": "deeplsd",
+    "boundary_recall": 0.5469613259668509,
+    "boundary_precision": 0.49909584086799275,
+    "boundary_f1": 0.5219334639655134,
+    "false_shadow_coverage": 0.9869281045751634
+  },
+  {
+    "method": "sold2",
+    "boundary_recall": 0.3701657458563536,
+    "boundary_precision": 0.5494880546075085,
+    "boundary_f1": 0.4423439630405093,
+    "false_shadow_coverage": 0.9477124183006536
+  },
+  {
+    "method": "yellow-detail-auto",
+    "boundary_recall": 0.19521178637200737,
+    "boundary_precision": 1.0,
+    "boundary_f1": 0.32665639171996275,
+    "false_shadow_coverage": 0.0,
+    "objects": []
+  },
+  {
+    "method": "yellow-detail-fan",
+    "boundary_recall": 0.0,
+    "boundary_precision": 0.0,
+    "boundary_f1": 0.0,
+    "false_shadow_coverage": 0.0,
+    "objects": [
+      {
+        "kind": "uncertain",
+        "faces": 0
+      },
+      {
+        "kind": "uncertain",
+        "faces": 0
+      },
+      {
+        "kind": "uncertain",
+        "faces": 0
+      }
+    ],
+    "face_boundary": {
+      "boundary_recall": 0.0,
+      "boundary_precision": 0.0,
+      "boundary_f1": 0.0,
+      "false_shadow_coverage": 0.0
+    }
+  },
+  {
+    "method": "yellow-detail-large",
+    "boundary_recall": 0.7016574585635359,
+    "boundary_precision": 0.7880085653104925,
+    "boundary_f1": 0.7423302601914793,
+    "false_shadow_coverage": 0.058823529411764705,
+    "objects": [
+      {
+        "kind": "planes",
+        "faces": 5
+      },
+      {
+        "kind": "planes",
+        "faces": 8
+      },
+      {
+        "kind": "planes",
+        "faces": 8
+      }
+    ],
+    "face_boundary": {
+      "boundary_recall": 0.8692449355432781,
+      "boundary_precision": 0.7255434782608695,
+      "boundary_f1": 0.7909199547490157,
+      "false_shadow_coverage": 0.11764705882352941
+    },
+    "matched_face_iou_penalized_for_extra_or_missing_faces": 0.8544703955905393
+  },
+  {
+    "method": "yellow-detail-marigold",
+    "boundary_recall": 0.6095764272559853,
+    "boundary_precision": 0.918918918918919,
+    "boundary_f1": 0.7329447345320289,
+    "false_shadow_coverage": 0.1437908496732026,
+    "objects": [
+      {
+        "kind": "planes",
+        "faces": 5
+      },
+      {
+        "kind": "planes",
+        "faces": 7
+      },
+      {
+        "kind": "planes",
+        "faces": 4
+      }
+    ],
+    "face_boundary": {
+      "boundary_recall": 0.85451197053407,
+      "boundary_precision": 0.7315936626281454,
+      "boundary_f1": 0.7882899162205147,
+      "false_shadow_coverage": 0.13725490196078433
+    },
+    "matched_face_iou_penalized_for_extra_or_missing_faces": 0.8574865930279738
+  },
+  {
+    "method": "yellow-detail-metric",
+    "boundary_recall": 0.30939226519337015,
+    "boundary_precision": 0.8914285714285715,
+    "boundary_f1": 0.45935429210483564,
+    "false_shadow_coverage": 0.0,
+    "objects": [
+      {
+        "kind": "planes",
+        "faces": 2
+      },
+      {
+        "kind": "curved",
+        "faces": null
+      },
+      {
+        "kind": "curved",
+        "faces": null
+      }
+    ],
+    "face_boundary": {
+      "boundary_recall": 0.10681399631675875,
+      "boundary_precision": 0.19288389513108614,
+      "boundary_f1": 0.13748978264153322,
+      "false_shadow_coverage": 0.11764705882352941
+    },
+    "matched_face_iou_penalized_for_extra_or_missing_faces": 0.17336079609508778
+  },
+  {
+    "method": "yellow-detail-reference-small",
+    "boundary_recall": 0.4567219152854512,
+    "boundary_precision": 1.0,
+    "boundary_f1": 0.6270543572630782,
+    "false_shadow_coverage": 0.0,
+    "objects": [
+      {
+        "kind": "uncertain",
+        "faces": 1
+      },
+      {
+        "kind": "planes",
+        "faces": 8
+      },
+      {
+        "kind": "planes",
+        "faces": 7
+      }
+    ],
+    "face_boundary": {
+      "boundary_recall": 0.03130755064456722,
+      "boundary_precision": 0.10526315789473684,
+      "boundary_f1": 0.04826117460673855,
+      "false_shadow_coverage": 0.09803921568627451
+    },
+    "matched_face_iou_penalized_for_extra_or_missing_faces": 0.06319951778179626
+  },
+  {
+    "method": "yellow-detail",
+    "boundary_recall": 0.5524861878453039,
+    "boundary_precision": 0.6773504273504274,
+    "boundary_f1": 0.608579623952354,
+    "false_shadow_coverage": 0.0457516339869281,
+    "objects": [
+      {
+        "kind": "planes",
+        "faces": 8
+      },
+      {
+        "kind": "planes",
+        "faces": 8
+      },
+      {
+        "kind": "planes",
+        "faces": 7
+      }
+    ],
+    "face_boundary": {
+      "boundary_recall": 0.6703499079189686,
+      "boundary_precision": 0.32947173308619093,
+      "boundary_f1": 0.44180148672353836,
+      "false_shadow_coverage": 0.43790849673202614
+    },
+    "matched_face_iou_penalized_for_extra_or_missing_faces": 0.34788626824330465
+  }
+]

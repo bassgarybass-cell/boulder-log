@@ -1,0 +1,44 @@
+[
+  {
+    "image": "yellow-real",
+    "median_normal_change_degrees": 1.3058125972747803,
+    "p90_normal_change_degrees": 3.7093536853790283,
+    "fraction_above_10deg": 0.008458008734655336
+  },
+  {
+    "image": "wall-banana",
+    "median_normal_change_degrees": 0.7074824571609497,
+    "p90_normal_change_degrees": 3.110339403152466,
+    "fraction_above_10deg": 0.001347294560185185
+  },
+  {
+    "image": "wall-red-blue",
+    "median_normal_change_degrees": 0.6277613043785095,
+    "p90_normal_change_degrees": 3.4537172317504883,
+    "fraction_above_10deg": 0.00037751374421296296
+  },
+  {
+    "image": "wc-render-1",
+    "median_normal_change_degrees": 1.073378562927246,
+    "p90_normal_change_degrees": 2.8474385738372803,
+    "fraction_above_10deg": 0.005264213104449791
+  },
+  {
+    "image": "wc-render-2",
+    "median_normal_change_degrees": 0.8711054921150208,
+    "p90_normal_change_degrees": 2.039224624633789,
+    "fraction_above_10deg": 0.006451720058833191
+  },
+  {
+    "image": "wc-render-3",
+    "median_normal_change_degrees": 0.8343907594680786,
+    "p90_normal_change_degrees": 2.208061933517456,
+    "fraction_above_10deg": 0.006098521665992016
+  },
+  {
+    "image": "wc-render-4",
+    "median_normal_change_degrees": 1.4438780546188354,
+    "p90_normal_change_degrees": 2.900160551071167,
+    "fraction_above_10deg": 0.0028452179606088712
+  }
+]

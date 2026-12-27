@@ -1,0 +1,14 @@
+{
+  "repo": "naver/dust3r",
+  "url": "https://github.com/naver/dust3r",
+  "branch": "main",
+  "license": {
+    "key": "other",
+    "name": "Other",
+    "spdx_id": "NOASSERTION",
+    "url": null,
+    "node_id": "MDc6TGljZW5zZTA="
+  },
+  "pushed_at": "2025-09-24T16:32:31Z",
+  "commit": "4c24a6ebf04809f2cfe59915e51779c8984aaa40"
+}

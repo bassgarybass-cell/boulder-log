@@ -1,0 +1,14 @@
+{
+  "repo": "mlpc-ucsd/LETR",
+  "url": "https://github.com/mlpc-ucsd/LETR",
+  "branch": "master",
+  "license": {
+    "key": "apache-2.0",
+    "name": "Apache License 2.0",
+    "spdx_id": "Apache-2.0",
+    "url": "https://api.github.com/licenses/apache-2.0",
+    "node_id": "MDc6TGljZW5zZTI="
+  },
+  "pushed_at": "2024-07-05T21:22:29Z",
+  "commit": "6022fbd9df65569f4a82b1ac065bee8f26fc4ca6"
+}
