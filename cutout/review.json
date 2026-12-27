@@ -1,0 +1,116 @@
+[
+  {
+    "wall": "yellow-real",
+    "color": "yellow",
+    "verdict": "better",
+    "reason": "The four inner mounted grips, pocket depth, and grey support are photographed rather than invented. A pale object/mark at the right volume rim is still excluded, leaving a small dark dropout; cleanup is not flawless."
+  },
+  {
+    "wall": "yellow-real",
+    "color": "green",
+    "verdict": "same",
+    "reason": "The selected small/clipped green pieces remain sparse. Real support texture is preserved, but ownership and completeness do not clearly improve."
+  },
+  {
+    "wall": "yellow-real",
+    "color": "teal",
+    "verdict": "better",
+    "reason": "Rounded form and real surface shading survive on the two teal objects; upper object is clipped in the supplied crop."
+  },
+  {
+    "wall": "yellow-real",
+    "color": "pink",
+    "verdict": "better",
+    "reason": "The single pink grip retains its real rounded face and highlight; boundary is much less stylized."
+  },
+  {
+    "wall": "yellow-real",
+    "color": "grey",
+    "verdict": "same",
+    "reason": "Real structure replaces simplified tonal faces, but wall/volume material is ambiguous and photographed bolt/dirt texture remains."
+  },
+  {
+    "wall": "wall-red-blue",
+    "color": "pink",
+    "verdict": "worse",
+    "reason": "Black supporting volumes lose legibility on charcoal, retain logos, and some lower supports remain fragmented. Accurate pink pixels do not compensate."
+  },
+  {
+    "wall": "wall-red-blue",
+    "color": "green",
+    "verdict": "better",
+    "reason": "Pale curved green holds preserve their actual thickness and lighting; a small support remains partial."
+  },
+  {
+    "wall": "wall-red-blue",
+    "color": "blue",
+    "verdict": "better",
+    "reason": "Blue rounded holds and red support surfaces preserve their true shapes and colours. Some support proposals are partial; black/neutral marks can remain."
+  },
+  {
+    "wall": "wall-red-blue",
+    "color": "black",
+    "verdict": "worse",
+    "reason": "Severe dark/fragmented seeds, logos and low contrast remain. Photo fidelity cannot rescue incomplete neutral segmentation."
+  },
+  {
+    "wall": "wall-red-blue",
+    "color": "red",
+    "verdict": "better",
+    "reason": "Planar red volumes retain real folds and rim depth rather than broad invented facets; clipped border objects and wear remain."
+  },
+  {
+    "wall": "wall-red-blue",
+    "color": "teal",
+    "verdict": "better",
+    "reason": "The large cropped hemisphere retains real curvature. The tiny mounted candidate is uncertain and uses fallback."
+  },
+  {
+    "wall": "wc-render-1",
+    "color": "teal",
+    "verdict": "better",
+    "reason": "Curved shells and differently coloured supports read closer to the source. Tiny material candidates are still unreliable; some use fallback."
+  },
+  {
+    "wall": "wc-render-1",
+    "color": "purple",
+    "verdict": "better",
+    "reason": "Real wedge contours and shading are less invented. Holes where non-route colours were removed and a tiny knob candidate need review."
+  },
+  {
+    "wall": "wc-render-2",
+    "color": "pink",
+    "verdict": "same",
+    "reason": "The main pink disk retains its source appearance, but tiny marks and dark support fragments remain; no clear complete-route improvement."
+  },
+  {
+    "wall": "wc-render-2",
+    "color": "black",
+    "verdict": "worse",
+    "reason": "Real chalk and highlights remain, and dark holds become less readable against charcoal than the normalized round-4 illustration."
+  },
+  {
+    "wall": "wc-render-3",
+    "color": "green",
+    "verdict": "same",
+    "reason": "Warm/neutral support colours are more faithful, but small grips and several narrow/partial volume seeds still prevent a reliable complete route."
+  },
+  {
+    "wall": "wc-render-3",
+    "color": "black",
+    "verdict": "worse",
+    "reason": "A small neutral/wood-coloured fragment is retained as the selected dark route; this is not a convincing recovered volume."
+  },
+  {
+    "wall": "wc-render-3",
+    "color": "grey",
+    "verdict": "worse",
+    "reason": "Thin slivers and incomplete neutral supports persist; the photographed treatment exposes the poor masks more strongly."
+  },
+  {
+    "wall": "wc-render-4",
+    "color": "red",
+    "verdict": "better",
+    "reason": "Photographed round/ring shapes and the grey support under the upper red grip are recovered. The orange-stripe foothold is still missing upstream; completeness is not solved."
+  }
+]

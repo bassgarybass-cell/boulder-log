@@ -1,0 +1,14 @@
+{
+  "checks": {
+    "photoLayers": true,
+    "realSAM": true,
+    "yellowMountedHolds": true,
+    "noAutoRoles": true,
+    "bothViews": true,
+    "bothExportSizes": true,
+    "persisted": true,
+    "cachedOffline": true,
+    "classicToggle": true
+  },
+  "errors": []
+}

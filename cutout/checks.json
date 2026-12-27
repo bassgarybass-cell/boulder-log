@@ -1,0 +1,10 @@
+{
+  "routes": 19,
+  "holds": 72,
+  "volumes": 87,
+  "fallbacks": 20,
+  "finite": true,
+  "layerOrder": true,
+  "completeArtifacts": true,
+  "realCropInference": true
+}

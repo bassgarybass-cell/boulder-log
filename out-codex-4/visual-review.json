@@ -1,0 +1,209 @@
+[
+  {
+    "wall": "wall-banana",
+    "color": "purple",
+    "status": "Pass",
+    "newMaterialRegressionObserved": false,
+    "notes": "Right-side sequence retained; small neutral backing remains approximate.",
+    "audit": "batch/wall-banana/purple/audit.png",
+    "reviewMethod": "Final wall sheet; enlarged photo audits for representative changed volumes."
+  },
+  {
+    "wall": "wall-banana",
+    "color": "pink",
+    "status": "Pass",
+    "newMaterialRegressionObserved": false,
+    "notes": "Pink sequence retained on black and blue supports; wedges use clean shared ridge junctions.",
+    "audit": "batch/wall-banana/pink/audit.png",
+    "reviewMethod": "Final wall sheet; enlarged photo audits for representative changed volumes."
+  },
+  {
+    "wall": "wall-banana",
+    "color": "green",
+    "status": "Pass",
+    "newMaterialRegressionObserved": false,
+    "notes": "Green sequence and silhouettes retained; no new facet issue visible.",
+    "audit": "batch/wall-banana/green/audit.png",
+    "reviewMethod": "Final wall sheet; enlarged photo audits for representative changed volumes."
+  },
+  {
+    "wall": "wall-banana",
+    "color": "teal",
+    "status": "Pass",
+    "newMaterialRegressionObserved": false,
+    "notes": "Large teal shells remain curved; small silhouette approximations remain.",
+    "audit": "batch/wall-banana/teal/audit.png",
+    "reviewMethod": "Final wall sheet; enlarged photo audits for representative changed volumes."
+  },
+  {
+    "wall": "wall-banana",
+    "color": "yellow",
+    "status": "Issue",
+    "newMaterialRegressionObserved": false,
+    "notes": "Central domes still merge into an over-faceted body; adjacent teal remains a neutral support.",
+    "audit": "batch/wall-banana/yellow/audit.png",
+    "reviewMethod": "Final wall sheet; enlarged photo audits for representative changed volumes."
+  },
+  {
+    "wall": "wall-banana",
+    "color": "blue",
+    "status": "Pass",
+    "newMaterialRegressionObserved": false,
+    "notes": "Blue groups retained; some shapes remain angular. Planar supports have shared ridges.",
+    "audit": "batch/wall-banana/blue/audit.png",
+    "reviewMethod": "Final wall sheet; enlarged photo audits for representative changed volumes."
+  },
+  {
+    "wall": "wall-banana",
+    "color": "red",
+    "status": "Pass",
+    "newMaterialRegressionObserved": false,
+    "notes": "Frame-clipped red wedge retains clean planar structure.",
+    "audit": "batch/wall-banana/red/audit.png",
+    "reviewMethod": "Final wall sheet; enlarged photo audits for representative changed volumes."
+  },
+  {
+    "wall": "wall-banana",
+    "color": "black",
+    "status": "Pass",
+    "newMaterialRegressionObserved": false,
+    "notes": "Black wedges retained with shared ridge junctions; lower contours remain approximate.",
+    "audit": "batch/wall-banana/black/audit.png",
+    "reviewMethod": "Final wall sheet; enlarged photo audits for representative changed volumes."
+  },
+  {
+    "wall": "wall-red-blue",
+    "color": "pink",
+    "status": "Issue",
+    "newMaterialRegressionObserved": false,
+    "notes": "Upper/middle pink supports retained; lowest support remains incomplete.",
+    "audit": "batch/wall-red-blue/pink/audit.png",
+    "reviewMethod": "Final wall sheet; enlarged photo audits for representative changed volumes."
+  },
+  {
+    "wall": "wall-red-blue",
+    "color": "green",
+    "status": "Pass",
+    "newMaterialRegressionObserved": false,
+    "notes": "Cropped left and small right green pieces retained.",
+    "audit": "batch/wall-red-blue/green/audit.png",
+    "reviewMethod": "Final wall sheet; enlarged photo audits for representative changed volumes."
+  },
+  {
+    "wall": "wall-red-blue",
+    "color": "blue",
+    "status": "Pass",
+    "newMaterialRegressionObserved": false,
+    "notes": "Blue sequence retained; some rounded silhouettes remain angular.",
+    "audit": "batch/wall-red-blue/blue/audit.png",
+    "reviewMethod": "Final wall sheet; enlarged photo audits for representative changed volumes."
+  },
+  {
+    "wall": "wall-red-blue",
+    "color": "black",
+    "status": "Issue",
+    "newMaterialRegressionObserved": false,
+    "notes": "Black wedges retained; shadow/material fragments remain in the selection.",
+    "audit": "batch/wall-red-blue/black/audit.png",
+    "reviewMethod": "Final wall sheet; enlarged photo audits for representative changed volumes."
+  },
+  {
+    "wall": "wall-red-blue",
+    "color": "red",
+    "status": "Issue",
+    "newMaterialRegressionObserved": false,
+    "notes": "Planar red pieces retained; central merged chain still bridges real gaps.",
+    "audit": "batch/wall-red-blue/red/audit.png",
+    "reviewMethod": "Final wall sheet; enlarged photo audits for representative changed volumes."
+  },
+  {
+    "wall": "wall-red-blue",
+    "color": "teal",
+    "status": "Issue",
+    "newMaterialRegressionObserved": false,
+    "notes": "Clipped teal object remains too planar.",
+    "audit": "batch/wall-red-blue/teal/audit.png",
+    "reviewMethod": "Final wall sheet; enlarged photo audits for representative changed volumes."
+  },
+  {
+    "wall": "wc-render-1",
+    "color": "teal",
+    "status": "Issue",
+    "newMaterialRegressionObserved": false,
+    "notes": "Main sequence retained; sculpted upper shape remains angular and tiny high holds are missing.",
+    "audit": "batch/wc-render-1/teal/audit.png",
+    "reviewMethod": "Final wall sheet; enlarged photo audits for representative changed volumes."
+  },
+  {
+    "wall": "wc-render-1",
+    "color": "purple",
+    "status": "Pass",
+    "newMaterialRegressionObserved": false,
+    "notes": "Main purple pyramids have coherent shared ridge junctions; small lower object still has softer shading.",
+    "audit": "batch/wc-render-1/purple/audit.png",
+    "reviewMethod": "Final wall sheet; enlarged photo audits for representative changed volumes."
+  },
+  {
+    "wall": "wc-render-2",
+    "color": "pink",
+    "status": "Pass",
+    "newMaterialRegressionObserved": false,
+    "notes": "Pink disk and points retained with the right black support.",
+    "audit": "batch/wc-render-2/pink/audit.png",
+    "reviewMethod": "Final wall sheet; enlarged photo audits for representative changed volumes."
+  },
+  {
+    "wall": "wc-render-2",
+    "color": "black",
+    "status": "Pass",
+    "newMaterialRegressionObserved": false,
+    "notes": "Black slopers retained; most remain curved, one narrow body remains angular.",
+    "audit": "batch/wc-render-2/black/audit.png",
+    "reviewMethod": "Final wall sheet; enlarged photo audits for representative changed volumes."
+  },
+  {
+    "wall": "wc-render-3",
+    "color": "green",
+    "status": "Issue",
+    "newMaterialRegressionObserved": false,
+    "notes": "Some recovered supports gain coherent ridges; incomplete supports and lower platform gap remain.",
+    "audit": "batch/wc-render-3/green/audit.png",
+    "reviewMethod": "Final wall sheet; enlarged photo audits for representative changed volumes."
+  },
+  {
+    "wall": "wc-render-3",
+    "color": "black",
+    "status": "Issue",
+    "newMaterialRegressionObserved": false,
+    "notes": "Neutral shadow fragments remain; not a verified independent route.",
+    "audit": "batch/wc-render-3/black/audit.png",
+    "reviewMethod": "Final wall sheet; enlarged photo audits for representative changed volumes."
+  },
+  {
+    "wall": "wc-render-3",
+    "color": "grey",
+    "status": "Issue",
+    "newMaterialRegressionObserved": false,
+    "notes": "Recovered neutral bodies gain some ridges; missing and fragmented inventory remains.",
+    "audit": "batch/wc-render-3/grey/audit.png",
+    "reviewMethod": "Final wall sheet; enlarged photo audits for representative changed volumes."
+  },
+  {
+    "wall": "wc-render-4",
+    "color": "red",
+    "status": "Issue",
+    "newMaterialRegressionObserved": false,
+    "notes": "Spheres remain curved and low rail remains planar; grey supports still missing.",
+    "audit": "batch/wc-render-4/red/audit.png",
+    "reviewMethod": "Final wall sheet; enlarged photo audits for representative changed volumes."
+  },
+  {
+    "wall": "yellow-real",
+    "color": "yellow",
+    "status": "Pass",
+    "newMaterialRegressionObserved": false,
+    "notes": "Five physical support faces; both hex pockets and all twelve holds retained.",
+    "audit": "batch/yellow-real/yellow/audit.png",
+    "reviewMethod": "Final wall sheet; enlarged photo audits for representative changed volumes."
+  }
+]

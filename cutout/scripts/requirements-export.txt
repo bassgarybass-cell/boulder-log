@@ -1,0 +1,4 @@
+# Offline export tooling only; never shipped to the app.
+numpy==2.5.4
+onnx==1.23.2
+safetensors==0.8.0

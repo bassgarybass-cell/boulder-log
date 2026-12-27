@@ -1,0 +1,14 @@
+{
+  "checks": {
+    "changedGeometry": true,
+    "persisted": true,
+    "yellowInventory": true,
+    "noAutoRoles": true,
+    "reload": true,
+    "exportSize": true,
+    "originalToggle": true,
+    "cachedOffline": true,
+    "missingModelRecovery": true
+  },
+  "errors": []
+}

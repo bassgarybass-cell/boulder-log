@@ -1,0 +1,11 @@
+{
+  "sourceDecoderSha256": "cb90b279f549d2cab7fd6e20c38522438c65d84bdcca3d2a764cff7d857fdce2",
+  "sourceRevision": "5850ab45f587c112167512ffef949107115e26a0",
+  "cornerWeightsRevision": "72a5ae6ca4d1da579a001f6f008b6fb949282c10",
+  "cornerWeightsFileSha256": "b0ee221e3d33935807a820c157fec81a537b3b9979edc88b148a8dae8bbdd5d2",
+  "outputSha256": "65a5eaae980a72b0134344fc5b023a767d29a5eb8d0962725fd4ca9d1341c3ea",
+  "bytes": 4906557,
+  "license": "Apache-2.0",
+  "trained": false,
+  "change": "two original corner embeddings and six ONNX nodes; point-only graph numerically unchanged; original no-point padding retained"
+}
