@@ -1,0 +1,399 @@
+{
+  "version": 2,
+  "gridPrompts": 256,
+  "extraPrompts": 5,
+  "rawCandidates": 783,
+  "segments": 18,
+  "selected": [
+    3,
+    4,
+    8,
+    11,
+    13,
+    18,
+    23,
+    24,
+    27,
+    29
+  ],
+  "supports": [
+    25
+  ],
+  "fallback": [],
+  "hierarchy": [
+    {
+      "id": 3,
+      "color": "teal",
+      "children": [],
+      "source": "grid",
+      "score": 0.9904888868331909,
+      "stability": 0.98125,
+      "box": [
+        191,
+        56,
+        212,
+        83
+      ]
+    },
+    {
+      "id": 4,
+      "color": "teal",
+      "children": [],
+      "source": "grid",
+      "score": 0.9840879440307617,
+      "stability": 0.9803921568627451,
+      "box": [
+        206,
+        78,
+        235,
+        101
+      ]
+    },
+    {
+      "id": 8,
+      "color": "teal",
+      "parent": 29,
+      "children": [],
+      "source": "grid",
+      "score": 0.9719815254211426,
+      "stability": 0.9815950920245399,
+      "box": [
+        85,
+        178,
+        102,
+        193
+      ]
+    },
+    {
+      "id": 11,
+      "color": "teal",
+      "children": [
+        13,
+        23
+      ],
+      "source": "colour-prompt",
+      "score": 0.9572761654853821,
+      "stability": 0.9815303430079155,
+      "box": [
+        42,
+        166,
+        66,
+        187
+      ]
+    },
+    {
+      "id": 13,
+      "color": "teal",
+      "parent": 11,
+      "children": [],
+      "source": "grid",
+      "score": 0.9550235271453857,
+      "stability": 0.9791666666666666,
+      "box": [
+        52,
+        168,
+        66,
+        186
+      ]
+    },
+    {
+      "id": 18,
+      "color": "teal",
+      "parent": 17,
+      "children": [],
+      "source": "colour-prompt",
+      "score": 0.9264096021652222,
+      "stability": 0.9666666666666667,
+      "box": [
+        96,
+        149,
+        112,
+        157
+      ]
+    },
+    {
+      "id": 23,
+      "color": "teal",
+      "parent": 11,
+      "children": [],
+      "source": "colour-prompt",
+      "score": 0.9193854331970215,
+      "stability": 0.937799043062201,
+      "box": [
+        42,
+        166,
+        59,
+        187
+      ]
+    },
+    {
+      "id": 24,
+      "color": "teal",
+      "parent": 25,
+      "children": [],
+      "source": "colour-prompt",
+      "score": 0.9136712551116943,
+      "stability": 0.9411764705882353,
+      "box": [
+        130,
+        110,
+        148,
+        116
+      ]
+    },
+    {
+      "id": 27,
+      "color": "teal",
+      "parent": 29,
+      "children": [],
+      "source": "grid",
+      "score": 0.8839584589004517,
+      "stability": 0.9573170731707317,
+      "box": [
+        94,
+        185,
+        115,
+        204
+      ]
+    },
+    {
+      "id": 29,
+      "color": "teal",
+      "children": [
+        8,
+        27
+      ],
+      "source": "grid",
+      "score": 0.9013678431510925,
+      "stability": 0.9342657342657342,
+      "box": [
+        85,
+        178,
+        116,
+        217
+      ]
+    },
+    {
+      "id": 25,
+      "color": "purple",
+      "children": [
+        24
+      ],
+      "source": "colour-prompt",
+      "score": 0.8916357755661011,
+      "stability": 0.9560439560439561,
+      "box": [
+        118,
+        97,
+        151,
+        116
+      ]
+    }
+  ],
+  "timing": {
+    "embeddingMs": 1101.3949995040894,
+    "ownershipMs": 662.8800001144409,
+    "amgMs": 9793.025000572205,
+    "assignmentMs": 251.57999992370605,
+    "cleanupMs": 843.545000076294,
+    "totalMs": 13150.640000343323
+  },
+  "rejected": [
+    {
+      "id": 2,
+      "source": "grid",
+      "color": "white",
+      "reason": "huge-region",
+      "box": [
+        0,
+        1,
+        255,
+        56
+      ]
+    },
+    {
+      "id": 5,
+      "source": "grid",
+      "color": "white",
+      "reason": "border-connected-wall-region",
+      "box": [
+        0,
+        224,
+        255,
+        256
+      ]
+    },
+    {
+      "id": 6,
+      "source": "grid",
+      "color": "white",
+      "reason": "border-connected-wall-region",
+      "box": [
+        0,
+        99,
+        26,
+        204
+      ]
+    },
+    {
+      "id": 7,
+      "source": "grid",
+      "color": "white",
+      "reason": "border-connected-wall-region",
+      "box": [
+        0,
+        44,
+        77,
+        100
+      ]
+    },
+    {
+      "id": 12,
+      "source": "grid",
+      "color": "white",
+      "reason": "border-connected-wall-region",
+      "box": [
+        0,
+        204,
+        255,
+        224
+      ]
+    },
+    {
+      "id": 1,
+      "source": "grid",
+      "color": "grey",
+      "reason": "no-hold-or-mounted-route-evidence",
+      "box": [
+        229,
+        6,
+        249,
+        22
+      ]
+    },
+    {
+      "id": 9,
+      "source": "grid",
+      "color": "white",
+      "reason": "no-hold-or-mounted-route-evidence",
+      "box": [
+        228,
+        56,
+        255,
+        204
+      ]
+    },
+    {
+      "id": 19,
+      "source": "grid",
+      "color": "orange",
+      "reason": "no-hold-or-mounted-route-evidence",
+      "box": [
+        192,
+        215,
+        226,
+        218
+      ]
+    },
+    {
+      "id": 20,
+      "source": "grid",
+      "color": "yellow",
+      "reason": "no-hold-or-mounted-route-evidence",
+      "box": [
+        209,
+        55,
+        220,
+        65
+      ]
+    },
+    {
+      "id": 26,
+      "source": "grid",
+      "color": "grey",
+      "reason": "no-hold-or-mounted-route-evidence",
+      "box": [
+        7,
+        120,
+        60,
+        160
+      ]
+    },
+    {
+      "id": 28,
+      "source": "grid",
+      "color": "yellow",
+      "reason": "no-hold-or-mounted-route-evidence",
+      "box": [
+        194,
+        87,
+        204,
+        95
+      ]
+    },
+    {
+      "id": 30,
+      "source": "grid",
+      "color": "orange",
+      "reason": "no-hold-or-mounted-route-evidence",
+      "box": [
+        22,
+        117,
+        122,
+        169
+      ]
+    },
+    {
+      "id": 31,
+      "source": "grid",
+      "color": "white",
+      "reason": "inside-exterior-background",
+      "box": [
+        220,
+        204,
+        255,
+        224
+      ]
+    }
+  ],
+  "refinements": [
+    {
+      "id": 15,
+      "action": "foreign-colour-split",
+      "pixels": 2
+    },
+    {
+      "id": 17,
+      "action": "foreign-colour-split",
+      "pixels": 70
+    },
+    {
+      "id": 18,
+      "action": "foreign-colour-split",
+      "pixels": 15
+    },
+    {
+      "id": 20,
+      "action": "foreign-colour-split",
+      "pixels": 3
+    },
+    {
+      "id": 22,
+      "action": "foreign-colour-split",
+      "pixels": 2
+    },
+    {
+      "id": 24,
+      "action": "foreign-colour-split",
+      "pixels": 1
+    },
+    {
+      "id": 25,
+      "action": "foreign-colour-split",
+      "pixels": 57
+    }
+  ],
+  "warnings": [
+    "AMG proposals are not semantic hold detections; containment is not proof of physical support."
+  ]
+}

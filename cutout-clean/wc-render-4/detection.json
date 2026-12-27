@@ -1,0 +1,25 @@
+{
+  "w": 942,
+  "h": 943,
+  "timing": {
+    "embeddingMs": 1081.3249998092651,
+    "ownershipMs": 289.3549995422363,
+    "amgMs": 9813.465000152588,
+    "assignmentMs": 124.53499984741211,
+    "preparationMs": 11687.804999351501
+  },
+  "palette": [
+    {
+      "name": "red",
+      "hex": "#d92921",
+      "count": 5,
+      "volumes": 4
+    }
+  ],
+  "amg": {
+    "gridPrompts": 256,
+    "extraPrompts": 2,
+    "decoderMs": 9741.179999351501,
+    "rawCandidates": 774
+  }
+}

@@ -1,0 +1,348 @@
+{
+  "version": 2,
+  "gridPrompts": 256,
+  "extraPrompts": 5,
+  "rawCandidates": 783,
+  "segments": 18,
+  "selected": [
+    10,
+    14,
+    15,
+    16,
+    17,
+    21,
+    22,
+    25
+  ],
+  "supports": [],
+  "fallback": [],
+  "hierarchy": [
+    {
+      "id": 10,
+      "color": "purple",
+      "children": [],
+      "source": "grid",
+      "score": 0.973335862159729,
+      "stability": 0.9696969696969697,
+      "box": [
+        113,
+        134,
+        126,
+        144
+      ]
+    },
+    {
+      "id": 14,
+      "color": "purple",
+      "parent": 22,
+      "children": [],
+      "source": "grid",
+      "score": 0.9596356153488159,
+      "stability": 0.9722991689750693,
+      "box": [
+        176,
+        76,
+        199,
+        108
+      ]
+    },
+    {
+      "id": 15,
+      "color": "purple",
+      "parent": 22,
+      "children": [],
+      "source": "grid",
+      "score": 0.944500207901001,
+      "stability": 0.9803921568627451,
+      "box": [
+        152,
+        73,
+        177,
+        103
+      ]
+    },
+    {
+      "id": 16,
+      "color": "purple",
+      "children": [],
+      "source": "grid",
+      "score": 0.9431127309799194,
+      "stability": 0.98,
+      "box": [
+        84,
+        130,
+        100,
+        135
+      ]
+    },
+    {
+      "id": 17,
+      "color": "purple",
+      "children": [
+        18
+      ],
+      "source": "colour-prompt",
+      "score": 0.928781270980835,
+      "stability": 0.9770992366412213,
+      "box": [
+        92,
+        145,
+        122,
+        162
+      ]
+    },
+    {
+      "id": 21,
+      "color": "purple",
+      "children": [],
+      "source": "grid",
+      "score": 0.9028447866439819,
+      "stability": 0.9707112970711297,
+      "box": [
+        65,
+        133,
+        87,
+        155
+      ]
+    },
+    {
+      "id": 22,
+      "color": "purple",
+      "children": [
+        14,
+        15
+      ],
+      "source": "grid",
+      "score": 0.911327600479126,
+      "stability": 0.9579945799457995,
+      "box": [
+        152,
+        73,
+        199,
+        108
+      ]
+    },
+    {
+      "id": 25,
+      "color": "purple",
+      "children": [
+        24
+      ],
+      "source": "colour-prompt",
+      "score": 0.8916357755661011,
+      "stability": 0.9560439560439561,
+      "box": [
+        118,
+        97,
+        151,
+        116
+      ]
+    }
+  ],
+  "timing": {
+    "embeddingMs": 1101.3949995040894,
+    "ownershipMs": 662.8800001144409,
+    "amgMs": 9793.025000572205,
+    "assignmentMs": 251.57999992370605,
+    "cleanupMs": 828.329999923706,
+    "totalMs": 13135.425000190735
+  },
+  "rejected": [
+    {
+      "id": 2,
+      "source": "grid",
+      "color": "white",
+      "reason": "huge-region",
+      "box": [
+        0,
+        1,
+        255,
+        56
+      ]
+    },
+    {
+      "id": 5,
+      "source": "grid",
+      "color": "white",
+      "reason": "border-connected-wall-region",
+      "box": [
+        0,
+        224,
+        255,
+        256
+      ]
+    },
+    {
+      "id": 6,
+      "source": "grid",
+      "color": "white",
+      "reason": "border-connected-wall-region",
+      "box": [
+        0,
+        99,
+        26,
+        204
+      ]
+    },
+    {
+      "id": 7,
+      "source": "grid",
+      "color": "white",
+      "reason": "border-connected-wall-region",
+      "box": [
+        0,
+        44,
+        77,
+        100
+      ]
+    },
+    {
+      "id": 12,
+      "source": "grid",
+      "color": "white",
+      "reason": "border-connected-wall-region",
+      "box": [
+        0,
+        204,
+        255,
+        224
+      ]
+    },
+    {
+      "id": 1,
+      "source": "grid",
+      "color": "grey",
+      "reason": "no-hold-or-mounted-route-evidence",
+      "box": [
+        229,
+        6,
+        249,
+        22
+      ]
+    },
+    {
+      "id": 9,
+      "source": "grid",
+      "color": "white",
+      "reason": "no-hold-or-mounted-route-evidence",
+      "box": [
+        228,
+        56,
+        255,
+        204
+      ]
+    },
+    {
+      "id": 19,
+      "source": "grid",
+      "color": "orange",
+      "reason": "no-hold-or-mounted-route-evidence",
+      "box": [
+        192,
+        215,
+        226,
+        218
+      ]
+    },
+    {
+      "id": 20,
+      "source": "grid",
+      "color": "yellow",
+      "reason": "no-hold-or-mounted-route-evidence",
+      "box": [
+        209,
+        55,
+        220,
+        65
+      ]
+    },
+    {
+      "id": 26,
+      "source": "grid",
+      "color": "grey",
+      "reason": "no-hold-or-mounted-route-evidence",
+      "box": [
+        7,
+        120,
+        60,
+        160
+      ]
+    },
+    {
+      "id": 28,
+      "source": "grid",
+      "color": "yellow",
+      "reason": "no-hold-or-mounted-route-evidence",
+      "box": [
+        194,
+        87,
+        204,
+        95
+      ]
+    },
+    {
+      "id": 30,
+      "source": "grid",
+      "color": "orange",
+      "reason": "no-hold-or-mounted-route-evidence",
+      "box": [
+        22,
+        117,
+        122,
+        169
+      ]
+    },
+    {
+      "id": 31,
+      "source": "grid",
+      "color": "white",
+      "reason": "inside-exterior-background",
+      "box": [
+        220,
+        204,
+        255,
+        224
+      ]
+    }
+  ],
+  "refinements": [
+    {
+      "id": 15,
+      "action": "foreign-colour-split",
+      "pixels": 2
+    },
+    {
+      "id": 17,
+      "action": "foreign-colour-split",
+      "pixels": 70
+    },
+    {
+      "id": 18,
+      "action": "foreign-colour-split",
+      "pixels": 15
+    },
+    {
+      "id": 20,
+      "action": "foreign-colour-split",
+      "pixels": 3
+    },
+    {
+      "id": 22,
+      "action": "foreign-colour-split",
+      "pixels": 2
+    },
+    {
+      "id": 24,
+      "action": "foreign-colour-split",
+      "pixels": 1
+    },
+    {
+      "id": 25,
+      "action": "foreign-colour-split",
+      "pixels": 57
+    }
+  ],
+  "warnings": [
+    "AMG proposals are not semantic hold detections; containment is not proof of physical support."
+  ]
+}

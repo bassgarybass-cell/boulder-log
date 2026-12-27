@@ -1,0 +1,51 @@
+{
+  "wall": "newwall",
+  "color": "black",
+  "baseline": "cutout-clean/reference/newwall/black",
+  "baselineRgbaSha256": "0e62945ef6edbc20b98f461d7126e823089f870178e073ee5af0d07263fad487",
+  "sourceSha256": "f1dce3a346186ddbd669321e9dced6b68808b8dac855ddd9ea0a99b8e0f1b7e2",
+  "crops": [
+    [
+      1012,
+      220,
+      1145,
+      353
+    ],
+    [
+      616,
+      88,
+      749,
+      221
+    ],
+    [
+      396,
+      88,
+      529,
+      221
+    ]
+  ],
+  "cropRule": "worst old fringe, retained soft edge, another old fringe; local colour residual and spatial separation",
+  "alpha": {
+    "visiblePixels": 273977,
+    "softPixels": 22190
+  },
+  "counts": {
+    "selected": 15,
+    "supports": 1,
+    "rejectedCandidates": 34,
+    "rejectedReasons": {
+      "border-connected-wall-region": 17,
+      "tiny-neutral-without-hold-evidence": 2,
+      "bright-exterior-strip": 5,
+      "no-hold-or-mounted-route-evidence": 10
+    }
+  },
+  "timing": {
+    "embeddingMs": 1059.835000038147,
+    "ownershipMs": 3081.835000038147,
+    "amgMs": 12452.595000267029,
+    "assignmentMs": 259.82999992370605,
+    "cleanupMs": 3578.1449995040894,
+    "totalMs": 20935.579999923706
+  }
+}

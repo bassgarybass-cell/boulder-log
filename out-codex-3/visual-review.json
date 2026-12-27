@@ -1,0 +1,163 @@
+[
+  {
+    "wall": "wall-banana",
+    "color": "purple",
+    "status": "Pass",
+    "notes": "Readable right-side sequence; one small neutral backing remains approximate.",
+    "audit": "wall-banana/purple/audit.png"
+  },
+  {
+    "wall": "wall-banana",
+    "color": "pink",
+    "status": "Pass",
+    "notes": "Small pink holds remain separate, with the black wedges and blue lower support shown behind them. Floor tape is excluded.",
+    "audit": "wall-banana/pink/audit.png"
+  },
+  {
+    "wall": "wall-banana",
+    "color": "green",
+    "status": "Pass",
+    "notes": "Right-side sequence retained; the low-chroma speck on the upper teal shell no longer creates a green hold/support.",
+    "audit": "wall-banana/green/audit.png"
+  },
+  {
+    "wall": "wall-banana",
+    "color": "teal",
+    "status": "Pass",
+    "notes": "The two large shells and the touching lower round object are separated and curved. Minor chalk-edge fragments and support contours remain approximate.",
+    "audit": "wall-banana/teal/audit.png"
+  },
+  {
+    "wall": "wall-banana",
+    "color": "yellow",
+    "status": "Issue",
+    "notes": "Small holds and outer disks are retained, but the touching central domes are still merged and over-faceted; an adjacent teal body is included as a neutral support.",
+    "audit": "wall-banana/yellow/audit.png"
+  },
+  {
+    "wall": "wall-banana",
+    "color": "blue",
+    "status": "Pass",
+    "notes": "Main blue groups and the blue hold on the red support are retained. The false large wall-panel support at the right frame edge is removed. Some rounded edges remain angular.",
+    "audit": "wall-banana/blue/audit.png"
+  },
+  {
+    "wall": "wall-banana",
+    "color": "red",
+    "status": "Pass",
+    "notes": "The cropped red wedge is planar. The differently coloured mounted hold is no longer repainted as an extra red knob.",
+    "audit": "wall-banana/red/audit.png"
+  },
+  {
+    "wall": "wall-banana",
+    "color": "black",
+    "status": "Pass",
+    "notes": "Four recovered black bodies use planar faces; lettering does not create knobs. Lower overlapping edges are approximate.",
+    "audit": "wall-banana/black/audit.png"
+  },
+  {
+    "wall": "wall-red-blue",
+    "color": "pink",
+    "status": "Issue",
+    "notes": "Upper and middle pink holds are anchored to black supports, but the lowest black support is only partially recovered; a small lower hold/backing remains incomplete.",
+    "audit": "wall-red-blue/pink/audit.png"
+  },
+  {
+    "wall": "wall-red-blue",
+    "color": "green",
+    "status": "Pass",
+    "notes": "Pale green holds on the left and the small pair on the right are retained. Left-edge objects are necessarily cropped; support geometry is approximate.",
+    "audit": "wall-red-blue/green/audit.png"
+  },
+  {
+    "wall": "wall-red-blue",
+    "color": "blue",
+    "status": "Pass",
+    "notes": "The main blue sequence is readable, including mounted blue holds. Several rounded slopers are more angular than the photograph.",
+    "audit": "wall-red-blue/blue/audit.png"
+  },
+  {
+    "wall": "wall-red-blue",
+    "color": "black",
+    "status": "Issue",
+    "notes": "True black wedges are recovered, but dark wall/shadow fragments near the red/blue junction and cropped teal object still enter this neutral palette.",
+    "audit": "wall-red-blue/black/audit.png"
+  },
+  {
+    "wall": "wall-red-blue",
+    "color": "red",
+    "status": "Issue",
+    "notes": "Red bodies remain planar, but the central touching chain is not fully separated; its convex envelope fills some gaps between individual volumes.",
+    "audit": "wall-red-blue/red/audit.png"
+  },
+  {
+    "wall": "wall-red-blue",
+    "color": "teal",
+    "status": "Issue",
+    "notes": "The large frame-clipped teal object is retained, but the clipped curved silhouette is interpreted as planar. This is not a clean curved reconstruction.",
+    "audit": "wall-red-blue/teal/audit.png"
+  },
+  {
+    "wall": "wc-render-1",
+    "color": "teal",
+    "status": "Issue",
+    "notes": "Most rounded holds and their purple supports are retained. The upper hook is still too planar and tiny teal holds on the high purple pair are missed.",
+    "audit": "wc-render-1/teal/audit.png"
+  },
+  {
+    "wall": "wc-render-1",
+    "color": "purple",
+    "status": "Pass",
+    "notes": "The main pyramids have straight faces after envelope-based classification. The lowest small triangular body still uses softer shading; thin adjacent material is incomplete.",
+    "audit": "wc-render-1/purple/audit.png"
+  },
+  {
+    "wall": "wc-render-2",
+    "color": "pink",
+    "status": "Pass",
+    "notes": "Pink disk and small pink points retained with right-hand black support. START/10/25 tags and red tape are excluded; no roles are auto-assigned.",
+    "audit": "wc-render-2/pink/audit.png"
+  },
+  {
+    "wall": "wc-render-2",
+    "color": "black",
+    "status": "Pass",
+    "notes": "Five black sloper bodies retained with curved treatment on most; one narrow body remains more planar than the source.",
+    "audit": "wc-render-2/black/audit.png"
+  },
+  {
+    "wall": "wc-render-3",
+    "color": "green",
+    "status": "Issue",
+    "notes": "Thirteen green selections retained and many grey supports found, but several supports are partial; the broad lower platform loses its middle, and some green points float.",
+    "audit": "wc-render-3/green/audit.png"
+  },
+  {
+    "wall": "wc-render-3",
+    "color": "black",
+    "status": "Issue",
+    "notes": "This is shading on a grey/beige support, not a confirmed independent black route. The neutral palette splits that object and renders only fragments.",
+    "audit": "wc-render-3/black/audit.png"
+  },
+  {
+    "wall": "wc-render-3",
+    "color": "grey",
+    "status": "Issue",
+    "notes": "Several genuine neutral volumes are recovered, but the inventory is incomplete and some narrow volumes fragment. Beige/grey/shadow material is not consistently grouped.",
+    "audit": "wc-render-3/grey/audit.png"
+  },
+  {
+    "wall": "wc-render-4",
+    "color": "red",
+    "status": "Issue",
+    "notes": "Red spheres have curved shading and the low planar rail is retained. The upper grey support and the separate grey wedge are missing from the structural view; dual-tex recesses are simplified.",
+    "audit": "wc-render-4/red/audit.png"
+  },
+  {
+    "wall": "yellow-real",
+    "color": "yellow",
+    "status": "Pass",
+    "notes": "Original angle: two planar inset volumes, four mounted knobs, six wall holds and two holds on the grey support. Ceiling/floor lines follow the camera perspective; the line selection remains sparse.",
+    "audit": "yellow-real/yellow/audit.png"
+  }
+]

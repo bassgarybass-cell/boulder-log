@@ -1,0 +1,10 @@
+{
+  "source": "/Users/minji/boulder-codex/newwall/out/cutout/newwall",
+  "purpose": "Supplied fb28e3a newwall reference copied read-only; baseline pixels unchanged",
+  "sha256": {
+    "blue/rgba.png": "16be66d29d331271e8e33c2bf7fd55275d056d385968d7196c8be6bd07abc6da",
+    "blue/audit.json": "d3710b1f89cd5d37b0de1ffd5de04953a28bf01176c0a3c61a1fb052544e633f",
+    "black/rgba.png": "0e62945ef6edbc20b98f461d7126e823089f870178e073ee5af0d07263fad487",
+    "black/audit.json": "57ffe7a2cda908bbb8a0877f7e1654da55e89731a355483d45885997c9e203bc"
+  }
+}

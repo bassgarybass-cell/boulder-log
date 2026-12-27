@@ -1,0 +1,218 @@
+{
+  "routes": 21,
+  "edgeCrops": 63,
+  "realInference": true,
+  "ui": true,
+  "checks": [
+    {
+      "wall": "yellow-real",
+      "color": "yellow",
+      "comparison": true,
+      "edgeCrops": 3,
+      "softAlpha": true,
+      "baselineVerified": true,
+      "selected": 14,
+      "rejected": 28
+    },
+    {
+      "wall": "yellow-real",
+      "color": "green",
+      "comparison": true,
+      "edgeCrops": 3,
+      "softAlpha": true,
+      "baselineVerified": true,
+      "selected": 3,
+      "rejected": 28
+    },
+    {
+      "wall": "yellow-real",
+      "color": "teal",
+      "comparison": true,
+      "edgeCrops": 3,
+      "softAlpha": true,
+      "baselineVerified": true,
+      "selected": 2,
+      "rejected": 28
+    },
+    {
+      "wall": "yellow-real",
+      "color": "pink",
+      "comparison": true,
+      "edgeCrops": 3,
+      "softAlpha": true,
+      "baselineVerified": true,
+      "selected": 1,
+      "rejected": 28
+    },
+    {
+      "wall": "yellow-real",
+      "color": "grey",
+      "comparison": true,
+      "edgeCrops": 3,
+      "softAlpha": true,
+      "baselineVerified": true,
+      "selected": 2,
+      "rejected": 28
+    },
+    {
+      "wall": "wall-red-blue",
+      "color": "pink",
+      "comparison": true,
+      "edgeCrops": 3,
+      "softAlpha": true,
+      "baselineVerified": true,
+      "selected": 9,
+      "rejected": 54
+    },
+    {
+      "wall": "wall-red-blue",
+      "color": "green",
+      "comparison": true,
+      "edgeCrops": 3,
+      "softAlpha": true,
+      "baselineVerified": true,
+      "selected": 4,
+      "rejected": 54
+    },
+    {
+      "wall": "wall-red-blue",
+      "color": "blue",
+      "comparison": true,
+      "edgeCrops": 3,
+      "softAlpha": true,
+      "baselineVerified": true,
+      "selected": 15,
+      "rejected": 54
+    },
+    {
+      "wall": "wall-red-blue",
+      "color": "black",
+      "comparison": true,
+      "edgeCrops": 3,
+      "softAlpha": true,
+      "baselineVerified": true,
+      "selected": 14,
+      "rejected": 54
+    },
+    {
+      "wall": "wall-red-blue",
+      "color": "red",
+      "comparison": true,
+      "edgeCrops": 3,
+      "softAlpha": true,
+      "baselineVerified": true,
+      "selected": 8,
+      "rejected": 54
+    },
+    {
+      "wall": "wall-red-blue",
+      "color": "teal",
+      "comparison": true,
+      "edgeCrops": 3,
+      "softAlpha": true,
+      "baselineVerified": true,
+      "selected": 1,
+      "rejected": 54
+    },
+    {
+      "wall": "wc-render-1",
+      "color": "teal",
+      "comparison": true,
+      "edgeCrops": 3,
+      "softAlpha": true,
+      "baselineVerified": true,
+      "selected": 10,
+      "rejected": 13
+    },
+    {
+      "wall": "wc-render-1",
+      "color": "purple",
+      "comparison": true,
+      "edgeCrops": 3,
+      "softAlpha": true,
+      "baselineVerified": true,
+      "selected": 8,
+      "rejected": 13
+    },
+    {
+      "wall": "wc-render-2",
+      "color": "pink",
+      "comparison": true,
+      "edgeCrops": 3,
+      "softAlpha": true,
+      "baselineVerified": true,
+      "selected": 4,
+      "rejected": 19
+    },
+    {
+      "wall": "wc-render-2",
+      "color": "black",
+      "comparison": true,
+      "edgeCrops": 3,
+      "softAlpha": true,
+      "baselineVerified": true,
+      "selected": 6,
+      "rejected": 19
+    },
+    {
+      "wall": "wc-render-3",
+      "color": "green",
+      "comparison": true,
+      "edgeCrops": 3,
+      "softAlpha": true,
+      "baselineVerified": true,
+      "selected": 13,
+      "rejected": 16
+    },
+    {
+      "wall": "wc-render-3",
+      "color": "black",
+      "comparison": true,
+      "edgeCrops": 3,
+      "softAlpha": true,
+      "baselineVerified": true,
+      "selected": 4,
+      "rejected": 16
+    },
+    {
+      "wall": "wc-render-3",
+      "color": "grey",
+      "comparison": true,
+      "edgeCrops": 3,
+      "softAlpha": true,
+      "baselineVerified": true,
+      "selected": 14,
+      "rejected": 16
+    },
+    {
+      "wall": "wc-render-4",
+      "color": "red",
+      "comparison": true,
+      "edgeCrops": 3,
+      "softAlpha": true,
+      "baselineVerified": true,
+      "selected": 10,
+      "rejected": 12
+    },
+    {
+      "wall": "newwall",
+      "color": "blue",
+      "comparison": true,
+      "edgeCrops": 3,
+      "softAlpha": true,
+      "baselineVerified": true,
+      "selected": 14,
+      "rejected": 34
+    },
+    {
+      "wall": "newwall",
+      "color": "black",
+      "comparison": true,
+      "edgeCrops": 3,
+      "softAlpha": true,
+      "baselineVerified": true,
+      "selected": 15,
+      "rejected": 34
+    }
+  ]
+}

@@ -1,0 +1,125 @@
+{
+  "version": 1,
+  "gridPrompts": 256,
+  "extraPrompts": 35,
+  "rawCandidates": 873,
+  "segments": 79,
+  "selected": [
+    3,
+    50,
+    51,
+    75,
+    87
+  ],
+  "supports": [
+    86
+  ],
+  "fallback": [],
+  "hierarchy": [
+    {
+      "id": 3,
+      "color": "black",
+      "parent": 86,
+      "children": [],
+      "source": "grid",
+      "score": 0.9885871410369873,
+      "stability": 1,
+      "box": [
+        134,
+        21,
+        145,
+        30
+      ]
+    },
+    {
+      "id": 50,
+      "color": "black",
+      "children": [
+        51
+      ],
+      "source": "grid",
+      "score": 0.9362412095069885,
+      "stability": 0.9806034482758621,
+      "box": [
+        82,
+        141,
+        107,
+        166
+      ]
+    },
+    {
+      "id": 51,
+      "color": "black",
+      "parent": 50,
+      "children": [],
+      "source": "grid",
+      "score": 0.944394588470459,
+      "stability": 0.9671052631578947,
+      "box": [
+        89,
+        143,
+        104,
+        158
+      ]
+    },
+    {
+      "id": 75,
+      "color": "black",
+      "children": [
+        26
+      ],
+      "source": "grid",
+      "score": 0.9266689419746399,
+      "stability": 0.9033942558746736,
+      "box": [
+        76,
+        126,
+        107,
+        166
+      ]
+    },
+    {
+      "id": 87,
+      "color": "black",
+      "children": [
+        8,
+        23
+      ],
+      "source": "grid",
+      "score": 0.8774100542068481,
+      "stability": 0.8789868667917449,
+      "box": [
+        28,
+        0,
+        95,
+        68
+      ]
+    },
+    {
+      "id": 86,
+      "color": "red",
+      "children": [
+        3
+      ],
+      "source": "grid",
+      "score": 0.8077256679534912,
+      "stability": 0.9556650246305419,
+      "box": [
+        129,
+        21,
+        145,
+        45
+      ]
+    }
+  ],
+  "timing": {
+    "embeddingMs": 3018.0200004577637,
+    "amgMs": 10537.479999542236,
+    "assignmentMs": 316.88500022888184,
+    "cleanupMs": 1775.0299997329712,
+    "totalMs": 16114.154999732971
+  },
+  "warnings": [
+    "AMG proposals are not semantic hold detections; containment is not proof of physical support."
+  ]
+}

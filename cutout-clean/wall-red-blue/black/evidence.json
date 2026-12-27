@@ -1,0 +1,56 @@
+{
+  "wall": "wall-red-blue",
+  "color": "black",
+  "baseline": "cutout/wall-red-blue/black",
+  "baselineRgbaSha256": "afb19cbd68670df72a18559bfe4479bed1835e19cd5cbec8e89f188554a29c78",
+  "sourceSha256": "d1630273d3eb22b788317c8422ac8617bdd9423937b763ab1f5738b7ca111666",
+  "crops": [
+    [
+      1066,
+      615,
+      1191,
+      740
+    ],
+    [
+      984,
+      738,
+      1109,
+      863
+    ],
+    [
+      902,
+      820,
+      1027,
+      945
+    ]
+  ],
+  "cropRule": "worst old fringe, retained soft edge, another old fringe; local colour residual and spatial separation",
+  "alpha": {
+    "visiblePixels": 151039,
+    "softPixels": 17104
+  },
+  "counts": {
+    "selected": 14,
+    "supports": 0,
+    "rejectedCandidates": 54,
+    "rejectedReasons": {
+      "border-connected-wall-region": 27,
+      "huge-region": 2,
+      "tiny-colour-without-owner": 2,
+      "outside-detected-wall-envelope": 1,
+      "tiny-neutral-without-hold-evidence": 4,
+      "weak-material-boundary": 1,
+      "large-dark-region-without-material-owner": 1,
+      "inside-exterior-background": 5,
+      "no-hold-or-mounted-route-evidence": 11
+    }
+  },
+  "timing": {
+    "embeddingMs": 1041.965000152588,
+    "ownershipMs": 967.6499996185303,
+    "amgMs": 11895.260000228882,
+    "assignmentMs": 266.5050001144409,
+    "cleanupMs": 3226.994999885559,
+    "totalMs": 17865.75500011444
+  }
+}

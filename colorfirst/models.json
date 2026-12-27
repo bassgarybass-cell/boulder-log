@@ -1,0 +1,37 @@
+{
+  "deeplsd": {
+    "revision": "f7d9d6258c0cd25d4f6eea882853565403d289be",
+    "checkpointSha256": "56e9bae263977caa289ae49802987a67d4f00f376ae7e542176c8ae0a6cc2083",
+    "license": "MIT",
+    "input": [
+      1,
+      1,
+      512,
+      512
+    ],
+    "exportMaxAbsError": [
+      8.58306884765625e-06,
+      0.006359219551086426
+    ]
+  },
+  "depth": {
+    "repository": "onnx-community/depth-anything-v2-small",
+    "revision": "4472b7362082ad9968fee890ca0f1e5aca36b93d",
+    "license": "Apache-2.0"
+  },
+  "files": {
+    "deeplsd-fields.onnx": {
+      "bytes": 34305964,
+      "sha256": "7901f379e74cf9f69301814b804b3d1b345cf6df94f067dffb0e811a6f733eb7"
+    },
+    "model_fp16.onnx": {
+      "bytes": 49642442,
+      "sha256": "2df6223f206b5164e21f664ace61dabeb9bb6a49b8b5a3e00510b4807d0f5b04"
+    },
+    "model_quantized.onnx": {
+      "bytes": 27258801,
+      "sha256": "fcf51f1b230362b28690bb9d1809bf0431f29cad20534e3f589bd7285547f20d"
+    }
+  },
+  "note": "One depth precision selected per backend; runtime bytes excluded from weight budget."
+}

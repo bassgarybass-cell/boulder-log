@@ -1,0 +1,26 @@
+{
+  "date": "2026-10-21",
+  "branch": "cutout-seg",
+  "unitTests": {
+    "passed": 40,
+    "failed": 0
+  },
+  "cutoutArtifactRoutes": 19,
+  "existingColourFirstChecks": 19,
+  "round4ControlledRegressions": 19,
+  "typecheck": "passed",
+  "lint": "passed with existing warnings",
+  "productionBuild": "passed with existing dynamic-import warnings",
+  "ui": {
+    "detail": true,
+    "bothModesSameMatte": true,
+    "share9x16": true,
+    "styleCacheIsolation": true,
+    "noPageErrors": true,
+    "exportOnly": true
+  },
+  "segmentationAcceptance": "Not production ready; no claim of perfect recall, instance counts, neutral support association or halo-free edges.",
+  "notRun": "The legacy test:round3 batch includes prohibited wall-banana; relevant core tests are covered by npm test.",
+  "deployment": "not performed",
+  "push": "not performed"
+}

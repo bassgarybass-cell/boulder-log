@@ -1,0 +1,53 @@
+{
+  "wall": "yellow-real",
+  "color": "teal",
+  "baseline": "cutout/yellow-real/teal",
+  "baselineRgbaSha256": "6de691c5e2c2c846020a25366fe178ae3d983d58190f27e7636bdca79e999b07",
+  "sourceSha256": "9c5553facf3db11252aaa972406fbfdc5e1903483e7dec32bef2093f90222941",
+  "crops": [
+    [
+      0,
+      448,
+      97,
+      545
+    ],
+    [
+      32,
+      704,
+      129,
+      801
+    ],
+    [
+      0,
+      256,
+      97,
+      353
+    ]
+  ],
+  "cropRule": "worst old fringe, retained soft edge, another old fringe; local colour residual and spatial separation",
+  "alpha": {
+    "visiblePixels": 34036,
+    "softPixels": 9530
+  },
+  "counts": {
+    "selected": 2,
+    "supports": 0,
+    "rejectedCandidates": 28,
+    "rejectedReasons": {
+      "border-connected-wall-region": 10,
+      "tiny-neutral-without-hold-evidence": 3,
+      "weak-material-boundary": 8,
+      "broad-neutral-panel": 2,
+      "inside-exterior-background": 3,
+      "no-hold-or-mounted-route-evidence": 2
+    }
+  },
+  "timing": {
+    "embeddingMs": 1837.8549995422363,
+    "ownershipMs": 825.045000076294,
+    "amgMs": 9832.135000228882,
+    "assignmentMs": 129.69499969482422,
+    "cleanupMs": 1906.505000114441,
+    "totalMs": 14850.154999732971
+  }
+}

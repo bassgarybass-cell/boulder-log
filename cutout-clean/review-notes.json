@@ -1,0 +1,265 @@
+{
+  "routes": [
+    {
+      "wall": "yellow-real",
+      "color": "yellow",
+      "verdict": "better",
+      "reason": "The two yellow volumes, mounted fittings and grey carrier remain; the broad decorative fringe is reduced, although several small-hold edges still have shadow tongues.",
+      "falseInclusions": [],
+      "misses": [],
+      "uncertain": [
+        "Residual dark/shadow pixels on some yellow hold boundaries; no instance-level recall ground truth."
+      ]
+    },
+    {
+      "wall": "yellow-real",
+      "color": "green",
+      "verdict": "same",
+      "reason": "The same clipped neighbouring-route samples remain, with no convincing inventory gain; the pale upper-left fragment is still questionable.",
+      "falseInclusions": [],
+      "misses": [
+        "Grey carrier beneath the tiny central green hold remains absent."
+      ],
+      "uncertain": [
+        "Pale upper-left selected fragment may be wall/colour bleed rather than a green hold."
+      ]
+    },
+    {
+      "wall": "yellow-real",
+      "color": "teal",
+      "verdict": "worse",
+      "reason": "The clipped teal bodies remain, but chalked/low-contrast portions acquire holes and chewed lips; reduced halo does not compensate for those losses.",
+      "falseInclusions": [],
+      "misses": [
+        "Parts of the upper clipped teal body's light band and lower teal lip are erased."
+      ],
+      "uncertain": []
+    },
+    {
+      "wall": "yellow-real",
+      "color": "pink",
+      "verdict": "same",
+      "reason": "The same cropped pink crescent survives; the large silhouette is similar and the chalked edge is still imperfect.",
+      "falseInclusions": [],
+      "misses": [],
+      "uncertain": [
+        "Exact silhouette outside the photograph cannot be assessed."
+      ]
+    },
+    {
+      "wall": "yellow-real",
+      "color": "grey",
+      "verdict": "same",
+      "reason": "The same left neutral carrier is retained with holes for foreign holds; the other grey body remains missing.",
+      "falseInclusions": [],
+      "misses": [
+        "Right-hand grey body beside the yellow volumes remains absent."
+      ],
+      "uncertain": [
+        "This is a neutral palette sample, not an independently confirmed grey route."
+      ]
+    },
+    {
+      "wall": "wall-red-blue",
+      "color": "pink",
+      "verdict": "same",
+      "reason": "The small pink selections and dark carriers remain, but imperfect support association and thin boundary remnants prevent a clear net gain.",
+      "falseInclusions": [],
+      "misses": [],
+      "uncertain": [
+        "Tiny pink fragments and thin dark/roof-side remnants are not all confirmed holds; the upper dark silhouette remains incomplete."
+      ]
+    },
+    {
+      "wall": "wall-red-blue",
+      "color": "green",
+      "verdict": "worse",
+      "reason": "The left clipped green forms lose portions of their bright surface/lips; cleaning the fringe does not recover their original coverage.",
+      "falseInclusions": [],
+      "misses": [
+        "Parts of the clipped left green forms are lost."
+      ],
+      "uncertain": [
+        "Only a partial neighbouring route is visible in this photograph."
+      ]
+    },
+    {
+      "wall": "wall-red-blue",
+      "color": "blue",
+      "verdict": "better",
+      "reason": "Blue edge spill is reduced and the red carriers under tiny mounted blue holds survive the original-silhouette containment fix; crowded small slivers remain.",
+      "falseInclusions": [],
+      "misses": [],
+      "uncertain": [
+        "A tiny dark-blue sliver in the crowded left cluster may be a fragment rather than a separate complete hold."
+      ]
+    },
+    {
+      "wall": "wall-red-blue",
+      "color": "black",
+      "verdict": "better",
+      "reason": "The upper dark carrier is more complete and a lower grey/edge fragment is removed; photographic faces remain fragmented and ownership is still ambiguous.",
+      "falseInclusions": [],
+      "misses": [
+        "Some light faces/lips of the central dark carriers remain incomplete."
+      ],
+      "uncertain": [
+        "Small roof-side/dark fragments are not independently confirmed physical holds."
+      ]
+    },
+    {
+      "wall": "wall-red-blue",
+      "color": "red",
+      "verdict": "same",
+      "reason": "The real red concavities and gaps remain, with a smaller artificial rim; attached fragments and irregular chalked boundaries still limit the gain.",
+      "falseInclusions": [],
+      "misses": [],
+      "uncertain": [
+        "Small red/tape-like fragments in the lower cluster remain ambiguous."
+      ]
+    },
+    {
+      "wall": "wall-red-blue",
+      "color": "teal",
+      "verdict": "same",
+      "reason": "The main clipped teal shell remains; an additional lower dark carrier is included, but its ownership and the tiny teal fragment are unresolved.",
+      "falseInclusions": [],
+      "misses": [
+        "The tiny clipped teal piece below the main right-edge shell is reduced/absent."
+      ],
+      "uncertain": [
+        "The photograph clips most of this route.",
+        "The additional lower-right black carrier may support the tiny teal selection, but that association is not independently confirmed."
+      ]
+    },
+    {
+      "wall": "wc-render-1",
+      "color": "teal",
+      "verdict": "worse",
+      "reason": "Most teal holds and the upper purple carrier remain, but the lower purple carrier disappears; edge cleanup does not offset that support loss.",
+      "falseInclusions": [],
+      "misses": [
+        "The lower purple carrier beneath a small central teal selection is absent."
+      ],
+      "uncertain": []
+    },
+    {
+      "wall": "wc-render-1",
+      "color": "purple",
+      "verdict": "same",
+      "reason": "The major purple pyramids and smaller bodies remain; foreign teal holes and rough chalked lips still prevent a decisive improvement.",
+      "falseInclusions": [],
+      "misses": [],
+      "uncertain": [
+        "Some tiny purple/edge fragments are incomplete, and physical instance boundaries are not independently labelled."
+      ]
+    },
+    {
+      "wall": "wc-render-2",
+      "color": "pink",
+      "verdict": "worse",
+      "reason": "The main pink hold and one right-hand black carrier survive, but the second black carrier present in strategy 2 is lost.",
+      "falseInclusions": [],
+      "misses": [
+        "One of the two black bodies beneath the small right-hand pink selection is not retained."
+      ],
+      "uncertain": [
+        "Tiny pink samples still depend on detector fallback and may include small marker fragments."
+      ]
+    },
+    {
+      "wall": "wc-render-2",
+      "color": "black",
+      "verdict": "better",
+      "reason": "The five dark bodies are preserved and the red tape tail/soft decorative rim is reduced while real texture remains.",
+      "falseInclusions": [],
+      "misses": [],
+      "uncertain": [
+        "Strong chalk on the black material remains; this is cleanup rather than relighting."
+      ]
+    },
+    {
+      "wall": "wc-render-3",
+      "color": "green",
+      "verdict": "same",
+      "reason": "Small green selections and conservative real carriers remain; several sliver/face associations are still missing, so the net result is mixed.",
+      "falseInclusions": [],
+      "misses": [
+        "Several thin central grey carriers/face portions remain missing, leaving some green holds floating."
+      ],
+      "uncertain": [
+        "The broad lower carrier remains incomplete; large flat wall regions are deliberately rejected."
+      ]
+    },
+    {
+      "wall": "wc-render-3",
+      "color": "black",
+      "verdict": "worse",
+      "reason": "The top dark/wood-faced samples lose substantial light material and become more fragmented than strategy 2.",
+      "falseInclusions": [],
+      "misses": [
+        "Light wood/brown face portions of the upper selected bodies are erased."
+      ],
+      "uncertain": [
+        "This is an ambiguous dark palette entry, not a separately confirmed black route."
+      ]
+    },
+    {
+      "wall": "wc-render-3",
+      "color": "grey",
+      "verdict": "same",
+      "reason": "Some lower neutral context is recovered, but split fragments and ragged missing faces remain; there is no clear net gain.",
+      "falseInclusions": [],
+      "misses": [
+        "Several thin central faces and portions of the broad lower neutral context remain incomplete."
+      ],
+      "uncertain": [
+        "Additional neutral fragments may be partial volume faces or wall/shadow patches; they are not semantic detections."
+      ]
+    },
+    {
+      "wall": "wc-render-4",
+      "color": "red",
+      "verdict": "better",
+      "reason": "Real rings/recesses and the upper grey carrier remain, with reduced rim/tape contamination; chalk and some edges are still rough.",
+      "falseInclusions": [],
+      "misses": [
+        "The small right grey wedge touching the red ring is still not included."
+      ],
+      "uncertain": [
+        "Narrow tape-like remnants and heavy chalk persist at some red boundaries."
+      ]
+    },
+    {
+      "wall": "newwall",
+      "color": "blue",
+      "verdict": "better",
+      "reason": "The sky-blue windows are removed and the real lower grey carrier is included; the main blue holds and small low holds survive.",
+      "falseInclusions": [
+        "The small blue route-number badge near the floor remains selected as if it were a hold."
+      ],
+      "misses": [
+        "The grey carrier's left/edge faces are incomplete; holes remain where black/red objects were removed."
+      ],
+      "uncertain": [
+        "Low-contrast support boundaries remain jagged in places."
+      ]
+    },
+    {
+      "wall": "newwall",
+      "color": "black",
+      "verdict": "better",
+      "reason": "The dark wall panel and neighbouring red holds are removed; the top and upper-volume shiny bowls and several small black holds are recovered.",
+      "falseInclusions": [
+        "A small dark/white route-label fragment near the floor remains."
+      ],
+      "misses": [
+        "The upper grey carrier around the recovered shiny bowl is not included; the lower grey carrier is incomplete.",
+        "The small round black/grey holds just below the upper grey volume are incomplete/absent."
+      ],
+      "uncertain": [
+        "Sparse dark fragments below the two shiny bowls remain and may contain neighbour shadow/material; this is not a zero-fringe result."
+      ]
+    }
+  ]
+}

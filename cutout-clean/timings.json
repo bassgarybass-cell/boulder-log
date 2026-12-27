@@ -1,0 +1,365 @@
+{
+  "hardware": "Apple M5 Pro",
+  "backend": "Chrome WASM/q8",
+  "realInference": true,
+  "phoneMeasured": false,
+  "report": [
+    {
+      "wall": "yellow-real",
+      "preparation": {
+        "embeddingMs": 1837.8549995422363,
+        "ownershipMs": 825.045000076294,
+        "amgMs": 9832.135000228882,
+        "assignmentMs": 129.69499969482422,
+        "preparationMs": 12943.64499950409
+      },
+      "amg": {
+        "gridPrompts": 256,
+        "extraPrompts": 9,
+        "decoderMs": 9547.44499874115,
+        "rawCandidates": 795
+      },
+      "routes": [
+        {
+          "color": "yellow",
+          "timing": {
+            "embeddingMs": 1837.8549995422363,
+            "ownershipMs": 825.045000076294,
+            "amgMs": 9832.135000228882,
+            "assignmentMs": 129.69499969482422,
+            "cleanupMs": 2029.9399995803833,
+            "totalMs": 14973.594999313354
+          }
+        },
+        {
+          "color": "green",
+          "timing": {
+            "embeddingMs": 1837.8549995422363,
+            "ownershipMs": 825.045000076294,
+            "amgMs": 9832.135000228882,
+            "assignmentMs": 129.69499969482422,
+            "cleanupMs": 1885.789999961853,
+            "totalMs": 14829.434999465942
+          }
+        },
+        {
+          "color": "teal",
+          "timing": {
+            "embeddingMs": 1837.8549995422363,
+            "ownershipMs": 825.045000076294,
+            "amgMs": 9832.135000228882,
+            "assignmentMs": 129.69499969482422,
+            "cleanupMs": 1906.505000114441,
+            "totalMs": 14850.154999732971
+          }
+        },
+        {
+          "color": "pink",
+          "timing": {
+            "embeddingMs": 1837.8549995422363,
+            "ownershipMs": 825.045000076294,
+            "amgMs": 9832.135000228882,
+            "assignmentMs": 129.69499969482422,
+            "cleanupMs": 1885.125,
+            "totalMs": 14828.76999950409
+          }
+        },
+        {
+          "color": "grey",
+          "timing": {
+            "embeddingMs": 1837.8549995422363,
+            "ownershipMs": 825.045000076294,
+            "amgMs": 9832.135000228882,
+            "assignmentMs": 129.69499969482422,
+            "cleanupMs": 1834.6500005722046,
+            "totalMs": 14778.300000190735
+          }
+        }
+      ]
+    },
+    {
+      "wall": "wall-red-blue",
+      "preparation": {
+        "embeddingMs": 1041.965000152588,
+        "ownershipMs": 967.6499996185303,
+        "amgMs": 11895.260000228882,
+        "assignmentMs": 266.5050001144409,
+        "preparationMs": 14638.760000228882
+      },
+      "amg": {
+        "gridPrompts": 256,
+        "extraPrompts": 47,
+        "decoderMs": 10723.334999084473,
+        "rawCandidates": 909
+      },
+      "routes": [
+        {
+          "color": "pink",
+          "timing": {
+            "embeddingMs": 1041.965000152588,
+            "ownershipMs": 967.6499996185303,
+            "amgMs": 11895.260000228882,
+            "assignmentMs": 266.5050001144409,
+            "cleanupMs": 3130.0750007629395,
+            "totalMs": 17768.840000152588
+          }
+        },
+        {
+          "color": "green",
+          "timing": {
+            "embeddingMs": 1041.965000152588,
+            "ownershipMs": 967.6499996185303,
+            "amgMs": 11895.260000228882,
+            "assignmentMs": 266.5050001144409,
+            "cleanupMs": 3112.7850008010864,
+            "totalMs": 17751.54500102997
+          }
+        },
+        {
+          "color": "blue",
+          "timing": {
+            "embeddingMs": 1041.965000152588,
+            "ownershipMs": 967.6499996185303,
+            "amgMs": 11895.260000228882,
+            "assignmentMs": 266.5050001144409,
+            "cleanupMs": 3178.574999809265,
+            "totalMs": 17817.335000038147
+          }
+        },
+        {
+          "color": "black",
+          "timing": {
+            "embeddingMs": 1041.965000152588,
+            "ownershipMs": 967.6499996185303,
+            "amgMs": 11895.260000228882,
+            "assignmentMs": 266.5050001144409,
+            "cleanupMs": 3226.994999885559,
+            "totalMs": 17865.75500011444
+          }
+        },
+        {
+          "color": "red",
+          "timing": {
+            "embeddingMs": 1041.965000152588,
+            "ownershipMs": 967.6499996185303,
+            "amgMs": 11895.260000228882,
+            "assignmentMs": 266.5050001144409,
+            "cleanupMs": 3108.6899995803833,
+            "totalMs": 17747.449999809265
+          }
+        },
+        {
+          "color": "teal",
+          "timing": {
+            "embeddingMs": 1041.965000152588,
+            "ownershipMs": 967.6499996185303,
+            "amgMs": 11895.260000228882,
+            "assignmentMs": 266.5050001144409,
+            "cleanupMs": 3083.215000152588,
+            "totalMs": 17721.97500038147
+          }
+        }
+      ]
+    },
+    {
+      "wall": "wc-render-1",
+      "preparation": {
+        "embeddingMs": 1101.3949995040894,
+        "ownershipMs": 662.8800001144409,
+        "amgMs": 9793.025000572205,
+        "assignmentMs": 251.57999992370605,
+        "preparationMs": 12307.095000267029
+      },
+      "amg": {
+        "gridPrompts": 256,
+        "extraPrompts": 5,
+        "decoderMs": 9754.189999580383,
+        "rawCandidates": 783
+      },
+      "routes": [
+        {
+          "color": "teal",
+          "timing": {
+            "embeddingMs": 1101.3949995040894,
+            "ownershipMs": 662.8800001144409,
+            "amgMs": 9793.025000572205,
+            "assignmentMs": 251.57999992370605,
+            "cleanupMs": 843.545000076294,
+            "totalMs": 13150.640000343323
+          }
+        },
+        {
+          "color": "purple",
+          "timing": {
+            "embeddingMs": 1101.3949995040894,
+            "ownershipMs": 662.8800001144409,
+            "amgMs": 9793.025000572205,
+            "assignmentMs": 251.57999992370605,
+            "cleanupMs": 828.329999923706,
+            "totalMs": 13135.425000190735
+          }
+        }
+      ]
+    },
+    {
+      "wall": "wc-render-2",
+      "preparation": {
+        "embeddingMs": 1115.619999885559,
+        "ownershipMs": 151.73500061035156,
+        "amgMs": 10018.66999912262,
+        "assignmentMs": 118.75500011444092,
+        "preparationMs": 11741.339999198914
+      },
+      "amg": {
+        "gridPrompts": 256,
+        "extraPrompts": 7,
+        "decoderMs": 9843.385000228882,
+        "rawCandidates": 789
+      },
+      "routes": [
+        {
+          "color": "pink",
+          "timing": {
+            "embeddingMs": 1115.619999885559,
+            "ownershipMs": 151.73500061035156,
+            "amgMs": 10018.66999912262,
+            "assignmentMs": 118.75500011444092,
+            "cleanupMs": 814.5949993133545,
+            "totalMs": 12555.934998512268
+          }
+        },
+        {
+          "color": "black",
+          "timing": {
+            "embeddingMs": 1115.619999885559,
+            "ownershipMs": 151.73500061035156,
+            "amgMs": 10018.66999912262,
+            "assignmentMs": 118.75500011444092,
+            "cleanupMs": 822.7449998855591,
+            "totalMs": 12564.089999198914
+          }
+        }
+      ]
+    },
+    {
+      "wall": "wc-render-3",
+      "preparation": {
+        "embeddingMs": 1140.2349996566772,
+        "ownershipMs": 664.414999961853,
+        "amgMs": 10461.404999732971,
+        "assignmentMs": 329.8950004577637,
+        "preparationMs": 12994.125
+      },
+      "amg": {
+        "gridPrompts": 256,
+        "extraPrompts": 18,
+        "decoderMs": 10124.085000991821,
+        "rawCandidates": 822
+      },
+      "routes": [
+        {
+          "color": "green",
+          "timing": {
+            "embeddingMs": 1140.2349996566772,
+            "ownershipMs": 664.414999961853,
+            "amgMs": 10461.404999732971,
+            "assignmentMs": 329.8950004577637,
+            "cleanupMs": 866.3000001907349,
+            "totalMs": 13860.425000190735
+          }
+        },
+        {
+          "color": "black",
+          "timing": {
+            "embeddingMs": 1140.2349996566772,
+            "ownershipMs": 664.414999961853,
+            "amgMs": 10461.404999732971,
+            "assignmentMs": 329.8950004577637,
+            "cleanupMs": 817.8550004959106,
+            "totalMs": 13811.984999656677
+          }
+        },
+        {
+          "color": "grey",
+          "timing": {
+            "embeddingMs": 1140.2349996566772,
+            "ownershipMs": 664.414999961853,
+            "amgMs": 10461.404999732971,
+            "assignmentMs": 329.8950004577637,
+            "cleanupMs": 821.039999961853,
+            "totalMs": 13815.164999961853
+          }
+        }
+      ]
+    },
+    {
+      "wall": "wc-render-4",
+      "preparation": {
+        "embeddingMs": 1081.3249998092651,
+        "ownershipMs": 289.3549995422363,
+        "amgMs": 9813.465000152588,
+        "assignmentMs": 124.53499984741211,
+        "preparationMs": 11687.804999351501
+      },
+      "amg": {
+        "gridPrompts": 256,
+        "extraPrompts": 2,
+        "decoderMs": 9741.179999351501,
+        "rawCandidates": 774
+      },
+      "routes": [
+        {
+          "color": "red",
+          "timing": {
+            "embeddingMs": 1081.3249998092651,
+            "ownershipMs": 289.3549995422363,
+            "amgMs": 9813.465000152588,
+            "assignmentMs": 124.53499984741211,
+            "cleanupMs": 836.6099996566772,
+            "totalMs": 12524.414999008179
+          }
+        }
+      ]
+    },
+    {
+      "wall": "newwall",
+      "preparation": {
+        "embeddingMs": 1059.835000038147,
+        "ownershipMs": 3081.835000038147,
+        "amgMs": 12452.595000267029,
+        "assignmentMs": 259.82999992370605,
+        "preparationMs": 17357.435000419617
+      },
+      "amg": {
+        "gridPrompts": 256,
+        "extraPrompts": 66,
+        "decoderMs": 11393.074999809265,
+        "rawCandidates": 966
+      },
+      "routes": [
+        {
+          "color": "blue",
+          "timing": {
+            "embeddingMs": 1059.835000038147,
+            "ownershipMs": 3081.835000038147,
+            "amgMs": 12452.595000267029,
+            "assignmentMs": 259.82999992370605,
+            "cleanupMs": 3529.8650007247925,
+            "totalMs": 20887.30000114441
+          }
+        },
+        {
+          "color": "black",
+          "timing": {
+            "embeddingMs": 1059.835000038147,
+            "ownershipMs": 3081.835000038147,
+            "amgMs": 12452.595000267029,
+            "assignmentMs": 259.82999992370605,
+            "cleanupMs": 3578.1449995040894,
+            "totalMs": 20935.579999923706
+          }
+        }
+      ]
+    }
+  ]
+}

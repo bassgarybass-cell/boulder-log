@@ -1,0 +1,37 @@
+{
+  "w": 942,
+  "h": 943,
+  "timing": {
+    "embeddingMs": 1140.2349996566772,
+    "ownershipMs": 664.414999961853,
+    "amgMs": 10461.404999732971,
+    "assignmentMs": 329.8950004577637,
+    "preparationMs": 12994.125
+  },
+  "palette": [
+    {
+      "name": "green",
+      "hex": "#1c6519",
+      "count": 13,
+      "volumes": 0
+    },
+    {
+      "name": "black",
+      "hex": "#45423b",
+      "count": 0,
+      "volumes": 1
+    },
+    {
+      "name": "grey",
+      "hex": "#7d7875",
+      "count": 0,
+      "volumes": 6
+    }
+  ],
+  "amg": {
+    "gridPrompts": 256,
+    "extraPrompts": 18,
+    "decoderMs": 10124.085000991821,
+    "rawCandidates": 822
+  }
+}

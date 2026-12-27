@@ -1,0 +1,42 @@
+{
+  "w": 1165,
+  "h": 1490,
+  "timing": {
+    "embeddingMs": 1771.2850008010864,
+    "amgMs": 8803.839999198914,
+    "assignmentMs": 151.91000080108643,
+    "preparationMs": 11056.800000190735
+  },
+  "palette": [
+    {
+      "name": "yellow",
+      "hex": "#d2ac3f",
+      "count": 7,
+      "volumes": 1
+    },
+    {
+      "name": "green",
+      "hex": "#3e5334",
+      "count": 4,
+      "volumes": 0
+    },
+    {
+      "name": "teal",
+      "hex": "#729f9d",
+      "count": 1,
+      "volumes": 1
+    },
+    {
+      "name": "pink",
+      "hex": "#e7838e",
+      "count": 1,
+      "volumes": 0
+    }
+  ],
+  "amg": {
+    "gridPrompts": 256,
+    "extraPrompts": 6,
+    "decoderMs": 8797.029999732971,
+    "rawCandidates": 786
+  }
+}

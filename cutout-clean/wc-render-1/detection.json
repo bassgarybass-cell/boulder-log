@@ -1,0 +1,31 @@
+{
+  "w": 942,
+  "h": 943,
+  "timing": {
+    "embeddingMs": 1101.3949995040894,
+    "ownershipMs": 662.8800001144409,
+    "amgMs": 9793.025000572205,
+    "assignmentMs": 251.57999992370605,
+    "preparationMs": 12307.095000267029
+  },
+  "palette": [
+    {
+      "name": "teal",
+      "hex": "#51bcbc",
+      "count": 7,
+      "volumes": 2
+    },
+    {
+      "name": "purple",
+      "hex": "#95347b",
+      "count": 2,
+      "volumes": 3
+    }
+  ],
+  "amg": {
+    "gridPrompts": 256,
+    "extraPrompts": 5,
+    "decoderMs": 9754.189999580383,
+    "rawCandidates": 783
+  }
+}

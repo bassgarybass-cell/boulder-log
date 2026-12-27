@@ -1,0 +1,30 @@
+{
+  "w": 942,
+  "h": 943,
+  "timing": {
+    "embeddingMs": 1178.2599992752075,
+    "amgMs": 10340.034999847412,
+    "assignmentMs": 330.2400007247925,
+    "preparationMs": 12395.755000114441
+  },
+  "palette": [
+    {
+      "name": "teal",
+      "hex": "#64bdbf",
+      "count": 7,
+      "volumes": 2
+    },
+    {
+      "name": "purple",
+      "hex": "#7c3874",
+      "count": 2,
+      "volumes": 3
+    }
+  ],
+  "amg": {
+    "gridPrompts": 256,
+    "extraPrompts": 5,
+    "decoderMs": 10330.760000228882,
+    "rawCandidates": 783
+  }
+}

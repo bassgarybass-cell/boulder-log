@@ -1,0 +1,69 @@
+[
+  {
+    "wall": "yellow-real",
+    "sourceFixtureSha256": "fff7404b77edf9ed10dc9fc9d089b980b9001dcd9149e1fe500b304a39015a47",
+    "correctedPhoto": "colorfirst/yellow-real/photo.png",
+    "correctedPhotoSha256": "9c5553facf3db11252aaa972406fbfdc5e1903483e7dec32bef2093f90222941",
+    "colours": [
+      "yellow",
+      "green",
+      "teal",
+      "pink",
+      "grey"
+    ]
+  },
+  {
+    "wall": "wall-red-blue",
+    "sourceFixtureSha256": "99cc8d83205be7e4a611f420f62c5ef4411785ed3f320afb3ff3b8e40e93be49",
+    "correctedPhoto": "colorfirst/wall-red-blue/photo.png",
+    "correctedPhotoSha256": "d1630273d3eb22b788317c8422ac8617bdd9423937b763ab1f5738b7ca111666",
+    "colours": [
+      "pink",
+      "green",
+      "blue",
+      "black",
+      "red",
+      "teal"
+    ]
+  },
+  {
+    "wall": "wc-render-1",
+    "sourceFixtureSha256": "c91741584273d3e555bdcaf2063c218ba00790cb07bd5d6700674e9287d96ffe",
+    "correctedPhoto": "colorfirst/wc-render-1/photo.png",
+    "correctedPhotoSha256": "dc68ba015e35a382d0675091fa9cd382bc4b70544be1645e8a395fce70d1ac0a",
+    "colours": [
+      "teal",
+      "purple"
+    ]
+  },
+  {
+    "wall": "wc-render-2",
+    "sourceFixtureSha256": "1f01bc5ff72b9ff71ba0266da5704e53885e3b152d1447b4b0fccc17d44e34f9",
+    "correctedPhoto": "colorfirst/wc-render-2/photo.png",
+    "correctedPhotoSha256": "a5a8fc1620e8b707364a7c4a06ee07bd753ef4e85bd2e893c311b965d6206d4e",
+    "colours": [
+      "pink",
+      "black"
+    ]
+  },
+  {
+    "wall": "wc-render-3",
+    "sourceFixtureSha256": "07aa0be17a2099fb0a5d9250237fed0245ea226bdbf42e0cfd6d015b536a4b5a",
+    "correctedPhoto": "colorfirst/wc-render-3/photo.png",
+    "correctedPhotoSha256": "96a7ad1c99de2b2d451e7580590504933b8db727749a1cce9d06fec899f785ed",
+    "colours": [
+      "green",
+      "black",
+      "grey"
+    ]
+  },
+  {
+    "wall": "wc-render-4",
+    "sourceFixtureSha256": "ccd7fb286366d780c67e5266de4cbb7b8126bb5dc9b355e43b22a66306ec16c2",
+    "correctedPhoto": "colorfirst/wc-render-4/photo.png",
+    "correctedPhotoSha256": "dd59e658124df42fdc88d28bee1e5754ae1f51554386cb6007294975398c33aa",
+    "colours": [
+      "red"
+    ]
+  }
+]

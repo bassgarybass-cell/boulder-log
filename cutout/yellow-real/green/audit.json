@@ -1,0 +1,87 @@
+{
+  "version": 1,
+  "gridPrompts": 256,
+  "extraPrompts": 6,
+  "rawCandidates": 786,
+  "segments": 25,
+  "selected": [
+    2,
+    7,
+    29,
+    30
+  ],
+  "supports": [],
+  "fallback": [
+    29,
+    30
+  ],
+  "hierarchy": [
+    {
+      "id": 2,
+      "color": "green",
+      "children": [],
+      "source": "grid",
+      "score": 0.9939478635787964,
+      "stability": 1,
+      "box": [
+        191,
+        161,
+        200,
+        177
+      ]
+    },
+    {
+      "id": 7,
+      "color": "green",
+      "children": [],
+      "source": "grid",
+      "score": 0.979564905166626,
+      "stability": 0.9827586206896551,
+      "box": [
+        194,
+        230,
+        200,
+        244
+      ]
+    },
+    {
+      "id": 29,
+      "color": "green",
+      "children": [],
+      "source": "colour-fallback",
+      "score": 0,
+      "stability": 0,
+      "box": [
+        17,
+        61,
+        22,
+        66
+      ]
+    },
+    {
+      "id": 30,
+      "color": "green",
+      "children": [],
+      "source": "colour-fallback",
+      "score": 0,
+      "stability": 0,
+      "box": [
+        172,
+        193,
+        175,
+        195
+      ]
+    }
+  ],
+  "timing": {
+    "embeddingMs": 1771.2850008010864,
+    "amgMs": 8803.839999198914,
+    "assignmentMs": 151.91000080108643,
+    "cleanupMs": 1023.9099998474121,
+    "totalMs": 12080.710000038147
+  },
+  "warnings": [
+    "AMG proposals are not semantic hold detections; containment is not proof of physical support.",
+    "Unresolved SAM objects use explicitly labelled colour-mask fallback."
+  ]
+}
