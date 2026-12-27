@@ -1,0 +1,241 @@
+{
+  "date": "2026-10-21",
+  "build": "pass",
+  "lint": {
+    "errors": 0,
+    "warnings": 26
+  },
+  "unitTests": {
+    "passed": 21,
+    "failed": 0
+  },
+  "batch": {
+    "passedRoutes": 23,
+    "sam": true,
+    "verifiedWarmModelCache": true,
+    "minWorkerMs": 116,
+    "medianWorkerMs": 450,
+    "maxWorkerMs": 611
+  },
+  "ui": {
+    "yellow": {
+      "pass": true,
+      "checks": 20,
+      "consoleWarnings": [],
+      "timings": {
+        "correctionToPaletteMs": 824,
+        "saveToDetailGeoMs": 1317,
+        "saveGeo": {
+          "saveGeo": [
+            1124
+          ],
+          "supports": [
+            722,
+            1468
+          ],
+          "worker": [
+            380
+          ],
+          "total": [
+            387
+          ]
+        },
+        "bench": {
+          "decodeMs": 1,
+          "pixelsMs": 6,
+          "computeMainMs": 343,
+          "workerPathMs": 349,
+          "workerComputeMs": 342,
+          "shapes": 15,
+          "holds": 8,
+          "supports": 1,
+          "dots": 455,
+          "lattice": true,
+          "img": [
+            1165,
+            1490
+          ]
+        },
+        "bench4x": {
+          "decodeMs": 2,
+          "pixelsMs": 22,
+          "computeMainMs": 1274,
+          "workerPathMs": 462,
+          "workerComputeMs": 434,
+          "shapes": 15,
+          "holds": 8,
+          "supports": 1,
+          "dots": 455,
+          "lattice": true,
+          "img": [
+            1165,
+            1490
+          ]
+        },
+        "firstShareMs": 1316,
+        "shareGeoMs": [
+          1039,
+          1040,
+          1036,
+          1046,
+          1036,
+          218,
+          323,
+          36,
+          1035
+        ],
+        "sharePhotoMs": [
+          1036,
+          1068
+        ]
+      },
+      "renderer": {
+        "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 Mobile/15E148 Safari/604.1",
+        "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M5 Pro, Unspecified Version)"
+      }
+    },
+    "v2": {
+      "pass": true,
+      "checks": 11,
+      "consoleWarnings": [],
+      "timings": {
+        "warp": {
+          "ms": 6.565000534057617,
+          "engine": "webgl",
+          "w": 2048,
+          "h": 1066
+        },
+        "correctionToPaletteMs": 403,
+        "detect": {
+          "worker": [
+            209
+          ],
+          "total": [
+            224
+          ]
+        },
+        "pickToSelectedMs": 35,
+        "samLoadMs": [
+          641
+        ],
+        "samEmbedMs": [
+          948
+        ],
+        "refineWaitMs": 3,
+        "tapToOutlineMs": 30,
+        "shareRenderMs": [
+          1037,
+          1040,
+          38
+        ],
+        "saveToGeo_sportrock": 1963,
+        "saveToGeo_isar": 1316,
+        "detectAll": [
+          224,
+          457,
+          472,
+          360
+        ],
+        "adoptEncode": [
+          33,
+          26,
+          497,
+          370
+        ]
+      },
+      "renderer": null
+    },
+    "softwareYellow": {
+      "pass": true,
+      "checks": 20,
+      "consoleWarnings": [
+        "[warning] [.WebGL-0x11c000d1a00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels",
+        "[warning] [.WebGL-0x11c060eea00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels",
+        "[warning] [.WebGL-0x11c060eea00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)"
+      ],
+      "timings": {
+        "correctionToPaletteMs": 981,
+        "saveToDetailGeoMs": 1319,
+        "saveGeo": {
+          "saveGeo": [
+            945
+          ],
+          "supports": [
+            1309,
+            447
+          ],
+          "worker": [
+            360
+          ],
+          "total": [
+            367
+          ]
+        },
+        "bench": {
+          "decodeMs": 1,
+          "pixelsMs": 6,
+          "computeMainMs": 320,
+          "workerPathMs": 314,
+          "workerComputeMs": 306,
+          "shapes": 15,
+          "holds": 8,
+          "supports": 1,
+          "dots": 453,
+          "lattice": true,
+          "img": [
+            1165,
+            1490
+          ]
+        },
+        "bench4x": {
+          "decodeMs": 2,
+          "pixelsMs": 22,
+          "computeMainMs": 1187,
+          "workerPathMs": 426,
+          "workerComputeMs": 398,
+          "shapes": 15,
+          "holds": 8,
+          "supports": 1,
+          "dots": 453,
+          "lattice": true,
+          "img": [
+            1165,
+            1490
+          ]
+        },
+        "firstShareMs": 1488,
+        "shareGeoMs": [
+          1267,
+          1240,
+          1155,
+          1153,
+          1153,
+          209,
+          313,
+          206,
+          1161
+        ],
+        "sharePhotoMs": [
+          1131,
+          1347
+        ]
+      },
+      "renderer": {
+        "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 Mobile/15E148 Safari/604.1",
+        "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (LLVM 10.0.0) (0x0000C0DE)), SwiftShader driver)"
+      }
+    }
+  },
+  "structureUI": {
+    "screenshotImported": true,
+    "volumeOnlySelected": true,
+    "volumeToggle": true,
+    "originalAngleLabel": true,
+    "export1080x1920": true,
+    "errors": []
+  },
+  "correctedYellowShapesIdenticalToRound2": true,
+  "diffCheck": "pass",
+  "deployment": "not requested; not performed",
+  "sharePreviewModeRaceRegression": "pass: structural export pixels differ from route export, normal and software rendering"
+}

@@ -1,0 +1,143 @@
+{
+  "method": "Subjective visual review of all development fixtures; no ground-truth masks or held-out evaluation.",
+  "counts": {
+    "better": 11,
+    "worse": 4,
+    "same": 4
+  },
+  "routes": [
+    {
+      "wall": "yellow-real",
+      "color": "yellow",
+      "verdict": "better",
+      "reason": "Real pocket walls, bevels and mounted-hold pixels survive, including the small pale fitting on the right volume that round 4 omits. The grey carrier is retained. Soft edges and dirt remain.",
+      "comparison": "yellow-real/yellow/comparison.png"
+    },
+    {
+      "wall": "yellow-real",
+      "color": "green",
+      "verdict": "worse",
+      "reason": "Partial neighbouring route: a pale false fragment persists and the grey carrier of the tiny green hold is missing. Very dark clipped edge holds are less legible.",
+      "comparison": "yellow-real/green/comparison.png"
+    },
+    {
+      "wall": "yellow-real",
+      "color": "teal",
+      "verdict": "better",
+      "reason": "The clipped vertical and diagonal bodies keep their actual curves and shading instead of planar slabs. The sunlight band is still visible; this is not relighting.",
+      "comparison": "yellow-real/teal/comparison.png"
+    },
+    {
+      "wall": "yellow-real",
+      "color": "pink",
+      "verdict": "better",
+      "reason": "The cropped pink crescent follows the photograph and preserves its scoop. The adjacent teal body is excluded in the final run. The chalked lip is still soft.",
+      "comparison": "yellow-real/pink/comparison.png"
+    },
+    {
+      "wall": "yellow-real",
+      "color": "grey",
+      "verdict": "worse",
+      "reason": "Neutral ownership differs materially from round 4: the left carrier is extracted, while the previously selected right grey body is absent. Foreign-hold removal leaves holes. Not a confirmed grey route.",
+      "comparison": "yellow-real/grey/comparison.png"
+    },
+    {
+      "wall": "wall-red-blue",
+      "color": "pink",
+      "verdict": "same",
+      "reason": "Small pink selections and several real dark carriers remain. Their photographic faces are faithful but difficult to read on charcoal; tiny fallback objects and support edges are unresolved.",
+      "comparison": "wall-red-blue/pink/comparison.png"
+    },
+    {
+      "wall": "wall-red-blue",
+      "color": "green",
+      "verdict": "better",
+      "reason": "Clipped green forms retain smooth photographic surfaces and sensible silhouettes. This is only the visible fragment of a route.",
+      "comparison": "wall-red-blue/green/comparison.png"
+    },
+    {
+      "wall": "wall-red-blue",
+      "color": "blue",
+      "verdict": "better",
+      "reason": "Rounded blue bodies and small mounted blue holds retain real shape. Red carriers under blue holds are deliberately retained as differently coloured supports; they are not recoloured blue. Dark/soft boundary remnants remain.",
+      "comparison": "wall-red-blue/blue/comparison.png"
+    },
+    {
+      "wall": "wall-red-blue",
+      "color": "black",
+      "verdict": "worse",
+      "reason": "Very dark photographic faces lose readability and remain fragmented compared with the cleaner baseline. Neutral ownership is ambiguous; a grey edge fragment is still included.",
+      "comparison": "wall-red-blue/black/comparison.png"
+    },
+    {
+      "wall": "wall-red-blue",
+      "color": "red",
+      "verdict": "better",
+      "reason": "Real concave gaps and separate red surfaces replace the large filled geometric wedge. The red sign is rejected in the final run. Tiny red fragments and worn texture remain.",
+      "comparison": "wall-red-blue/red/comparison.png"
+    },
+    {
+      "wall": "wall-red-blue",
+      "color": "teal",
+      "verdict": "better",
+      "reason": "The large clipped shell has its actual curved surface instead of faceted geometry. The photo crop still prevents full-body assessment.",
+      "comparison": "wall-red-blue/teal/comparison.png"
+    },
+    {
+      "wall": "wc-render-1",
+      "color": "teal",
+      "verdict": "better",
+      "reason": "Actual round holds and concave cups replace false angular approximations; purple supports carrying teal holds are retained. Some very small mounted selections remain unresolved.",
+      "comparison": "wc-render-1/teal/comparison.png"
+    },
+    {
+      "wall": "wc-render-1",
+      "color": "purple",
+      "verdict": "same",
+      "reason": "The major purple volumes retain photographic faces, but the baseline already had clear planar structure. Removing foreign teal holds leaves transparent holes and the darker result is less clean.",
+      "comparison": "wc-render-1/purple/comparison.png"
+    },
+    {
+      "wall": "wc-render-2",
+      "color": "pink",
+      "verdict": "same",
+      "reason": "The large pink hold is faithful and the black carriers remain. Tiny pink detections still depend partly on colour fallback; no reliable inventory improvement is established.",
+      "comparison": "wc-render-2/pink/comparison.png"
+    },
+    {
+      "wall": "wc-render-2",
+      "color": "black",
+      "verdict": "better",
+      "reason": "The actual curved black bodies replace the falsely faceted right-hand body. Chalk remains strongly visible and contrast on charcoal is low.",
+      "comparison": "wc-render-2/black/comparison.png"
+    },
+    {
+      "wall": "wc-render-3",
+      "color": "green",
+      "verdict": "better",
+      "reason": "The broad lower carrier and several real mounted-hold supports are recovered photographically. The large wall-panel false positive is gone. Some central sliver supports are missing, leaving small green holds floating.",
+      "comparison": "wc-render-3/green/comparison.png"
+    },
+    {
+      "wall": "wc-render-3",
+      "color": "black",
+      "verdict": "worse",
+      "reason": "The partial dark/wood-faced selections are fragmented and foreign-hold holes are conspicuous. This ambiguous neutral palette entry is not a separately confirmed black route.",
+      "comparison": "wc-render-3/black/comparison.png"
+    },
+    {
+      "wall": "wc-render-3",
+      "color": "grey",
+      "verdict": "same",
+      "reason": "Real face shading replaces invented tones on the retained neutral bodies, but the selection is incomplete and the baseline has crisper plane edges. No clear net improvement.",
+      "comparison": "wc-render-3/grey/comparison.png"
+    },
+    {
+      "wall": "wc-render-4",
+      "color": "red",
+      "verdict": "better",
+      "reason": "The real circular recesses, dual-material rings and upper grey carrier are preserved. Heavy chalk, a narrow attached tape tail and small boundary fragments remain; cleanup is visibly incomplete.",
+      "comparison": "wc-render-4/red/comparison.png"
+    }
+  ]
+}

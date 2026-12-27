@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "gridPrompts": 256,
+  "extraPrompts": 6,
+  "rawCandidates": 786,
+  "segments": 25,
+  "selected": [
+    20,
+    26
+  ],
+  "supports": [],
+  "fallback": [],
+  "hierarchy": [
+    {
+      "id": 20,
+      "color": "grey",
+      "children": [
+        19,
+        24,
+        26
+      ],
+      "source": "grid",
+      "score": 0.9063786864280701,
+      "stability": 0.9367088607594937,
+      "box": [
+        24,
+        136,
+        72,
+        183
+      ]
+    },
+    {
+      "id": 26,
+      "color": "grey",
+      "parent": 20,
+      "children": [],
+      "source": "grid",
+      "score": 0.8444641828536987,
+      "stability": 0.8649318463444857,
+      "box": [
+        24,
+        140,
+        72,
+        183
+      ]
+    }
+  ],
+  "timing": {
+    "embeddingMs": 1771.2850008010864,
+    "amgMs": 8803.839999198914,
+    "assignmentMs": 151.91000080108643,
+    "cleanupMs": 883.9650001525879,
+    "totalMs": 11940.765000343323
+  },
+  "warnings": [
+    "AMG proposals are not semantic hold detections; containment is not proof of physical support."
+  ]
+}

@@ -1,0 +1,257 @@
+{
+  "method": "Agent visual review of development fixtures, not held-out ground truth",
+  "counts": {
+    "same": 6,
+    "worse": 7,
+    "better": 6
+  },
+  "routes": [
+    {
+      "wall": "yellow-real",
+      "color": "yellow",
+      "verdict": "same",
+      "reason": "Both pockets, five support faces and all 12 holds are preserved. Six small holds receive new tones; the strong baseline was already good.",
+      "audit": "yellow-real/yellow/audit.jpg",
+      "countsRound4DepthPhotoFlat": [
+        3,
+        6,
+        6,
+        0
+      ]
+    },
+    {
+      "wall": "yellow-real",
+      "color": "green",
+      "verdict": "worse",
+      "reason": "Adjacent clipped route only. The neutral body's angular silhouette remains, but soft bands weaken its planar reading. Tiny green fragment remains.",
+      "audit": "yellow-real/green/audit.jpg",
+      "countsRound4DepthPhotoFlat": [
+        0,
+        3,
+        2,
+        0
+      ]
+    },
+    {
+      "wall": "yellow-real",
+      "color": "teal",
+      "verdict": "better",
+      "reason": "Clipped vertical body now has a curved material outline and soft form instead of a false faceted slab. Shade bands remain somewhat lumpy.",
+      "audit": "yellow-real/teal/audit.jpg",
+      "countsRound4DepthPhotoFlat": [
+        0,
+        2,
+        0,
+        0
+      ]
+    },
+    {
+      "wall": "yellow-real",
+      "color": "pink",
+      "verdict": "worse",
+      "reason": "The partial pink hold remains selected, but the new uneven bands are less clean than the original smooth tones.",
+      "audit": "yellow-real/pink/audit.jpg",
+      "countsRound4DepthPhotoFlat": [
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "wall": "yellow-real",
+      "color": "grey",
+      "verdict": "worse",
+      "reason": "Same neutral body outline; local depth is unresolved and soft bands obscure its plausible planar face division. This is a neutral palette sample, not a route claim.",
+      "audit": "yellow-real/grey/audit.jpg",
+      "countsRound4DepthPhotoFlat": [
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "wall": "wall-red-blue",
+      "color": "pink",
+      "verdict": "worse",
+      "reason": "Small pink holds remain. Several supporting black volumes lose useful clean facets, with no compensating inventory gain.",
+      "audit": "wall-red-blue/pink/audit.jpg",
+      "countsRound4DepthPhotoFlat": [
+        2,
+        2,
+        9,
+        1
+      ]
+    },
+    {
+      "wall": "wall-red-blue",
+      "color": "green",
+      "verdict": "same",
+      "reason": "Cropped green holds remain recognizable. Shading changes are modest; the partial support does not become more reliable.",
+      "audit": "wall-red-blue/green/audit.jpg",
+      "countsRound4DepthPhotoFlat": [
+        0,
+        4,
+        1,
+        0
+      ]
+    },
+    {
+      "wall": "wall-red-blue",
+      "color": "blue",
+      "verdict": "better",
+      "reason": "Rounded blue forms read more softly and some false hard partitions disappear. Some large bodies are still angular and their exact topology is unresolved.",
+      "audit": "wall-red-blue/blue/audit.jpg",
+      "countsRound4DepthPhotoFlat": [
+        4,
+        7,
+        3,
+        0
+      ]
+    },
+    {
+      "wall": "wall-red-blue",
+      "color": "black",
+      "verdict": "worse",
+      "reason": "Many selected dark surfaces become flat or softly mottled. Existing gaps, wrong small pockets and dark-material ambiguity remain.",
+      "audit": "wall-red-blue/black/audit.jpg",
+      "countsRound4DepthPhotoFlat": [
+        5,
+        2,
+        1,
+        6
+      ]
+    },
+    {
+      "wall": "wall-red-blue",
+      "color": "red",
+      "verdict": "better",
+      "reason": "Material outline stops filling a large gap with a solid convex triangle. This is an outline gain; touching red bodies are still merged and correct planar faces are not recovered.",
+      "audit": "wall-red-blue/red/audit.jpg",
+      "countsRound4DepthPhotoFlat": [
+        0,
+        5,
+        1,
+        1
+      ]
+    },
+    {
+      "wall": "wall-red-blue",
+      "color": "teal",
+      "verdict": "better",
+      "reason": "Strongest form improvement: the large clipped shell is rounded rather than polygonal, with readable broad tones. The crop prevents full-body assessment.",
+      "audit": "wall-red-blue/teal/audit.jpg",
+      "countsRound4DepthPhotoFlat": [
+        0,
+        2,
+        1,
+        0
+      ]
+    },
+    {
+      "wall": "wc-render-1",
+      "color": "teal",
+      "verdict": "same",
+      "reason": "Several rounded holds improve, but the upper angular/pocket mistake persists; tiny holds and material separation are not fully solved.",
+      "audit": "wc-render-1/teal/audit.jpg",
+      "countsRound4DepthPhotoFlat": [
+        1,
+        7,
+        6,
+        0
+      ]
+    },
+    {
+      "wall": "wc-render-1",
+      "color": "purple",
+      "verdict": "same",
+      "reason": "Major pyramid faces remain. The lower selected body is flatter; no clear net improvement over the strong planar baseline.",
+      "audit": "wc-render-1/purple/audit.jpg",
+      "countsRound4DepthPhotoFlat": [
+        4,
+        1,
+        2,
+        0
+      ]
+    },
+    {
+      "wall": "wc-render-2",
+      "color": "pink",
+      "verdict": "same",
+      "reason": "The main pink hold and small selections are retained. A supporting black body has cleaner tone, but route inventory is unchanged.",
+      "audit": "wc-render-2/pink/audit.jpg",
+      "countsRound4DepthPhotoFlat": [
+        1,
+        1,
+        4,
+        0
+      ]
+    },
+    {
+      "wall": "wc-render-2",
+      "color": "black",
+      "verdict": "better",
+      "reason": "Four curved bodies have simpler broad tones rather than chalk/shadow speckles. One falsely angular retained apex remains.",
+      "audit": "wc-render-2/black/audit.jpg",
+      "countsRound4DepthPhotoFlat": [
+        1,
+        4,
+        0,
+        0
+      ]
+    },
+    {
+      "wall": "wc-render-3",
+      "color": "green",
+      "verdict": "worse",
+      "reason": "Holds remain, and the false wall-support additions found during development are gone. Several real support faces flatten; the broad lower support is still incomplete.",
+      "audit": "wc-render-3/green/audit.jpg",
+      "countsRound4DepthPhotoFlat": [
+        5,
+        3,
+        13,
+        3
+      ]
+    },
+    {
+      "wall": "wc-render-3",
+      "color": "black",
+      "verdict": "same",
+      "reason": "Retained dark/shadow-side selections and old pocket fits. No improved ownership evidence; not a separately confirmed black route.",
+      "audit": "wc-render-3/black/audit.jpg",
+      "countsRound4DepthPhotoFlat": [
+        3,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "wall": "wc-render-3",
+      "color": "grey",
+      "verdict": "worse",
+      "reason": "Several genuine planar bodies acquire irregular soft patches. Split fragments and missing lower context persist.",
+      "audit": "wc-render-3/grey/audit.jpg",
+      "countsRound4DepthPhotoFlat": [
+        4,
+        4,
+        0,
+        1
+      ]
+    },
+    {
+      "wall": "wc-render-4",
+      "color": "red",
+      "verdict": "better",
+      "reason": "Adds the upper grey body beneath the small red hold and preserves rounded red silhouettes. New support uses conservative shading, not an invented pocket. Dual-texture rings/recesses and the unmounted right grey wedge remain missing.",
+      "audit": "wc-render-4/red/audit.jpg",
+      "countsRound4DepthPhotoFlat": [
+        0,
+        7,
+        3,
+        0
+      ]
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "version": 1,
+  "gridPrompts": 256,
+  "extraPrompts": 6,
+  "rawCandidates": 786,
+  "segments": 25,
+  "selected": [
+    3,
+    6,
+    8,
+    18
+  ],
+  "supports": [],
+  "fallback": [],
+  "hierarchy": [
+    {
+      "id": 3,
+      "color": "teal",
+      "children": [
+        18
+      ],
+      "source": "grid",
+      "score": 1.0012403726577759,
+      "stability": 0.9843184559710495,
+      "box": [
+        0,
+        35,
+        17,
+        93
+      ]
+    },
+    {
+      "id": 6,
+      "color": "teal",
+      "children": [],
+      "source": "grid",
+      "score": 0.9835200309753418,
+      "stability": 0.9794520547945206,
+      "box": [
+        2,
+        120,
+        23,
+        145
+      ]
+    },
+    {
+      "id": 8,
+      "color": "teal",
+      "children": [],
+      "source": "grid",
+      "score": 0.9829057455062866,
+      "stability": 0.9746588693957114,
+      "box": [
+        0,
+        57,
+        17,
+        93
+      ]
+    },
+    {
+      "id": 18,
+      "color": "teal",
+      "parent": 3,
+      "children": [],
+      "source": "grid",
+      "score": 0.9495450258255005,
+      "stability": 0.9470404984423676,
+      "box": [
+        0,
+        35,
+        15,
+        62
+      ]
+    }
+  ],
+  "timing": {
+    "embeddingMs": 1771.2850008010864,
+    "amgMs": 8803.839999198914,
+    "assignmentMs": 151.91000080108643,
+    "cleanupMs": 1089.204999923706,
+    "totalMs": 12146.005000114441
+  },
+  "warnings": [
+    "AMG proposals are not semantic hold detections; containment is not proof of physical support."
+  ]
+}

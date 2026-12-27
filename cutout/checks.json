@@ -1,0 +1,309 @@
+{
+  "note": "Pipeline/artifact invariants, not segmentation accuracy or completeness.",
+  "routes": [
+    {
+      "wall": "yellow-real",
+      "color": "yellow",
+      "pass": true,
+      "alpha": {
+        "w": 1165,
+        "h": 1490,
+        "opaque": 201635,
+        "soft": 41242,
+        "clear": 1492973,
+        "total": 1735850
+      },
+      "selectedMaskNodes": 14,
+      "supportNodes": 1,
+      "fallbackNodes": 0
+    },
+    {
+      "wall": "yellow-real",
+      "color": "green",
+      "pass": true,
+      "alpha": {
+        "w": 1165,
+        "h": 1490,
+        "opaque": 6020,
+        "soft": 4142,
+        "clear": 1725688,
+        "total": 1735850
+      },
+      "selectedMaskNodes": 4,
+      "supportNodes": 0,
+      "fallbackNodes": 2
+    },
+    {
+      "wall": "yellow-real",
+      "color": "teal",
+      "pass": true,
+      "alpha": {
+        "w": 1165,
+        "h": 1490,
+        "opaque": 27299,
+        "soft": 11068,
+        "clear": 1697483,
+        "total": 1735850
+      },
+      "selectedMaskNodes": 4,
+      "supportNodes": 0,
+      "fallbackNodes": 0
+    },
+    {
+      "wall": "yellow-real",
+      "color": "pink",
+      "pass": true,
+      "alpha": {
+        "w": 1165,
+        "h": 1490,
+        "opaque": 4562,
+        "soft": 3994,
+        "clear": 1727294,
+        "total": 1735850
+      },
+      "selectedMaskNodes": 1,
+      "supportNodes": 0,
+      "fallbackNodes": 0
+    },
+    {
+      "wall": "yellow-real",
+      "color": "grey",
+      "pass": true,
+      "alpha": {
+        "w": 1165,
+        "h": 1490,
+        "opaque": 45016,
+        "soft": 12051,
+        "clear": 1678783,
+        "total": 1735850
+      },
+      "selectedMaskNodes": 2,
+      "supportNodes": 0,
+      "fallbackNodes": 0
+    },
+    {
+      "wall": "wall-red-blue",
+      "color": "pink",
+      "pass": true,
+      "alpha": {
+        "w": 1440,
+        "h": 1920,
+        "opaque": 27787,
+        "soft": 32686,
+        "clear": 2704327,
+        "total": 2764800
+      },
+      "selectedMaskNodes": 9,
+      "supportNodes": 4,
+      "fallbackNodes": 2
+    },
+    {
+      "wall": "wall-red-blue",
+      "color": "green",
+      "pass": true,
+      "alpha": {
+        "w": 1440,
+        "h": 1920,
+        "opaque": 12248,
+        "soft": 19272,
+        "clear": 2733280,
+        "total": 2764800
+      },
+      "selectedMaskNodes": 4,
+      "supportNodes": 0,
+      "fallbackNodes": 0
+    },
+    {
+      "wall": "wall-red-blue",
+      "color": "blue",
+      "pass": true,
+      "alpha": {
+        "w": 1440,
+        "h": 1920,
+        "opaque": 116242,
+        "soft": 60156,
+        "clear": 2588402,
+        "total": 2764800
+      },
+      "selectedMaskNodes": 15,
+      "supportNodes": 2,
+      "fallbackNodes": 1
+    },
+    {
+      "wall": "wall-red-blue",
+      "color": "black",
+      "pass": true,
+      "alpha": {
+        "w": 1440,
+        "h": 1920,
+        "opaque": 50672,
+        "soft": 54534,
+        "clear": 2659594,
+        "total": 2764800
+      },
+      "selectedMaskNodes": 9,
+      "supportNodes": 0,
+      "fallbackNodes": 1
+    },
+    {
+      "wall": "wall-red-blue",
+      "color": "red",
+      "pass": true,
+      "alpha": {
+        "w": 1440,
+        "h": 1920,
+        "opaque": 121303,
+        "soft": 51473,
+        "clear": 2592024,
+        "total": 2764800
+      },
+      "selectedMaskNodes": 8,
+      "supportNodes": 0,
+      "fallbackNodes": 0
+    },
+    {
+      "wall": "wall-red-blue",
+      "color": "teal",
+      "pass": true,
+      "alpha": {
+        "w": 1440,
+        "h": 1920,
+        "opaque": 42322,
+        "soft": 4591,
+        "clear": 2717887,
+        "total": 2764800
+      },
+      "selectedMaskNodes": 2,
+      "supportNodes": 0,
+      "fallbackNodes": 0
+    },
+    {
+      "wall": "wc-render-1",
+      "color": "teal",
+      "pass": true,
+      "alpha": {
+        "w": 942,
+        "h": 943,
+        "opaque": 24108,
+        "soft": 14217,
+        "clear": 849981,
+        "total": 888306
+      },
+      "selectedMaskNodes": 10,
+      "supportNodes": 2,
+      "fallbackNodes": 0
+    },
+    {
+      "wall": "wc-render-1",
+      "color": "purple",
+      "pass": true,
+      "alpha": {
+        "w": 942,
+        "h": 943,
+        "opaque": 15766,
+        "soft": 7474,
+        "clear": 865066,
+        "total": 888306
+      },
+      "selectedMaskNodes": 8,
+      "supportNodes": 0,
+      "fallbackNodes": 0
+    },
+    {
+      "wall": "wc-render-2",
+      "color": "pink",
+      "pass": true,
+      "alpha": {
+        "w": 942,
+        "h": 943,
+        "opaque": 11633,
+        "soft": 3545,
+        "clear": 873128,
+        "total": 888306
+      },
+      "selectedMaskNodes": 4,
+      "supportNodes": 2,
+      "fallbackNodes": 2
+    },
+    {
+      "wall": "wc-render-2",
+      "color": "black",
+      "pass": true,
+      "alpha": {
+        "w": 942,
+        "h": 943,
+        "opaque": 19573,
+        "soft": 5759,
+        "clear": 862974,
+        "total": 888306
+      },
+      "selectedMaskNodes": 5,
+      "supportNodes": 0,
+      "fallbackNodes": 0
+    },
+    {
+      "wall": "wc-render-3",
+      "color": "green",
+      "pass": true,
+      "alpha": {
+        "w": 942,
+        "h": 943,
+        "opaque": 34477,
+        "soft": 22002,
+        "clear": 831827,
+        "total": 888306
+      },
+      "selectedMaskNodes": 13,
+      "supportNodes": 9,
+      "fallbackNodes": 7
+    },
+    {
+      "wall": "wc-render-3",
+      "color": "black",
+      "pass": true,
+      "alpha": {
+        "w": 942,
+        "h": 943,
+        "opaque": 6278,
+        "soft": 6754,
+        "clear": 875274,
+        "total": 888306
+      },
+      "selectedMaskNodes": 3,
+      "supportNodes": 0,
+      "fallbackNodes": 0
+    },
+    {
+      "wall": "wc-render-3",
+      "color": "grey",
+      "pass": true,
+      "alpha": {
+        "w": 942,
+        "h": 943,
+        "opaque": 12763,
+        "soft": 11448,
+        "clear": 864095,
+        "total": 888306
+      },
+      "selectedMaskNodes": 5,
+      "supportNodes": 0,
+      "fallbackNodes": 0
+    },
+    {
+      "wall": "wc-render-4",
+      "color": "red",
+      "pass": true,
+      "alpha": {
+        "w": 942,
+        "h": 943,
+        "opaque": 46809,
+        "soft": 19277,
+        "clear": 822220,
+        "total": 888306
+      },
+      "selectedMaskNodes": 10,
+      "supportNodes": 1,
+      "fallbackNodes": 0
+    }
+  ]
+}

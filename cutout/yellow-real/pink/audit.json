@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "gridPrompts": 256,
+  "extraPrompts": 6,
+  "rawCandidates": 786,
+  "segments": 25,
+  "selected": [
+    1
+  ],
+  "supports": [],
+  "fallback": [],
+  "hierarchy": [
+    {
+      "id": 1,
+      "color": "pink",
+      "children": [],
+      "source": "grid",
+      "score": 1.0043895244598389,
+      "stability": 0.9921875,
+      "box": [
+        0,
+        141,
+        21,
+        162
+      ]
+    }
+  ],
+  "timing": {
+    "embeddingMs": 1771.2850008010864,
+    "amgMs": 8803.839999198914,
+    "assignmentMs": 151.91000080108643,
+    "cleanupMs": 881.6800003051758,
+    "totalMs": 11938.48000049591
+  },
+  "warnings": [
+    "AMG proposals are not semantic hold detections; containment is not proof of physical support."
+  ]
+}
