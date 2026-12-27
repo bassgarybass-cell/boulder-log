@@ -1,0 +1,54 @@
+✖ keeps three differently sized holds in a merged tape selection (17.483666ms)
+✖ knobs require substantial circular evidence, rejecting tiny dots, bevels and neutral logos (93.83925ms)
+ℹ tests 2
+ℹ suites 0
+ℹ pass 0
+ℹ fail 2
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 174.958708
+
+✖ failing tests:
+
+test at ../../../../private/tmp/boulder-round1-regression.test.ts:116:1
+✖ keeps three differently sized holds in a merged tape selection (17.483666ms)
+  AssertionError [ERR_ASSERTION]: no two-hold assumption or largest-hold size cutoff
+
+  2 !== 3
+
+      at TestContext.<anonymous> (/private/tmp/boulder-round1-regression.test.ts:124:10)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1382:25)
+      at Test.start (node:internal/test_runner/test:1242:17)
+      at startSubtestAfterBootstrap (node:internal/test_runner/harness:387:17) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: 2,
+    expected: 3,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at ../../../../private/tmp/boulder-round1-regression.test.ts:150:1
+✖ knobs require substantial circular evidence, rejecting tiny dots, bevels and neutral logos (93.83925ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+
+  3 !== 2
+
+      at TestContext.<anonymous> (/private/tmp/boulder-round1-regression.test.ts:161:12)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1382:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:960:18)
+      at Test.postRun (node:internal/test_runner/test:1522:19)
+      at node:internal/test_runner/test:1285:31
+      at node:internal/process/task_queues:151:7
+      at AsyncResource.runInAsyncScope (node:async_hooks:227:14)
+      at AsyncResource.runMicrotask (node:internal/process/task_queues:148:8) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 3,
+    expected: 2,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }

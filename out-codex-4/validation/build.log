@@ -1,0 +1,25 @@
+
+> boulder-log@0.0.0 build
+> tsc -b && vite build
+
+vite v8.3.4 building client environment for production...
+transforming...
+✓ 63 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                         0.88 kB │ gzip:   0.46 kB
+dist/assets/color.worker-DvbTwC0r.js   26.73 kB
+dist/assets/geo.worker-BihPv7sr.js     42.47 kB
+dist/assets/sam.worker-TzG4XF2b.js    890.88 kB
+dist/assets/index-oAm5lKJe.css         38.10 kB │ gzip:   7.12 kB
+dist/assets/index-DJP838iz.js         459.45 kB │ gzip: 152.35 kB
+
+[33m[INEFFECTIVE_DYNAMIC_IMPORT] [0msrc/lib/db.ts is dynamically imported by src/main.tsx but also statically imported by src/lib/geo/client.ts, src/lib/geo/share.ts, src/screens/Detail.tsx, src/screens/Editor.tsx, src/screens/ListScreen.tsx, ..., dynamic import will not move module into another chunk.
+
+[33m[INEFFECTIVE_DYNAMIC_IMPORT] [0msrc/lib/image.ts is dynamically imported by src/main.tsx but also statically imported by src/components/SceneView.tsx, src/components/ShareSheet.tsx, src/lib/colorClient.ts, src/lib/geo/client.ts, src/lib/share.ts, ..., dynamic import will not move module into another chunk.
+
+[33m[INEFFECTIVE_DYNAMIC_IMPORT] [0msrc/lib/geo/client.ts is dynamically imported by src/main.tsx but also statically imported by src/components/GeoView.tsx, src/components/ShareSheet.tsx, src/lib/geo/share.ts, src/lib/geo/supports.ts, src/screens/Editor.tsx, ..., dynamic import will not move module into another chunk.
+
+[33m[INEFFECTIVE_DYNAMIC_IMPORT] [0msrc/lib/geo/compute.ts is dynamically imported by src/main.tsx but also statically imported by src/lib/geo/supports.ts, dynamic import will not move module into another chunk.
+
+✓ built in 668ms

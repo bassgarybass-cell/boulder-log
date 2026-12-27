@@ -1,0 +1,32 @@
+✔ vertex-connected ridge models recover different pyramids through crossing cast shadows (332.997083ms)
+✔ a continuing dot lattice and a soft shadow on a flat polygon do not fabricate an apex (162.045875ms)
+✔ integration recovers five faces under changes in location, exposure and occlusion (100.498959ms)
+✔ real yellow route retains its photographed hold inventory across pixel rounding and compression (2645.4525ms)
+✔ phone chrome crop follows image boundaries across sizes; ordinary photos are untouched (13.486625ms)
+✔ large rounded shells have a curved silhouette and smooth shading, without invented facets (85.117375ms)
+✔ pink mounted material and white lettering cannot replace a black supporting volume (56.654833ms)
+✔ ragged occlusions in a triangular mask do not turn a planar wedge into a curved shell (0.432625ms)
+✔ structural lines follow a perspective crease and suppress a broad painted stripe (24.976292ms)
+✔ recovers photo-driven inset geometry: yellow (124.836834ms)
+✔ recovers photo-driven inset geometry: blue, rotated (107.5815ms)
+✔ recovers photo-driven inset geometry: red, rotated (86.253917ms)
+✔ recovers photo-driven inset geometry: neutral grey (80.626625ms)
+✔ separates a merged selection into two substantial instances (168.15325ms)
+✔ flat and noisy materials use bounded broad planes, never a fabricated pocket (168.265084ms)
+✔ grey supporting volumes keep a clean non-pocket partition (50.690584ms)
+✔ separates mounted holds while excluding the tape between them (7.108875ms)
+✔ keeps three differently sized holds in a merged tape selection (9.629125ms)
+✔ removes neutral cast shadow from a chromatic hold without losing its silhouette (6.435125ms)
+✔ chalked edges of wall holds survive while dark cast shadows are removed (6.895458ms)
+✔ knobs require substantial circular evidence, rejecting tiny dots, bevels and neutral logos (209.019833ms)
+✔ a differently coloured mounted hold is not repainted as a same-colour knob (78.673125ms)
+✔ neutral selected holds survive material cleanup (8.546792ms)
+✔ invalid or empty polygons do not crash the worker (5.894583ms)
+ℹ tests 24
+ℹ suites 0
+ℹ pass 24
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 2937.101583

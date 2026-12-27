@@ -1,0 +1,427 @@
+{
+  "base": "http://localhost:4173",
+  "timings": {
+    "warp": {
+      "ms": 14.5,
+      "engine": "webgl",
+      "w": 2048,
+      "h": 1066
+    },
+    "correctionToPaletteMs": 317,
+    "detect": {
+      "worker": [
+        124
+      ],
+      "total": [
+        131
+      ]
+    },
+    "pickToSelectedMs": 26,
+    "samLoadMs": [
+      6047
+    ],
+    "samEmbedMs": [
+      1022
+    ],
+    "refineWaitMs": 4401,
+    "tapToOutlineMs": 45,
+    "shareRenderMs": [
+      1039,
+      39,
+      40
+    ],
+    "saveToGeo_sportrock": 820,
+    "saveToGeo_isar": 1323,
+    "detectAll": [
+      131,
+      175,
+      173,
+      152
+    ],
+    "adoptEncode": [
+      42,
+      27,
+      189,
+      169
+    ]
+  },
+  "checks": {
+    "crossOriginIsolated": true,
+    "colour detection < 2s": true,
+    "landscape photo auto-zoomed (> 1.5x fit)": true,
+    "eyedropper selects several similar holds": true,
+    "palette tap selects all holds of that colour": true,
+    "tap removes a hold": true,
+    "tap adds missed hold via SAM": true,
+    "2 start + 1 top tagged": true,
+    "detail shows geometric route render": true,
+    "default title uses colour (e.g. 绿线)": true,
+    "share card uses geometric style by default": true
+  },
+  "notes": {
+    "palette1": [
+      {
+        "name": "yellow",
+        "hex": "#b99512",
+        "count": 8,
+        "volumes": 0
+      },
+      {
+        "name": "green",
+        "hex": "#1a4527",
+        "count": 8,
+        "volumes": 0
+      },
+      {
+        "name": "red",
+        "hex": "#812d29",
+        "count": 7,
+        "volumes": 1
+      },
+      {
+        "name": "purple",
+        "hex": "#5c3a60",
+        "count": 7,
+        "volumes": 0
+      },
+      {
+        "name": "black",
+        "hex": "#24211e",
+        "count": 5,
+        "volumes": 0
+      },
+      {
+        "name": "grey",
+        "hex": "#797269",
+        "count": 3,
+        "volumes": 0
+      },
+      {
+        "name": "orange",
+        "hex": "#39281c",
+        "count": 1,
+        "volumes": 0
+      },
+      {
+        "name": "white",
+        "hex": "#978a77",
+        "count": 1,
+        "volumes": 0
+      },
+      {
+        "name": "pink",
+        "hex": "#82445c",
+        "count": 1,
+        "volumes": 0
+      },
+      {
+        "name": "blue",
+        "hex": "#4b4e5f",
+        "count": 1,
+        "volumes": 0
+      }
+    ],
+    "landscapeZoom": {
+      "shownH": 447,
+      "fitH": 203,
+      "viewportH": 647
+    },
+    "eyedropper": {
+      "tapped": "yellow",
+      "selected": 8
+    },
+    "refined": {
+      "total": 8,
+      "refined": 8
+    },
+    "roles": {
+      "route": 5,
+      "start": 2,
+      "top": 1
+    },
+    "palette_luch": {
+      "ms": 172.11000061035156,
+      "palette": "orange:14+1vol black:11+1vol red:8 blue:8 white:7+1vol grey:4 teal:2 pink:2 yellow:2 green:2",
+      "wallMs": 179
+    },
+    "palette_sportrock": {
+      "ms": 170.5649995803833,
+      "palette": "white:9 green:8 black:4 blue:4 pink:3 teal:2 red:2 grey:1",
+      "wallMs": 178
+    },
+    "saved_sportrock": {
+      "color": "green",
+      "geo": {
+        "ms": 74,
+        "shapes": 8,
+        "dots": 0,
+        "lattice": false,
+        "supports": 0
+      },
+      "sup": "[]",
+      "shapes": [
+        {
+          "kind": "hold",
+          "id": "b2-e480",
+          "bb": [
+            1177,
+            1,
+            1359,
+            194
+          ],
+          "regions": 3
+        },
+        {
+          "kind": "hold",
+          "id": "b28-4fd2",
+          "bb": [
+            1320,
+            933,
+            1358,
+            1101
+          ],
+          "regions": 3
+        },
+        {
+          "kind": "hold",
+          "id": "b42-7673",
+          "bb": [
+            962,
+            1307,
+            1023,
+            1528
+          ],
+          "regions": 3
+        },
+        {
+          "kind": "hold",
+          "id": "b39-2e48",
+          "bb": [
+            1282,
+            1247,
+            1360,
+            1336
+          ],
+          "regions": 3
+        },
+        {
+          "kind": "hold",
+          "id": "b4-ec32",
+          "bb": [
+            789,
+            167,
+            833,
+            262
+          ],
+          "regions": 3
+        },
+        {
+          "kind": "hold",
+          "id": "b53-f965",
+          "bb": [
+            1028,
+            1818,
+            1066,
+            1867
+          ],
+          "regions": 4
+        },
+        {
+          "kind": "hold",
+          "id": "b55-8161",
+          "bb": [
+            1338,
+            1835,
+            1360,
+            1879
+          ],
+          "regions": 3
+        },
+        {
+          "kind": "hold",
+          "id": "b43-5daf",
+          "bb": [
+            1010,
+            1408,
+            1040,
+            1461
+          ],
+          "regions": 3
+        }
+      ]
+    },
+    "palette_isar": {
+      "ms": 148.63500022888184,
+      "palette": "white:29 blue:13 yellow:10 orange:7 black:5 red:3",
+      "wallMs": 182
+    },
+    "saved_isar": {
+      "color": "blue",
+      "geo": {
+        "ms": 203,
+        "shapes": 14,
+        "dots": 0,
+        "lattice": false,
+        "supports": 1
+      },
+      "sup": "[{\"why\":\"sam\",\"n\":280,\"a\":81000,\"routeColor\":false}]",
+      "shapes": [
+        {
+          "kind": "support",
+          "id": "sup-0",
+          "bb": [
+            566,
+            803,
+            852,
+            1264
+          ],
+          "regions": 3
+        },
+        {
+          "kind": "hold",
+          "id": "b66-83d5",
+          "bb": [
+            1,
+            1121,
+            190,
+            1283
+          ],
+          "regions": 3
+        },
+        {
+          "kind": "hold",
+          "id": "b29-8d06",
+          "bb": [
+            238,
+            581,
+            292,
+            612
+          ],
+          "regions": 2
+        },
+        {
+          "kind": "hold",
+          "id": "b23-1464",
+          "bb": [
+            27,
+            478,
+            90,
+            503
+          ],
+          "regions": 3
+        },
+        {
+          "kind": "hold",
+          "id": "b27-f3f0",
+          "bb": [
+            187,
+            533,
+            243,
+            559
+          ],
+          "regions": 3
+        },
+        {
+          "kind": "hold",
+          "id": "b28-9aa3",
+          "bb": [
+            134,
+            579,
+            181,
+            607
+          ],
+          "regions": 3
+        },
+        {
+          "kind": "hold",
+          "id": "b26-20da",
+          "bb": [
+            85,
+            529,
+            138,
+            555
+          ],
+          "regions": 3
+        },
+        {
+          "kind": "hold",
+          "id": "b91-8b53",
+          "bb": [
+            163,
+            1708,
+            203,
+            1741
+          ],
+          "regions": 3
+        },
+        {
+          "kind": "hold",
+          "id": "b83-7a82",
+          "bb": [
+            171,
+            1418,
+            206,
+            1447
+          ],
+          "regions": 3
+        },
+        {
+          "kind": "hold",
+          "id": "b84-d758",
+          "bb": [
+            283,
+            1435,
+            310,
+            1465
+          ],
+          "regions": 3
+        },
+        {
+          "kind": "hold",
+          "id": "b25-7843",
+          "bb": [
+            1,
+            525,
+            27,
+            548
+          ],
+          "regions": 4
+        },
+        {
+          "kind": "hold",
+          "id": "b46-0d75",
+          "bb": [
+            667,
+            879,
+            698,
+            922
+          ],
+          "regions": 3
+        },
+        {
+          "kind": "hold",
+          "id": "b33-c5eb",
+          "bb": [
+            294,
+            646,
+            332,
+            660
+          ],
+          "regions": 4
+        },
+        {
+          "kind": "hold",
+          "id": "b47-ac08",
+          "bb": [
+            582,
+            914,
+            601,
+            941
+          ],
+          "regions": 3
+        }
+      ]
+    }
+  },
+  "console": []
+}

@@ -1,0 +1,200 @@
+{
+  "date": "2026-10-21",
+  "build": "pass",
+  "lint": {
+    "errors": 0,
+    "warnings": 26
+  },
+  "unitTests": {
+    "passed": 24,
+    "failed": 0
+  },
+  "batch": {
+    "routes": 23,
+    "sam": true,
+    "verifiedModelCache": true,
+    "minWorkerMs": 113,
+    "medianWorkerMs": 570,
+    "maxWorkerMs": 749
+  },
+  "ui": {
+    "yellow": {
+      "checks": 20,
+      "timings": {
+        "correctionToPaletteMs": 837,
+        "saveToDetailGeoMs": 1824,
+        "saveGeo": {
+          "saveGeo": [
+            1507
+          ],
+          "supports": [
+            999,
+            1701
+          ],
+          "worker": [
+            484
+          ],
+          "total": [
+            492
+          ]
+        },
+        "bench": {
+          "decodeMs": 1,
+          "pixelsMs": 6,
+          "computeMainMs": 369,
+          "workerPathMs": 428,
+          "workerComputeMs": 421,
+          "shapes": 15,
+          "holds": 8,
+          "supports": 1,
+          "dots": 455,
+          "lattice": true,
+          "img": [
+            1165,
+            1490
+          ]
+        },
+        "bench4x": {
+          "decodeMs": 2,
+          "pixelsMs": 25,
+          "computeMainMs": 1355,
+          "workerPathMs": 501,
+          "workerComputeMs": 472,
+          "shapes": 15,
+          "holds": 8,
+          "supports": 1,
+          "dots": 455,
+          "lattice": true,
+          "img": [
+            1165,
+            1490
+          ]
+        },
+        "firstShareMs": 1300,
+        "shareGeoMs": [
+          1035,
+          1031,
+          1029,
+          1032,
+          1030,
+          207,
+          312,
+          33,
+          1026
+        ],
+        "sharePhotoMs": [
+          1027,
+          1047
+        ]
+      },
+      "console": []
+    },
+    "swiftshader": {
+      "checks": 20,
+      "timings": {
+        "correctionToPaletteMs": 992,
+        "saveToDetailGeoMs": 1353,
+        "saveGeo": {
+          "saveGeo": [
+            991
+          ],
+          "supports": [
+            1317,
+            458
+          ],
+          "worker": [
+            395
+          ],
+          "total": [
+            401
+          ]
+        },
+        "bench": {
+          "decodeMs": 1,
+          "pixelsMs": 6,
+          "computeMainMs": 327,
+          "workerPathMs": 342,
+          "workerComputeMs": 335,
+          "shapes": 15,
+          "holds": 8,
+          "supports": 1,
+          "dots": 453,
+          "lattice": true,
+          "img": [
+            1165,
+            1490
+          ]
+        },
+        "bench4x": {
+          "decodeMs": 2,
+          "pixelsMs": 22,
+          "computeMainMs": 1225,
+          "workerPathMs": 469,
+          "workerComputeMs": 430,
+          "shapes": 15,
+          "holds": 8,
+          "supports": 1,
+          "dots": 453,
+          "lattice": true,
+          "img": [
+            1165,
+            1490
+          ]
+        },
+        "firstShareMs": 1495,
+        "shareGeoMs": [
+          1268,
+          1235,
+          1162,
+          1165,
+          1153,
+          209,
+          313,
+          1213,
+          1156
+        ],
+        "sharePhotoMs": [
+          1148,
+          1353
+        ]
+      },
+      "console": [
+        "[warning] [.WebGL-0x104000daa00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels",
+        "[warning] [.WebGL-0x1040eed4000]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels",
+        "[warning] [.WebGL-0x1040eed4000]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)"
+      ]
+    },
+    "v2": {
+      "checks": 11,
+      "console": []
+    },
+    "structure": {
+      "screenshotImported": true,
+      "volumeOnlySelected": true,
+      "volumeToggle": true,
+      "originalAngleLabel": true,
+      "export1080x1920": true,
+      "errors": []
+    }
+  },
+  "identicalInputComparisons": 24,
+  "annotatedRidges": {
+    "faces": 5,
+    "apex": [
+      219.9,
+      989.2
+    ],
+    "maxEndpointErrorPx": 6.312685640834661,
+    "errors": [
+      6.312685640834661,
+      4.561797891182838,
+      4.365775990588636,
+      4.177319714840998,
+      3.801315561749597
+    ]
+  },
+  "oldAlgorithmFailsAnnotatedRidgeAssertion": true,
+  "diffCheck": "pass",
+  "deployment": "not performed",
+  "push": "not performed"
+}

@@ -1,0 +1,72 @@
+
+> boulder-log@0.0.0 test:round3
+> node tests/e2e-round3.mjs
+
+vite v8.3.4 building client environment for production...
+transforming...
+✓ 26 modules transformed.
+rendering chunks...
+computing gzip size...
+.batch-dist/tests/batch.html                   0.19 kB │ gzip:  0.16 kB
+.batch-dist/assets/color.worker-DvbTwC0r.js   26.73 kB
+.batch-dist/assets/geo.worker-CIjiKNqh.js     40.15 kB
+.batch-dist/assets/sam.worker-TzG4XF2b.js    890.88 kB
+.batch-dist/assets/batch-DhS5JzAF.js         125.20 kB │ gzip: 43.55 kB
+
+✓ built in 152ms
+  ➜  Local:   http://localhost:4183/
+  ➜  Network: http://192.168.1.152:4183/  en0
+Verified warm SlimSAM cache: revision 5850ab45f587c112167512ffef949107115e26a0
+[batch] wall-banana detected 43
+[batch] wall-banana embedded
+[batch] wall-banana enriched
+wall-banana purple:8+0v pink:7+0v green:7+1v teal:5+1v yellow:5+2v blue:3+3v red:0+1v black:0+4v
+  purple 9 470ms
+  pink 12 498ms
+  green 10 499ms
+  teal 12 539ms
+  yellow 9 458ms
+  blue 12 597ms
+  red 1 446ms
+  black 4 460ms
+[batch] wall-red-blue detected 27
+[batch] wall-red-blue embedded
+[batch] wall-red-blue enriched
+wall-red-blue pink:8+0v green:4+0v blue:2+4v black:1+6v red:0+4v teal:0+2v
+  pink 14 436ms
+  green 5 493ms
+  blue 14 611ms
+  black 14 510ms
+  red 7 450ms
+  teal 3 486ms
+[batch] wc-render-1 detected 14
+[batch] wc-render-1 embedded
+[batch] wc-render-1 enriched
+wc-render-1 teal:7+2v purple:2+3v
+  teal 14 175ms
+  purple 7 181ms
+[batch] wc-render-2 detected 8
+[batch] wc-render-2 embedded
+[batch] wc-render-2 enriched
+wc-render-2 pink:4+0v black:3+1v
+  pink 6 119ms
+  black 5 124ms
+[batch] wc-render-3 detected 13
+[batch] wc-render-3 embedded
+[batch] wc-render-3 enriched
+wc-render-3 green:13+0v black:0+1v grey:0+5v
+  green 24 173ms
+  black 3 195ms
+  grey 9 186ms
+[batch] wc-render-4 detected 9
+[batch] wc-render-4 embedded
+[batch] wc-render-4 enriched
+wc-render-4 red:5+4v
+  red 9 116ms
+[batch] yellow-real detected 13
+[batch] yellow-real embedded
+[batch] yellow-real enriched
+yellow-real yellow:7+1v green:2+0v teal:1+1v pink:1+0v
+  yellow 15 248ms
+Round 3: 23 routes passed pipeline sanity checks.
+Wrote overview, wall sheets and 23 review triptychs to /Users/minji/boulder-codex/boulder-log/out-codex-3
