@@ -1,0 +1,109 @@
+{
+  "version": 2,
+  "gridPrompts": 64,
+  "extraPrompts": 10,
+  "supportPrompts": 112,
+  "rawCandidates": 558,
+  "segments": 25,
+  "selected": [
+    1,
+    6,
+    27,
+    28
+  ],
+  "supports": [],
+  "fallback": [
+    28
+  ],
+  "hierarchy": [
+    {
+      "id": 1,
+      "color": "green",
+      "children": [],
+      "source": "colour-prompt",
+      "score": 0.9950218200683594,
+      "stability": 1,
+      "box": [
+        191,
+        161,
+        200,
+        177
+      ],
+      "purity": 0.9876543209876543,
+      "complexity": 1.0954451150103321,
+      "edgeSupport": 0.66
+    },
+    {
+      "id": 6,
+      "color": "green",
+      "children": [],
+      "source": "support-prompt",
+      "score": 0.9754045009613037,
+      "stability": 0.9827586206896551,
+      "box": [
+        194,
+        230,
+        200,
+        244
+      ],
+      "purity": 0.6896551724137931,
+      "complexity": 1.2139539573337679,
+      "edgeSupport": 0.575
+    },
+    {
+      "id": 27,
+      "color": "green",
+      "children": [],
+      "source": "support-prompt",
+      "score": 0.7882676124572754,
+      "stability": 0.9230769230769231,
+      "box": [
+        171,
+        192,
+        176,
+        195
+      ],
+      "purity": 1,
+      "complexity": 1.0741723110591495,
+      "edgeSupport": 0.8125
+    },
+    {
+      "id": 28,
+      "color": "green",
+      "children": [],
+      "source": "colour-fallback",
+      "score": 0,
+      "stability": 0,
+      "box": [
+        17,
+        61,
+        22,
+        66
+      ],
+      "edgeSupport": 0
+    }
+  ],
+  "timing": {
+    "embeddingMs": 1599.880000114441,
+    "amgMs": 5812.345000267029,
+    "assignmentMs": 124.02999973297119,
+    "cleanupMs": 54.875,
+    "totalMs": 7894.289999961853
+  },
+  "layers": {
+    "holds": [
+      1,
+      6,
+      28,
+      27
+    ],
+    "volumes": [],
+    "filledPixels": 0,
+    "darkFraction": 0.6485917772741988,
+    "background": "paper"
+  },
+  "warnings": [
+    "AMG proposals are not semantic hold detections; containment is not proof of physical support.",
+    "Unresolved SAM objects use explicitly labelled colour-mask fallback."
+  ]
+}

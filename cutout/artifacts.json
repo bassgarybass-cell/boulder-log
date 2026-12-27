@@ -1,0 +1,144 @@
+{
+  "strategy2Commit": "fb28e3a",
+  "panels": [
+    "original corrected photo",
+    "round 4",
+    "strategy 2",
+    "merged"
+  ],
+  "routes": [
+    {
+      "wall": "yellow-real",
+      "color": "yellow",
+      "comparisonSha256": "6e9ef3dde0b99150d1f14cd26045a43958eb1057ac8bdaf20e2097a94a928e3c",
+      "strategy2CardSha256": "9189781f41d242e8123ff6d22670d0f79ca6b5c864ddd88923a4811e0fcbb18d",
+      "mergedRgbaSha256": "691dfe93f8ac364663c33027567bc8e8d3e80496b945ec2e728054e92ebf99fc"
+    },
+    {
+      "wall": "yellow-real",
+      "color": "green",
+      "comparisonSha256": "a005c8538bed3edd49659ecdd93fddf501a0c1a0f6cddf87168ae12c993c294a",
+      "strategy2CardSha256": "e3e3f3faf157979faa6bc0176875cee8e45ce1569eb5d055670b31dc8c032bd7",
+      "mergedRgbaSha256": "68a4a2a8630bc357332b6045b8f09f106a3b1b9657cec7d06f556a6d01d28248"
+    },
+    {
+      "wall": "yellow-real",
+      "color": "teal",
+      "comparisonSha256": "e8dbfb95dd745df33ac55138ba848b2ffb6135d8c48ee27fc718a79ccdee9a2a",
+      "strategy2CardSha256": "ce7413c3aade1ea62d778cce38e1347490698a873778ce90db287287716fb30c",
+      "mergedRgbaSha256": "9c52339b613fcce5b16e929eed15a435bd760f195ca7c82ff6af14846dab6f76"
+    },
+    {
+      "wall": "yellow-real",
+      "color": "pink",
+      "comparisonSha256": "260e74eb8d1e97efa84d391593099a339cddcc3d4fec04bab7c599017510993a",
+      "strategy2CardSha256": "233a9301abf7e700d68129349f67e5b196db54f02f9d8c826e9f330b5a3867cc",
+      "mergedRgbaSha256": "9325eac17480928edfa881d79c6198872a69ca8b81939540ce1b5f52585c0806"
+    },
+    {
+      "wall": "yellow-real",
+      "color": "grey",
+      "comparisonSha256": "420b665fc015ab4dfb2abe9abce4d2aabd114d1be60eded9c727a5f29e93ee58",
+      "strategy2CardSha256": "79f75e22d2fdafe404d536a078c072a39e2f60995563216d26a4100ef91b32bc",
+      "mergedRgbaSha256": "2a510d7a05a88890ac89004b20d52fd899843d53ccace9dbaa66016b836765f7"
+    },
+    {
+      "wall": "wall-red-blue",
+      "color": "pink",
+      "comparisonSha256": "f92c7099fffc99113285181093e13d84f3c75dcc5cb75f48cca39e0309fa87e0",
+      "strategy2CardSha256": "2ea35db972a2db225be99e0be16406441d6d2f9cf133a75e6bf0f918defa8a24",
+      "mergedRgbaSha256": "d16e9f3bec61a76a7c065e3607f0f9f39f4c0d8468897910974792a71af21cce"
+    },
+    {
+      "wall": "wall-red-blue",
+      "color": "green",
+      "comparisonSha256": "8ff80c60ff845c377c15a96bbde461ab0ce66126501d6afe8ce62a9a7037797e",
+      "strategy2CardSha256": "b0f9eab7a47aa65f3c200ccbad47b21feeb8186e0414fd7b27835bf6d3bd1f1d",
+      "mergedRgbaSha256": "b8be4dba8e59496942b809a0580c788287bed1b6cde47cb5477dfd2550aeb295"
+    },
+    {
+      "wall": "wall-red-blue",
+      "color": "blue",
+      "comparisonSha256": "01218ef38f7a8da9174e0fbf87b0a9e3b1effe394ca3702ef67f20f4f436c3c2",
+      "strategy2CardSha256": "4cdc55df21abbb478682a3f745e3468d7bcaea05951894c59bc476b2b1033912",
+      "mergedRgbaSha256": "baf5366759144f07041c55a6e4b71a673abc5cfa4d2046ee1bd4f5236173a6ce"
+    },
+    {
+      "wall": "wall-red-blue",
+      "color": "black",
+      "comparisonSha256": "1571507bb44f2f0b79db6529223d88081bcbccdbcf6bd69aeee51838290f54f6",
+      "strategy2CardSha256": "5659daf844f24bc2b34e287b820dbeae1e7eaa5e6d2b829ebd426282cebf29d3",
+      "mergedRgbaSha256": "17115b1e5b555c19630b98f240204e5d87226b02fddaec258abb3147ce8c17d7"
+    },
+    {
+      "wall": "wall-red-blue",
+      "color": "red",
+      "comparisonSha256": "896443bec027f7a58180912ac62a0616175c568a93cefc91224ab0c3ef2dd570",
+      "strategy2CardSha256": "2d10ac74d9007ec3d9fe9fc64b3ec76343fd0864a8042f48ef0e2282e515c5ca",
+      "mergedRgbaSha256": "2adc1baac75011f3553d5c27e55d570b781da082e60dd0c6c8598815a812d804"
+    },
+    {
+      "wall": "wall-red-blue",
+      "color": "teal",
+      "comparisonSha256": "09fb7096eb99d2e41106066c466fb5f3e982782a1fa71d6342f27f7d0b5f0b4f",
+      "strategy2CardSha256": "940540dac41c4eef69ffe306138103811d5dcced089fbc9e3e9b4e781d05d19d",
+      "mergedRgbaSha256": "f9944941b599d2a8b7a06485911311b855f6d30711366bd23a6aa0940b40eeec"
+    },
+    {
+      "wall": "wc-render-1",
+      "color": "teal",
+      "comparisonSha256": "bfb4ad2c086643501da53ac9fa54b9464ba27592d5e8fe349a3632ba9c1401e4",
+      "strategy2CardSha256": "4e11d4a42c7c4b3cc15b5cb412eb2599992d64402cfac172d430b65604634cef",
+      "mergedRgbaSha256": "3edd01c4f01732dde40d25f155944c1eeab1a20c63013d294d3acae938d410dc"
+    },
+    {
+      "wall": "wc-render-1",
+      "color": "purple",
+      "comparisonSha256": "0e0561395259c8cbfeeca0522196674e48fda7f6f86aec2f03292f2c53a2c8d1",
+      "strategy2CardSha256": "99ae4b37d1fcefa7cd6ab798dc5ce463636c20711c0d9f6d4ed8d17af036ff3c",
+      "mergedRgbaSha256": "04d0c7700ff98f8148eb9eadba30f46965f589a1e72116a36cdd0589cbcd1aaa"
+    },
+    {
+      "wall": "wc-render-2",
+      "color": "pink",
+      "comparisonSha256": "d8c6e446fc9fc3692bc5009593384e371b1efb3cba9e0cb6c8cdb2a6da91b356",
+      "strategy2CardSha256": "0f8787f6398ce45eb4fd30ba4430049ebe8e3a987830911263eaa48c8a14ef9e",
+      "mergedRgbaSha256": "3c28050b391e839258837cee13d7524230707be2686e0f880945aa141b2f6bd7"
+    },
+    {
+      "wall": "wc-render-2",
+      "color": "black",
+      "comparisonSha256": "52a348ab8bcc6424b9422b4a2479e13a1c9be9fb4964d435a5a57922a5a8acc0",
+      "strategy2CardSha256": "0d836ab8fbb5033cffb232eebba64c5ff360d86754af691bbfde435ea5dddd9e",
+      "mergedRgbaSha256": "e5a21b8e8b9af319e80202a6ba311afde8830bc9263bfaee118df8e043241f43"
+    },
+    {
+      "wall": "wc-render-3",
+      "color": "green",
+      "comparisonSha256": "a6243a3889396025946d6fccaf2af3b08ba809fedbf66c00ca63ce18291749d8",
+      "strategy2CardSha256": "c8a9e73264818d3716bbf4cdce91d4085f8b73c52120e1715889f303c7644cd2",
+      "mergedRgbaSha256": "2fa8e1e063417fd7071d0b10cb29623cb591f61db1cdc590fa7e5f7bb34c0846"
+    },
+    {
+      "wall": "wc-render-3",
+      "color": "black",
+      "comparisonSha256": "f6bdf320178b373418603883e4e316831ed3bf01bfe122f30a8b4dcb8a23e7a7",
+      "strategy2CardSha256": "226a868a2d626d1ebbf8bcca86922f3a5c62692d213ad33d17e6616d40417103",
+      "mergedRgbaSha256": "a0e45f6eb486579c962399b8489b9d76976b5028714a7a6723c3aa35ad7febb3"
+    },
+    {
+      "wall": "wc-render-3",
+      "color": "grey",
+      "comparisonSha256": "2cf8f90ea39b63a03c4c78cc011bbdccdf675db0ce9517c78751f4e238404050",
+      "strategy2CardSha256": "a747dbe4959e88467a6fd3b452293d0ef515c7a4e437080a2b0480a958110f51",
+      "mergedRgbaSha256": "638a6cf386c3a0cd043917233d33cfd9eea8ddd4aacc270fa3e830fcb68e6955"
+    },
+    {
+      "wall": "wc-render-4",
+      "color": "red",
+      "comparisonSha256": "4a12ab52f6d76f4995e124ffa12c913bfa942400aa94dc394303642efa78a059",
+      "strategy2CardSha256": "ab5acb6a1d6855dbbd756443115cd17adc528cf24a2cf0c49a223b2a7ae65223",
+      "mergedRgbaSha256": "490dce4e3ced1baac88e03593e9c261035785524ac182719bd0fe128b71b1069"
+    }
+  ]
+}

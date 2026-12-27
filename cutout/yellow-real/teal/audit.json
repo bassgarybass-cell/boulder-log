@@ -1,0 +1,112 @@
+{
+  "version": 2,
+  "gridPrompts": 64,
+  "extraPrompts": 10,
+  "supportPrompts": 112,
+  "rawCandidates": 558,
+  "segments": 25,
+  "selected": [
+    3,
+    4,
+    13,
+    16
+  ],
+  "supports": [],
+  "fallback": [],
+  "hierarchy": [
+    {
+      "id": 3,
+      "color": "teal",
+      "children": [],
+      "source": "colour-prompt",
+      "score": 0.9951122999191284,
+      "stability": 0.9828178694158075,
+      "box": [
+        2,
+        120,
+        23,
+        145
+      ],
+      "purity": 0.22844827586206898,
+      "complexity": 1.3478163808693648,
+      "edgeSupport": 0.9565217391304348
+    },
+    {
+      "id": 4,
+      "color": "teal",
+      "children": [
+        16
+      ],
+      "source": "grid",
+      "score": 0.990879237651825,
+      "stability": 0.9867469879518073,
+      "box": [
+        0,
+        35,
+        17,
+        93
+      ],
+      "purity": 0.3815028901734104,
+      "complexity": 1.092567892848889,
+      "edgeSupport": 0.8017241379310345
+    },
+    {
+      "id": 13,
+      "color": "teal",
+      "children": [],
+      "source": "support-prompt",
+      "score": 0.9780406951904297,
+      "stability": 0.9598470363288719,
+      "box": [
+        0,
+        57,
+        17,
+        93
+      ],
+      "purity": 0.6132075471698113,
+      "complexity": 1.0911743575612567,
+      "edgeSupport": 0.5955056179775281
+    },
+    {
+      "id": 16,
+      "color": "teal",
+      "parent": 4,
+      "children": [],
+      "source": "grid",
+      "score": 0.9466838836669922,
+      "stability": 0.9529780564263323,
+      "box": [
+        0,
+        35,
+        15,
+        60
+      ],
+      "purity": 0,
+      "complexity": 1.1492982996026961,
+      "edgeSupport": 0.6984126984126984
+    }
+  ],
+  "timing": {
+    "embeddingMs": 1599.880000114441,
+    "amgMs": 5812.345000267029,
+    "assignmentMs": 124.02999973297119,
+    "cleanupMs": 124.17000007629395,
+    "totalMs": 7963.585000038147
+  },
+  "layers": {
+    "holds": [
+      3
+    ],
+    "volumes": [
+      4,
+      13,
+      16
+    ],
+    "filledPixels": 121,
+    "darkFraction": 0.00008570693940519383,
+    "background": "charcoal"
+  },
+  "warnings": [
+    "AMG proposals are not semantic hold detections; containment is not proof of physical support."
+  ]
+}

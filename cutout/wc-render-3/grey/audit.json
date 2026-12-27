@@ -1,0 +1,311 @@
+{
+  "version": 2,
+  "gridPrompts": 64,
+  "extraPrompts": 12,
+  "supportPrompts": 86,
+  "rawCandidates": 486,
+  "segments": 29,
+  "selected": [
+    4,
+    6,
+    10,
+    11,
+    14,
+    18,
+    22,
+    25,
+    27,
+    28,
+    31,
+    32
+  ],
+  "supports": [
+    26
+  ],
+  "fallback": [],
+  "hierarchy": [
+    {
+      "id": 4,
+      "color": "grey",
+      "children": [
+        31,
+        38
+      ],
+      "source": "grid",
+      "score": 0.9382574558258057,
+      "stability": 0.9779005524861878,
+      "box": [
+        168,
+        134,
+        190,
+        168
+      ],
+      "purity": 1,
+      "complexity": 1.200180288596119,
+      "edgeSupport": 0.7719298245614035
+    },
+    {
+      "id": 6,
+      "color": "grey",
+      "children": [
+        37
+      ],
+      "source": "support-prompt",
+      "score": 0.9046077132225037,
+      "stability": 0.98,
+      "box": [
+        136,
+        132,
+        145,
+        156
+      ],
+      "purity": 1,
+      "complexity": 1.208080899385244,
+      "edgeSupport": 0.9090909090909091
+    },
+    {
+      "id": 10,
+      "color": "grey",
+      "children": [
+        15
+      ],
+      "source": "support-prompt",
+      "score": 0.8900644779205322,
+      "stability": 0.9590361445783132,
+      "box": [
+        130,
+        52,
+        166,
+        105
+      ],
+      "purity": 1,
+      "complexity": 2.1598695967156503,
+      "edgeSupport": 1
+    },
+    {
+      "id": 11,
+      "color": "grey",
+      "children": [
+        39
+      ],
+      "source": "support-prompt",
+      "score": 0.8810845017433167,
+      "stability": 0.9598393574297188,
+      "box": [
+        80,
+        143,
+        109,
+        166
+      ],
+      "purity": 1,
+      "complexity": 1.6817150111054682,
+      "edgeSupport": 0.9528301886792453
+    },
+    {
+      "id": 14,
+      "color": "grey",
+      "children": [
+        35
+      ],
+      "source": "grid",
+      "score": 0.8796619176864624,
+      "stability": 0.9456869009584664,
+      "box": [
+        84,
+        55,
+        116,
+        84
+      ],
+      "purity": 1,
+      "complexity": 1.7414590832293741,
+      "edgeSupport": 0.9590163934426229
+    },
+    {
+      "id": 18,
+      "color": "grey",
+      "children": [
+        17,
+        22
+      ],
+      "source": "support-prompt",
+      "score": 0.8407554030418396,
+      "stability": 0.9621621621621622,
+      "box": [
+        185,
+        100,
+        209,
+        112
+      ],
+      "purity": 1,
+      "complexity": 1.2964512170281703,
+      "edgeSupport": 0.9324324324324325
+    },
+    {
+      "id": 22,
+      "color": "grey",
+      "parent": 18,
+      "children": [],
+      "source": "support-prompt",
+      "score": 0.7926180362701416,
+      "stability": 0.9710144927536232,
+      "box": [
+        186,
+        100,
+        208,
+        105
+      ],
+      "purity": 1,
+      "complexity": 1.3660799586116557,
+      "edgeSupport": 0.9827586206896551
+    },
+    {
+      "id": 25,
+      "color": "grey",
+      "parent": 26,
+      "children": [
+        28,
+        40
+      ],
+      "source": "support-prompt",
+      "score": 0.7655541896820068,
+      "stability": 0.9571428571428572,
+      "box": [
+        68,
+        174,
+        90,
+        192
+      ],
+      "purity": 1,
+      "complexity": 1.6939791077198398,
+      "edgeSupport": 0.9625
+    },
+    {
+      "id": 27,
+      "color": "grey",
+      "parent": 26,
+      "children": [
+        41
+      ],
+      "source": "support-prompt",
+      "score": 0.7509943246841431,
+      "stability": 0.9390243902439024,
+      "box": [
+        112,
+        175,
+        129,
+        191
+      ],
+      "purity": 1,
+      "complexity": 1.2957670877434002,
+      "edgeSupport": 0.9696969696969697
+    },
+    {
+      "id": 28,
+      "color": "grey",
+      "parent": 25,
+      "children": [],
+      "source": "support-prompt",
+      "score": 0.8494914770126343,
+      "stability": 0.8279569892473119,
+      "box": [
+        76,
+        181,
+        90,
+        192
+      ],
+      "purity": 1,
+      "complexity": 1.489160837518903,
+      "edgeSupport": 0.9444444444444444
+    },
+    {
+      "id": 31,
+      "color": "grey",
+      "parent": 4,
+      "children": [],
+      "source": "colour-prompt",
+      "score": 0.7815490961074829,
+      "stability": 0.8705882352941177,
+      "box": [
+        175,
+        143,
+        185,
+        160
+      ],
+      "purity": 1,
+      "complexity": 1.5465065660387274,
+      "edgeSupport": 0.9482758620689655
+    },
+    {
+      "id": 32,
+      "color": "grey",
+      "children": [
+        19
+      ],
+      "source": "support-prompt",
+      "score": 0.7267451286315918,
+      "stability": 0.8805970149253731,
+      "box": [
+        135,
+        98,
+        168,
+        135
+      ],
+      "purity": 1,
+      "complexity": 1.919136347208821,
+      "edgeSupport": 0.975
+    },
+    {
+      "id": 26,
+      "color": "white",
+      "children": [
+        25,
+        27,
+        30
+      ],
+      "source": "support-prompt",
+      "score": 0.8120768666267395,
+      "stability": 0.8829536527886881,
+      "box": [
+        68,
+        164,
+        128,
+        192
+      ],
+      "purity": 1,
+      "complexity": 1.4527341060690335,
+      "edgeSupport": 0.9305555555555556
+    }
+  ],
+  "timing": {
+    "embeddingMs": 993.1099996566772,
+    "amgMs": 5200.864999771118,
+    "assignmentMs": 306.07500076293945,
+    "cleanupMs": 177.72500038146973,
+    "totalMs": 7025.845001220703
+  },
+  "layers": {
+    "holds": [
+      31,
+      28,
+      22
+    ],
+    "volumes": [
+      26,
+      4,
+      32,
+      10,
+      14,
+      11,
+      18,
+      27,
+      6,
+      25
+    ],
+    "filledPixels": 3238,
+    "darkFraction": 0.031869829562443934,
+    "background": "charcoal"
+  },
+  "warnings": [
+    "AMG proposals are not semantic hold detections; containment is not proof of physical support."
+  ]
+}

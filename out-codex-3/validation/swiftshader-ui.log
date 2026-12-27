@@ -1,0 +1,238 @@
+Verified warm SlimSAM cache: revision 5850ab45f587c112167512ffef949107115e26a0
+✔ route selection is automatic without manual hold taps
+✔ no start/top assigned automatically
+✔ meta: title prefilled with colour name (editable)
+✔ route geometry built at save
+✔ supporting volume found for the holds on the grey triangle
+✔ t-nut lattice found
+✔ saved geometry available for regression capture
+✔ two distinct six-sided yellow volumes
+✔ both volumes have fitted inset faces and bevels
+✔ four yellow holds recovered on the volumes
+✔ both photographed yellow holds on the grey support
+✔ each yellow volume carries two knobs
+✔ all six small wall holds remain separate
+✔ exactly twelve real yellow holds, with no duplicates
+✔ support is a small planar partition
+bench {
+  decodeMs: 1,
+  pixelsMs: 6,
+  computeMainMs: 320,
+  workerPathMs: 314,
+  workerComputeMs: 306,
+  shapes: 15,
+  holds: 8,
+  supports: 1,
+  dots: 453,
+  lattice: true,
+  img: [ 1165, 1490 ]
+} 4x {
+  decodeMs: 2,
+  pixelsMs: 22,
+  computeMainMs: 1187,
+  workerPathMs: 426,
+  workerComputeMs: 398,
+  shapes: 15,
+  holds: 8,
+  supports: 1,
+  dots: 453,
+  lattice: true,
+  img: [ 1165, 1490 ]
+}
+✔ wall structure view is available after correction
+✔ auto background for yellow = charcoal
+✔ structural share exports with current style
+✔ structural export contains new pixels rather than the previous route card
+✔ edit keeps saved holds
+{
+ "timings": {
+  "correctionToPaletteMs": 981,
+  "saveToDetailGeoMs": 1319,
+  "saveGeo": {
+   "saveGeo": [
+    945
+   ],
+   "supports": [
+    1309,
+    447
+   ],
+   "worker": [
+    360
+   ],
+   "total": [
+    367
+   ]
+  },
+  "bench": {
+   "decodeMs": 1,
+   "pixelsMs": 6,
+   "computeMainMs": 320,
+   "workerPathMs": 314,
+   "workerComputeMs": 306,
+   "shapes": 15,
+   "holds": 8,
+   "supports": 1,
+   "dots": 453,
+   "lattice": true,
+   "img": [
+    1165,
+    1490
+   ]
+  },
+  "bench4x": {
+   "decodeMs": 2,
+   "pixelsMs": 22,
+   "computeMainMs": 1187,
+   "workerPathMs": 426,
+   "workerComputeMs": 398,
+   "shapes": 15,
+   "holds": 8,
+   "supports": 1,
+   "dots": 453,
+   "lattice": true,
+   "img": [
+    1165,
+    1490
+   ]
+  },
+  "firstShareMs": 1488,
+  "shareGeoMs": [
+   1267,
+   1240,
+   1155,
+   1153,
+   1153,
+   209,
+   313,
+   206,
+   1161
+  ],
+  "sharePhotoMs": [
+   1131,
+   1347
+  ]
+ },
+ "checks": {
+  "route selection is automatic without manual hold taps": true,
+  "no start/top assigned automatically": true,
+  "meta: title prefilled with colour name (editable)": true,
+  "route geometry built at save": true,
+  "supporting volume found for the holds on the grey triangle": true,
+  "t-nut lattice found": true,
+  "saved geometry available for regression capture": true,
+  "two distinct six-sided yellow volumes": true,
+  "both volumes have fitted inset faces and bevels": true,
+  "four yellow holds recovered on the volumes": true,
+  "both photographed yellow holds on the grey support": true,
+  "each yellow volume carries two knobs": true,
+  "all six small wall holds remain separate": true,
+  "exactly twelve real yellow holds, with no duplicates": true,
+  "support is a small planar partition": true,
+  "wall structure view is available after correction": true,
+  "auto background for yellow = charcoal": true,
+  "structural share exports with current style": true,
+  "structural export contains new pixels rather than the previous route card": true,
+  "edit keeps saved holds": true
+ },
+ "notes": {
+  "browser": {
+   "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 Mobile/15E148 Safari/604.1",
+   "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (LLVM 10.0.0) (0x0000C0DE)), SwiftShader driver)"
+  },
+  "palette": [
+   "yellow:7+1vol",
+   "green:4",
+   "teal:1+1vol",
+   "pink:1"
+  ],
+  "selectedWithVol": 8,
+  "holdsBeforeSave": 8,
+  "lastGeo": {
+   "ms": 360,
+   "shapes": 15,
+   "dots": 453,
+   "lattice": true,
+   "supports": 1
+  },
+  "holdInventory": {
+   "wall": 6,
+   "greySupport": 2,
+   "volumeKnobs": 4
+  },
+  "volumeGeometry": [
+   {
+    "id": "b56-7a90",
+    "outline": [
+     [
+      612.327380952381,
+      1162.1869047619048
+     ],
+     [
+      696.5297619047619,
+      1030.525
+     ],
+     [
+      823.5988095238095,
+      1021.3392857142857
+     ],
+     [
+      915.4559523809523,
+      1120.8511904761904
+     ],
+     [
+      869.5273809523809,
+      1290.7869047619047
+     ],
+     [
+      681.2202380952381,
+      1316.8130952380952
+     ]
+    ],
+    "facets": 13,
+    "confidence": 5.221622848522017
+   },
+   {
+    "id": "b56-7a90:1",
+    "outline": [
+     [
+      303.075,
+      1070.3297619047619
+     ],
+     [
+      422.4892857142857,
+      935.6059523809524
+     ],
+     [
+      582.0524236078795,
+      960.0288816503801
+     ],
+     [
+      646.0083333333333,
+      1096.3559523809524
+     ],
+     [
+      522.0011904761905,
+      1260.1678571428572
+     ],
+     [
+      349.00357142857143,
+      1241.7964285714286
+     ]
+    ],
+    "facets": 13,
+    "confidence": 5.7116176031700086
+   }
+  ],
+  "editHolds": 8,
+  "roles": {
+   "top": 1,
+   "route": 6,
+   "start": 1
+  }
+ },
+ "console": [
+  "[warning] [.WebGL-0x11c000d1a00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels",
+  "[warning] [.WebGL-0x11c060eea00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels",
+  "[warning] [.WebGL-0x11c060eea00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)"
+ ]
+}

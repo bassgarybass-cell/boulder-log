@@ -1,0 +1,27 @@
+{
+  "date": "2026-10-21",
+  "branch": "cutout-merge",
+  "implementationCommit": "3689fd95cfd38c72eac0b2017eb79c547e7e4987",
+  "unitTests": {
+    "passed": 45,
+    "failed": 0
+  },
+  "cutoutArtifactRoutes": 19,
+  "existingColourFirstChecks": 19,
+  "round4ControlledRegressions": 19,
+  "typecheck": "passed",
+  "lint": "passed with existing repository warnings",
+  "productionBuild": "passed with existing ineffective-dynamic-import warnings",
+  "ui": {
+    "detail": true,
+    "bothModesSameMatte": true,
+    "share9x16": true,
+    "styleCacheIsolation": true,
+    "noPageErrors": true,
+    "exportOnly": true
+  },
+  "segmentationAcceptance": "Working development-set improvement, not perfect extraction. Three visual regressions against strategy 2 are recorded individually. No measured-phone performance.",
+  "notRun": "Legacy test:round3 includes prohibited wall-banana. Applicable core tests run under npm test.",
+  "deployment": "not performed",
+  "push": "not performed"
+}

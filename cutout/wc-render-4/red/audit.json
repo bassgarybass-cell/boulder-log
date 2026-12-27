@@ -1,0 +1,248 @@
+{
+  "version": 2,
+  "gridPrompts": 64,
+  "extraPrompts": 7,
+  "supportPrompts": 25,
+  "rawCandidates": 288,
+  "segments": 13,
+  "selected": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    10,
+    11,
+    12
+  ],
+  "supports": [
+    14
+  ],
+  "fallback": [],
+  "hierarchy": [
+    {
+      "id": 1,
+      "color": "red",
+      "children": [],
+      "source": "grid",
+      "score": 1.008777141571045,
+      "stability": 0.9809825673534073,
+      "box": [
+        174,
+        71,
+        203,
+        99
+      ],
+      "purity": 0.9963235294117647,
+      "complexity": 1.1769969805748814,
+      "edgeSupport": 0.9661016949152542
+    },
+    {
+      "id": 2,
+      "color": "red",
+      "children": [],
+      "source": "colour-prompt",
+      "score": 1.0000910758972168,
+      "stability": 0.9884393063583815,
+      "box": [
+        109,
+        155,
+        163,
+        171
+      ],
+      "purity": 0.9975369458128078,
+      "complexity": 1.31502987850266,
+      "edgeSupport": 0.9647887323943662
+    },
+    {
+      "id": 3,
+      "color": "red",
+      "children": [
+        16
+      ],
+      "source": "colour-prompt",
+      "score": 0.9812278151512146,
+      "stability": 0.9841584158415841,
+      "box": [
+        26,
+        115,
+        65,
+        148
+      ],
+      "purity": 0.8875278396436526,
+      "complexity": 1.1350278799607914,
+      "edgeSupport": 1
+    },
+    {
+      "id": 4,
+      "color": "red",
+      "children": [],
+      "source": "colour-prompt",
+      "score": 0.9735082387924194,
+      "stability": 0.9820143884892086,
+      "box": [
+        212,
+        60,
+        231,
+        78
+      ],
+      "purity": 1,
+      "complexity": 1.1111512227015687,
+      "edgeSupport": 0.972972972972973
+    },
+    {
+      "id": 5,
+      "color": "red",
+      "children": [],
+      "source": "colour-prompt",
+      "score": 0.9542554020881653,
+      "stability": 1,
+      "box": [
+        85,
+        126,
+        89,
+        130
+      ],
+      "purity": 1,
+      "complexity": 1.0690449676496976,
+      "edgeSupport": 0.875
+    },
+    {
+      "id": 6,
+      "color": "red",
+      "children": [],
+      "source": "grid",
+      "score": 0.9573054313659668,
+      "stability": 0.9835390946502057,
+      "box": [
+        34,
+        168,
+        52,
+        186
+      ],
+      "purity": 0.9896373056994818,
+      "complexity": 1.1594819275214956,
+      "edgeSupport": 1
+    },
+    {
+      "id": 7,
+      "color": "red",
+      "children": [],
+      "source": "colour-prompt",
+      "score": 0.9643639326095581,
+      "stability": 0.9754098360655737,
+      "box": [
+        88,
+        172,
+        106,
+        189
+      ],
+      "purity": 0.9381443298969072,
+      "complexity": 1.1268138903867242,
+      "edgeSupport": 1
+    },
+    {
+      "id": 10,
+      "color": "red",
+      "children": [],
+      "source": "support-prompt",
+      "score": 0.9555264711380005,
+      "stability": 0.9666666666666667,
+      "box": [
+        104,
+        183,
+        112,
+        189
+      ],
+      "purity": 1,
+      "complexity": 1.2865350418053536,
+      "edgeSupport": 1
+    },
+    {
+      "id": 11,
+      "color": "red",
+      "children": [],
+      "source": "colour-prompt",
+      "score": 0.9311845898628235,
+      "stability": 0.9845679012345679,
+      "box": [
+        147,
+        109,
+        183,
+        143
+      ],
+      "purity": 0.5752009184845006,
+      "complexity": 1.1244833524411801,
+      "edgeSupport": 1
+    },
+    {
+      "id": 12,
+      "color": "red",
+      "parent": 14,
+      "children": [],
+      "source": "colour-prompt",
+      "score": 0.9499582052230835,
+      "stability": 0.9591836734693877,
+      "box": [
+        157,
+        77,
+        168,
+        94
+      ],
+      "purity": 1,
+      "complexity": 1.395677852037019,
+      "edgeSupport": 1
+    },
+    {
+      "id": 14,
+      "color": "grey",
+      "children": [
+        12
+      ],
+      "source": "colour-prompt",
+      "score": 0.9450101256370544,
+      "stability": 0.9575551782682513,
+      "box": [
+        147,
+        63,
+        172,
+        96
+      ],
+      "purity": 1,
+      "complexity": 1.224883710716833,
+      "edgeSupport": 0.9661016949152542
+    }
+  ],
+  "timing": {
+    "embeddingMs": 936.7250003814697,
+    "amgMs": 3044.255000114441,
+    "assignmentMs": 103.07499980926514,
+    "cleanupMs": 128.75500011444092,
+    "totalMs": 4564.255000114441
+  },
+  "layers": {
+    "holds": [
+      4,
+      6,
+      7,
+      12,
+      10,
+      5
+    ],
+    "volumes": [
+      3,
+      11,
+      1,
+      14,
+      2
+    ],
+    "filledPixels": 2909,
+    "darkFraction": 0.009201468175436815,
+    "background": "charcoal"
+  },
+  "warnings": [
+    "AMG proposals are not semantic hold detections; containment is not proof of physical support."
+  ]
+}

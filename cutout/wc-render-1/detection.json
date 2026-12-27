@@ -1,0 +1,33 @@
+{
+  "samePrep": true,
+  "cacheHitMs": 0.8500003814697266,
+  "w": 942,
+  "h": 943,
+  "timing": {
+    "embeddingMs": 984.6100006103516,
+    "amgMs": 3920.2649993896484,
+    "assignmentMs": 231.71000003814697,
+    "preparationMs": 5668.210000038147
+  },
+  "palette": [
+    {
+      "name": "teal",
+      "hex": "#64bdbf",
+      "count": 7,
+      "volumes": 2
+    },
+    {
+      "name": "purple",
+      "hex": "#7c3874",
+      "count": 2,
+      "volumes": 3
+    }
+  ],
+  "amg": {
+    "gridPrompts": 64,
+    "extraPrompts": 10,
+    "supportPrompts": 48,
+    "decoderMs": 3840.5,
+    "rawCandidates": 366
+  }
+}

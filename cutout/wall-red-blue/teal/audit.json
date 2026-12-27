@@ -1,0 +1,71 @@
+{
+  "version": 2,
+  "gridPrompts": 64,
+  "extraPrompts": 22,
+  "supportPrompts": 106,
+  "rawCandidates": 576,
+  "segments": 49,
+  "selected": [
+    1,
+    14
+  ],
+  "supports": [],
+  "fallback": [],
+  "hierarchy": [
+    {
+      "id": 1,
+      "color": "teal",
+      "children": [],
+      "source": "grid",
+      "score": 1.006486177444458,
+      "stability": 0.9919354838709677,
+      "box": [
+        171,
+        106,
+        192,
+        152
+      ],
+      "purity": 0.8304552590266876,
+      "complexity": 1.1410025383200644,
+      "edgeSupport": 0.9886363636363636
+    },
+    {
+      "id": 14,
+      "color": "teal",
+      "children": [],
+      "source": "colour-prompt",
+      "score": 0.9159557819366455,
+      "stability": 1,
+      "box": [
+        187,
+        153,
+        192,
+        168
+      ],
+      "purity": 0.8,
+      "complexity": 1.1785113019775793,
+      "edgeSupport": 1
+    }
+  ],
+  "timing": {
+    "embeddingMs": 971.1799993515015,
+    "amgMs": 5870.340000152588,
+    "assignmentMs": 241.92500019073486,
+    "cleanupMs": 108,
+    "totalMs": 7632.654999732971
+  },
+  "layers": {
+    "holds": [
+      14
+    ],
+    "volumes": [
+      1
+    ],
+    "filledPixels": 0,
+    "darkFraction": 0.0013105271482477348,
+    "background": "charcoal"
+  },
+  "warnings": [
+    "AMG proposals are not semantic hold detections; containment is not proof of physical support."
+  ]
+}

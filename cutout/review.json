@@ -1,0 +1,173 @@
+{
+  "method": "Subjective visual inspection of all 19 four-panel/registered comparisons and the yellow close-up. Development set, no ground-truth masks, no blind or held-out study; visual verdicts exclude speed.",
+  "baselines": {
+    "round4": "35065fa (controlled saved colour-first comparison)",
+    "strategy2": "fb28e3a (exact saved image bytes)"
+  },
+  "routes": [
+    {
+      "wall": "yellow-real",
+      "color": "yellow",
+      "vsRound4": "better",
+      "vsStrategy2": "same",
+      "reason": "Real inset faces, four mounted grips and the worn right-rim feature survive without the black notch; compared with strategy 2, tighter edges trade softness for visible waviness, so no clear net visual gain.",
+      "comparison": "yellow-real/yellow/comparison.png"
+    },
+    {
+      "wall": "yellow-real",
+      "color": "green",
+      "vsRound4": "same",
+      "vsStrategy2": "better",
+      "reason": "Paper makes the dark clipped green holds readable again; the tiny right-hand hold still lacks its grey carrier and the pale left false fragment remains, preventing a clear gain over round 4.",
+      "comparison": "yellow-real/green/comparison.png"
+    },
+    {
+      "wall": "yellow-real",
+      "color": "teal",
+      "vsRound4": "better",
+      "vsStrategy2": "worse",
+      "reason": "Photographic curves beat the planar round-4 redraw, but the diagonal hold has a more notched dark lip than strategy 2; source sunlight and crop limits remain.",
+      "comparison": "yellow-real/teal/comparison.png"
+    },
+    {
+      "wall": "yellow-real",
+      "color": "pink",
+      "vsRound4": "worse",
+      "vsStrategy2": "worse",
+      "reason": "The clipped pink body retains photographic shading but develops conspicuous internal matte dropouts on its pale surface; both baselines are cleaner.",
+      "comparison": "yellow-real/pink/comparison.png"
+    },
+    {
+      "wall": "yellow-real",
+      "color": "grey",
+      "vsRound4": "worse",
+      "vsStrategy2": "same",
+      "reason": "The left carrier remains photographic with some occlusion colour filled, but the right neutral carrier is still absent and residual dark patches remain; ownership is not a confirmed grey route.",
+      "comparison": "yellow-real/grey/comparison.png"
+    },
+    {
+      "wall": "wall-red-blue",
+      "color": "pink",
+      "vsRound4": "better",
+      "vsStrategy2": "better",
+      "reason": "The upper black carrier and more full dark faces are visible on paper, anchoring the pink holds; lowest carriers and small fallback selections are still incomplete.",
+      "comparison": "wall-red-blue/pink/comparison.png"
+    },
+    {
+      "wall": "wall-red-blue",
+      "color": "green",
+      "vsRound4": "same",
+      "vsStrategy2": "worse",
+      "reason": "The lower/right green bodies preserve real curves, but the long shaded left hold loses substantial dark material versus strategy 2; the round-4 tradeoff is inconclusive.",
+      "comparison": "wall-red-blue/green/comparison.png"
+    },
+    {
+      "wall": "wall-red-blue",
+      "color": "blue",
+      "vsRound4": "better",
+      "vsStrategy2": "same",
+      "reason": "Actual blue pockets and rounded bodies remain preferable to invented facets; red supporting material is retained. Boundary fragments and partially occluded small blue holds keep the strategy-2 comparison inconclusive.",
+      "comparison": "wall-red-blue/blue/comparison.png"
+    },
+    {
+      "wall": "wall-red-blue",
+      "color": "black",
+      "vsRound4": "same",
+      "vsStrategy2": "better",
+      "reason": "Paper and restored upper carriers greatly improve visibility versus strategy 2; dark wall/shadow fragments and pink-tinted remnants remain, so this is not a clean inventory improvement over round 4.",
+      "comparison": "wall-red-blue/black/comparison.png"
+    },
+    {
+      "wall": "wall-red-blue",
+      "color": "red",
+      "vsRound4": "better",
+      "vsStrategy2": "better",
+      "reason": "Real concave folds replace round-4 filled geometry, and more of the long lower red surface survives than in strategy 2; texture, clipped borders and tiny foreign remnants remain.",
+      "comparison": "wall-red-blue/red/comparison.png"
+    },
+    {
+      "wall": "wall-red-blue",
+      "color": "teal",
+      "vsRound4": "better",
+      "vsStrategy2": "same",
+      "reason": "The clipped hemisphere keeps its real curvature instead of flat facets; outline differences from strategy 2 are minor and do not establish a net gain.",
+      "comparison": "wall-red-blue/teal/comparison.png"
+    },
+    {
+      "wall": "wc-render-1",
+      "color": "teal",
+      "vsRound4": "better",
+      "vsStrategy2": "same",
+      "reason": "Real cups and the lower touching cluster survive; both purple carriers are present, one via an explicit colour-mask fallback. Minor label-tail spill and contour roughness offset sharper edges versus strategy 2.",
+      "comparison": "wc-render-1/teal/comparison.png"
+    },
+    {
+      "wall": "wc-render-1",
+      "color": "purple",
+      "vsRound4": "better",
+      "vsStrategy2": "better",
+      "reason": "Photographic concavities remain and smooth volume colour replaces the large foreign-hold hole on the lower wedge; paper improves dark-face separation. Small colour remnants and source texture remain.",
+      "comparison": "wc-render-1/purple/comparison.png"
+    },
+    {
+      "wall": "wc-render-2",
+      "color": "pink",
+      "vsRound4": "better",
+      "vsStrategy2": "better",
+      "reason": "The pink disk retains its source surface and the black carriers are now readable on paper, providing clearer physical context; tiny pink selections still rely on fallback.",
+      "comparison": "wc-render-2/pink/comparison.png"
+    },
+    {
+      "wall": "wc-render-2",
+      "color": "black",
+      "vsRound4": "better",
+      "vsStrategy2": "better",
+      "reason": "Real curved silhouettes replace false faceting and separate clearly from paper; chalk and soft photographed boundaries remain.",
+      "comparison": "wc-render-2/black/comparison.png"
+    },
+    {
+      "wall": "wc-render-3",
+      "color": "green",
+      "vsRound4": "better",
+      "vsStrategy2": "better",
+      "reason": "The narrow central carrier is recovered together with the broad lower support, anchoring formerly floating green holds without the wall-panel false positive; a tiny horizontal carrier and several edge details remain incomplete.",
+      "comparison": "wc-render-3/green/comparison.png"
+    },
+    {
+      "wall": "wc-render-3",
+      "color": "black",
+      "vsRound4": "worse",
+      "vsStrategy2": "same",
+      "reason": "The ambiguous palette entry collapses to one wood-faced dark body on paper; green-tinted/rough regions remain and another earlier dark body is classified grey. Readability improves but ownership changes prevent a net gain.",
+      "comparison": "wc-render-3/black/comparison.png"
+    },
+    {
+      "wall": "wc-render-3",
+      "color": "grey",
+      "vsRound4": "better",
+      "vsStrategy2": "better",
+      "reason": "Central and broad lower support surfaces are now included with photographed shading, improving coverage over both baselines; neutral class boundaries, small green remnants and rough rims persist.",
+      "comparison": "wc-render-3/grey/comparison.png"
+    },
+    {
+      "wall": "wc-render-4",
+      "color": "red",
+      "vsRound4": "better",
+      "vsStrategy2": "better",
+      "reason": "Real rings and the upper grey carrier remain; the rectangular card frame and much of the attached tape tail are gone. The tiny red object on the orange stripe remains unresolved and some neutral ring centres are ambiguous.",
+      "comparison": "wc-render-4/red/comparison.png"
+    }
+  ],
+  "counts": {
+    "vsRound4": {
+      "better": 13,
+      "same": 3,
+      "worse": 3
+    },
+    "vsStrategy2": {
+      "same": 6,
+      "better": 10,
+      "worse": 3
+    }
+  }
+}
