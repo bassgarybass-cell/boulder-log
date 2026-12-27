@@ -1,0 +1,50 @@
+/Users/minji/boulder-codex/strat-C/experiments/export_mobile.py:106: DeprecationWarning: You are using the legacy TorchScript-based ONNX export. Starting in PyTorch 2.9, the new torch.export-based ONNX exporter will be the default. To switch now, set dynamo=True in torch.onnx.export. This new exporter supports features like exporting LLMs with DynamicCache. We encourage you to try it and share feedback to help improve the experience. Learn more about the new export logic: https://pytorch.org/docs/stable/onnx_dynamo.html. For exporting control flow: https://pytorch.org/tutorials/beginner/onnx/export_control_flow_model_to_onnx_tutorial.html.
+  torch.onnx.export(module, args, str(onnx_path), opset_version=17,
+Torch version 2.8.0 has not been tested with coremltools. You may run into unexpected errors. Torch 2.7.0 is the most recent version that has been tested.
+Support for converting Torch Script Models is experimental. If possible you should use a traced model for conversion.
+
+Converting PyTorch Frontend ==> MIL Ops:   0%|          | 0/567 [00:00<?, ? ops/s]
+Converting PyTorch Frontend ==> MIL Ops: 100%|█████████▉| 566/567 [00:00<00:00, 12863.31 ops/s]
+
+Running MIL frontend_pytorch pipeline:   0%|          | 0/5 [00:00<?, ? passes/s]
+Running MIL frontend_pytorch pipeline: 100%|██████████| 5/5 [00:00<00:00, 289.38 passes/s]
+
+Running MIL default pipeline:   0%|          | 0/95 [00:00<?, ? passes/s]
+Running MIL default pipeline:  36%|███▌      | 34/95 [00:00<00:00, 302.73 passes/s]
+Running MIL default pipeline:  68%|██████▊   | 65/95 [00:00<00:00, 118.04 passes/s]
+Running MIL default pipeline:  99%|█████████▉| 94/95 [00:00<00:00, 157.96 passes/s]
+Running MIL default pipeline: 100%|██████████| 95/95 [00:00<00:00, 157.59 passes/s]
+
+Running MIL backend_mlprogram pipeline:   0%|          | 0/12 [00:00<?, ? passes/s]
+Running MIL backend_mlprogram pipeline: 100%|██████████| 12/12 [00:00<00:00, 391.25 passes/s]
+encoder {"onnx": {"bytes": 27714564, "max_abs_error": [1.8142163753509521e-06], "mean_abs_error": [6.34060413062798e-08], "warm_cpu_seconds": [0.43318220879882574, 0.4284976664930582, 0.4041222082450986]}, "coreml_fp16": {"bytes": 13956425, "max_abs_error": [0.0020514726638793945], "mean_abs_error": [7.319940050365403e-05], "warm_mac_seconds": [0.023248041979968548, 0.02310708351433277, 0.022734541445970535], "compute_units_requested": "ALL; actual ANE/GPU placement not instrumented"}}
+/Users/minji/boulder-codex/strat-C/experiments/export_mobile.py:106: DeprecationWarning: You are using the legacy TorchScript-based ONNX export. Starting in PyTorch 2.9, the new torch.export-based ONNX exporter will be the default. To switch now, set dynamo=True in torch.onnx.export. This new exporter supports features like exporting LLMs with DynamicCache. We encourage you to try it and share feedback to help improve the experience. Learn more about the new export logic: https://pytorch.org/docs/stable/onnx_dynamo.html. For exporting control flow: https://pytorch.org/tutorials/beginner/onnx/export_control_flow_model_to_onnx_tutorial.html.
+  torch.onnx.export(module, args, str(onnx_path), opset_version=17,
+/Users/minji/boulder-codex/strat-C/.venv/lib/python3.11/site-packages/torch/onnx/_internal/jit_utils.py:309: UserWarning: Constant folding - Only steps=1 can be constant folded for opset >= 10 onnx::Slice op. Constant folding not applied. (Triggered internally at /Users/runner/work/pytorch/pytorch/pytorch/torch/csrc/jit/passes/onnx/constant_fold.cpp:180.)
+  _C._jit_pass_onnx_node_shape_type_inference(node, params_dict, opset_version)
+/Users/minji/boulder-codex/strat-C/.venv/lib/python3.11/site-packages/torch/onnx/utils.py:684: UserWarning: Constant folding - Only steps=1 can be constant folded for opset >= 10 onnx::Slice op. Constant folding not applied. (Triggered internally at /Users/runner/work/pytorch/pytorch/pytorch/torch/csrc/jit/passes/onnx/constant_fold.cpp:180.)
+  _C._jit_pass_onnx_graph_shape_type_inference(
+/Users/minji/boulder-codex/strat-C/.venv/lib/python3.11/site-packages/torch/onnx/utils.py:1154: UserWarning: Constant folding - Only steps=1 can be constant folded for opset >= 10 onnx::Slice op. Constant folding not applied. (Triggered internally at /Users/runner/work/pytorch/pytorch/pytorch/torch/csrc/jit/passes/onnx/constant_fold.cpp:180.)
+  _C._jit_pass_onnx_graph_shape_type_inference(
+2026-10-21 00:23:53.344 python[5038:78516757] 2026-10-21 00:23:53.343142 [W:onnxruntime:, graph.cc:122 MergeShapeInfo] Error merging shape info for output. '/decoder/Concat_output_0' source:{5} target:{6}. Falling back to lenient merge.
+Support for converting Torch Script Models is experimental. If possible you should use a traced model for conversion.
+Tuple detected at graph output. This will be flattened in the converted model.
+
+Converting PyTorch Frontend ==> MIL Ops:   0%|          | 0/698 [00:00<?, ? ops/s]
+Converting PyTorch Frontend ==> MIL Ops: 100%|█████████▉| 696/698 [00:00<00:00, 13952.95 ops/s]
+
+Running MIL frontend_pytorch pipeline:   0%|          | 0/5 [00:00<?, ? passes/s]Saving value type of int64 into a builtin type of int32, might lose precision!
+Saving value type of int64 into a builtin type of int32, might lose precision!
+
+Running MIL frontend_pytorch pipeline: 100%|██████████| 5/5 [00:00<00:00, 311.93 passes/s]
+
+Running MIL default pipeline:   0%|          | 0/95 [00:00<?, ? passes/s]
+Running MIL default pipeline:  18%|█▊        | 17/95 [00:00<00:00, 152.66 passes/s]
+Running MIL default pipeline:  42%|████▏     | 40/95 [00:00<00:00, 194.16 passes/s]
+Running MIL default pipeline:  63%|██████▎   | 60/95 [00:00<00:00, 58.11 passes/s]
+Running MIL default pipeline:  86%|████████▋ | 82/95 [00:00<00:00, 83.44 passes/s]
+Running MIL default pipeline: 100%|██████████| 95/95 [00:01<00:00, 87.88 passes/s]
+
+Running MIL backend_mlprogram pipeline:   0%|          | 0/12 [00:00<?, ? passes/s]
+Running MIL backend_mlprogram pipeline: 100%|██████████| 12/12 [00:00<00:00, 279.07 passes/s]
+decoder {"onnx": {"bytes": 16481628, "max_abs_error": [0.001262664794921875, 4.589557647705078e-06], "mean_abs_error": [8.273106504930183e-05, 7.847945084904495e-07], "warm_cpu_seconds": [0.13173933327198029, 0.1328418329358101, 0.13789070770144463]}, "coreml_fp16": {"bytes": 41830639, "max_abs_error": [0.44081687927246094, 0.011217951774597168], "mean_abs_error": [0.016430681571364403, 0.0018245192477479577], "warm_mac_seconds": [0.018434790894389153, 0.018880000337958336, 0.018903625197708607], "compute_units_requested": "ALL; actual ANE/GPU placement not instrumented"}}

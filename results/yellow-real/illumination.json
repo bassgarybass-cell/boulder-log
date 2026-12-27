@@ -1,0 +1,9 @@
+{
+  "shadowformer_seconds": 1.7795262914150953,
+  "retinex_seconds": 0.005775541998445988,
+  "device": "mps",
+  "shadowformer_parameters": 11372617,
+  "shadowformer_window": 10,
+  "mask": "automatic local luminance envelope; not ground truth",
+  "mask_fraction": 0.18024448182247405
+}

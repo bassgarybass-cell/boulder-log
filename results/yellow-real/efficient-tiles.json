@@ -1,0 +1,10 @@
+{
+  "mode": "efficient-tiles",
+  "seconds": 2.4772042920812964,
+  "parameters": 10223204,
+  "device": "mps",
+  "grid": 12,
+  "predicted_iou_threshold": 0.7,
+  "stability_threshold": 0.85,
+  "mask_count": 20
+}

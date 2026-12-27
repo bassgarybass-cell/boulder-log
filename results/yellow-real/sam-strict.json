@@ -1,0 +1,8 @@
+{
+  "seconds": 5.160945332609117,
+  "mask_count": 14,
+  "parameters": 10223204,
+  "device": "mps",
+  "grid": 20,
+  "queries": 400
+}

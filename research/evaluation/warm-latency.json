@@ -1,0 +1,185 @@
+{
+  "hardware": "Apple M5 Pro, 48 GiB RAM, macOS 26.6.1",
+  "torch": "2.8.0",
+  "numpy": "2.2.6",
+  "threads": 6,
+  "method": "one warm-up then 3 serial synchronized runs, model loading and disk IO excluded",
+  "rows": [
+    {
+      "method": "lsd",
+      "image": "yellow-real",
+      "device": "cpu",
+      "seconds": [
+        0.008288625627756119,
+        0.008107958361506462,
+        0.00813266634941101
+      ],
+      "median_seconds": 0.00813266634941101
+    },
+    {
+      "method": "lsd",
+      "image": "wc-render-3",
+      "device": "cpu",
+      "seconds": [
+        0.013941166922450066,
+        0.0146484998986125,
+        0.014340166933834553
+      ],
+      "median_seconds": 0.014340166933834553
+    },
+    {
+      "method": "elsed",
+      "image": "yellow-real",
+      "device": "cpu",
+      "seconds": [
+        0.0021467087790369987,
+        0.0021139169111847878,
+        0.0019882917404174805
+      ],
+      "median_seconds": 0.0021139169111847878
+    },
+    {
+      "method": "elsed",
+      "image": "wc-render-3",
+      "device": "cpu",
+      "seconds": [
+        0.002002124674618244,
+        0.0020815832540392876,
+        0.001962791197001934
+      ],
+      "median_seconds": 0.002002124674618244
+    },
+    {
+      "method": "deeplsd",
+      "image": "yellow-real",
+      "device": "mps",
+      "seconds": [
+        0.09444245789200068,
+        0.09110791701823473,
+        0.089501291513443
+      ],
+      "median_seconds": 0.09110791701823473
+    },
+    {
+      "method": "deeplsd",
+      "image": "wc-render-3",
+      "device": "mps",
+      "seconds": [
+        0.17105599958449602,
+        0.17461983300745487,
+        0.1758656669408083
+      ],
+      "median_seconds": 0.17461983300745487
+    },
+    {
+      "method": "hawpv3",
+      "image": "yellow-real",
+      "device": "mps",
+      "seconds": [
+        0.05427416693419218,
+        0.05514566693454981,
+        0.0534542091190815
+      ],
+      "median_seconds": 0.05427416693419218
+    },
+    {
+      "method": "hawpv3",
+      "image": "wc-render-3",
+      "device": "mps",
+      "seconds": [
+        0.05285362433642149,
+        0.05194637551903725,
+        0.05647516530007124
+      ],
+      "median_seconds": 0.05285362433642149
+    },
+    {
+      "method": "sold2",
+      "image": "yellow-real",
+      "device": "cpu",
+      "seconds": [
+        0.3831757912412286,
+        0.38178066723048687,
+        0.3827847493812442
+      ],
+      "median_seconds": 0.3827847493812442
+    },
+    {
+      "method": "sold2",
+      "image": "wc-render-3",
+      "device": "cpu",
+      "seconds": [
+        0.6034352080896497,
+        0.6047155829146504,
+        0.6111062504351139
+      ],
+      "median_seconds": 0.6047155829146504
+    },
+    {
+      "method": "shadowformer",
+      "image": "yellow-real",
+      "device": "mps",
+      "seconds": [
+        0.17296750005334616,
+        0.1678217500448227,
+        0.16788520943373442
+      ],
+      "median_seconds": 0.16788520943373442
+    },
+    {
+      "method": "shadowformer",
+      "image": "wc-render-3",
+      "device": "mps",
+      "seconds": [
+        0.37269987538456917,
+        0.3655170416459441,
+        0.36463154200464487
+      ],
+      "median_seconds": 0.3655170416459441
+    },
+    {
+      "method": "efficient12",
+      "image": "yellow-real",
+      "device": "mps",
+      "seconds": [
+        0.636319000273943,
+        0.6130185825750232,
+        0.6148012923076749
+      ],
+      "median_seconds": 0.6148012923076749
+    },
+    {
+      "method": "efficient12",
+      "image": "wc-render-3",
+      "device": "mps",
+      "seconds": [
+        0.700441749766469,
+        0.6993797086179256,
+        0.6894374173134565
+      ],
+      "median_seconds": 0.6993797086179256
+    },
+    {
+      "method": "efficient24",
+      "image": "yellow-real",
+      "device": "mps",
+      "seconds": [
+        2.244193624705076,
+        2.197968916967511,
+        2.19534320756793
+      ],
+      "median_seconds": 2.197968916967511
+    },
+    {
+      "method": "efficient24",
+      "image": "wc-render-3",
+      "device": "mps",
+      "seconds": [
+        2.524249082431197,
+        2.537011374719441,
+        2.5613029999658465
+      ],
+      "median_seconds": 2.537011374719441
+    }
+  ]
+}

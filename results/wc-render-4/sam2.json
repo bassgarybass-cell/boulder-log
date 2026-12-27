@@ -1,0 +1,10 @@
+{
+  "mode": "sam2",
+  "seconds": 2.7247034572064877,
+  "parameters": 38962498,
+  "device": "mps",
+  "grid": 24,
+  "predicted_iou_threshold": 0.7,
+  "stability_threshold": 0.85,
+  "mask_count": 17
+}

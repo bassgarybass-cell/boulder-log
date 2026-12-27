@@ -1,0 +1,43 @@
+{
+  "image": "wc-render-2",
+  "profile": "unsegmented line graph",
+  "method": "deeplsd",
+  "variant": "raw",
+  "gap_pixels": 8.0,
+  "seconds": 0.029237625189125538,
+  "faces": [],
+  "final_line_segments": [],
+  "vanishing_points": [
+    {
+      "homogeneous_xyw": [
+        -623.1741822604577,
+        -595.5058642245035,
+        -0.8555552673720093
+      ],
+      "inliers": [
+        0,
+        1,
+        2
+      ],
+      "mean_angle_degrees": 0.003085818041803294,
+      "support_length_px": 1723.1362589112327,
+      "status": "direction candidate; not calibrated 3D"
+    },
+    {
+      "homogeneous_xyw": [
+        -778.4820570573246,
+        -3.9001763110049126,
+        -0.02817201524589156
+      ],
+      "inliers": [
+        4,
+        5,
+        6
+      ],
+      "mean_angle_degrees": 0.055788226387596625,
+      "support_length_px": 790.0052728521251,
+      "status": "direction candidate; not calibrated 3D"
+    }
+  ],
+  "limitations": "Closed image cells are not semantic volumes or verified physical faces."
+}

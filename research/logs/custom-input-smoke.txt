@@ -1,0 +1,2 @@
+wc-render-4 objects 9 faces 7 wall 4 seconds 0.154
+Wrote /Users/minji/boulder-codex/strat-C/research/build/smoke-new-input/wc-render-4

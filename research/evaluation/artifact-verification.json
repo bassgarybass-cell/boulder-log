@@ -1,0 +1,8 @@
+{
+  "status": "passed",
+  "original_images_verified": 7,
+  "successful_detector_runs": 105,
+  "required_profile_image_artifacts": 112,
+  "checkpoint_hashes_verified": 6,
+  "scope": "File/provenance/coordinate checks only; physical reconstruction acceptance failed."
+}

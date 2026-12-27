@@ -1,0 +1,60 @@
+{
+  "device": "Core ML ALL on Mac M5 Pro; NOT phone",
+  "input": [
+    1,
+    1,
+    768,
+    768
+  ],
+  "bytes": 17211991,
+  "max_abs_error": [
+    0.17723894119262695,
+    3.1412293910980225
+  ],
+  "mean_abs_error": [
+    0.0041135502979159355,
+    0.004037553444504738
+  ],
+  "images": [
+    {
+      "image": "wall-banana",
+      "seconds": 0.10301520861685276,
+      "line_count": 310
+    },
+    {
+      "image": "wall-red-blue",
+      "seconds": 0.0806635832414031,
+      "line_count": 290
+    },
+    {
+      "image": "wc-render-1",
+      "seconds": 0.08330575004220009,
+      "line_count": 174
+    },
+    {
+      "image": "wc-render-2",
+      "seconds": 0.08337766770273447,
+      "line_count": 129
+    },
+    {
+      "image": "wc-render-3",
+      "seconds": 0.0836276663467288,
+      "line_count": 213
+    },
+    {
+      "image": "wc-render-4",
+      "seconds": 0.08047570753842592,
+      "line_count": 163
+    },
+    {
+      "image": "yellow-real",
+      "seconds": 0.06003087479621172,
+      "line_count": 153
+    }
+  ],
+  "angle_circular_error_radians": {
+    "mean": 0.0036027980968356133,
+    "p95": 0.006247807294130325,
+    "max": 1.5661954879760742
+  }
+}

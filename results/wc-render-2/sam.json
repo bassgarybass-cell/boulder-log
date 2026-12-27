@@ -1,0 +1,10 @@
+{
+  "seconds": 2.7076322492212057,
+  "mask_count": 16,
+  "parameters": 10223204,
+  "device": "mps",
+  "grid": 24,
+  "queries": 576,
+  "predicted_iou_threshold": 0.7,
+  "stability_threshold": 0.85
+}

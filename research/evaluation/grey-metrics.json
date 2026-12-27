@@ -1,0 +1,543 @@
+{
+  "metric": "3 px distance, 10 degree angle; 100 samples/edge; approximate hand annotation",
+  "caveat": "single known test image; includes occluded edges; not benchmark generalization accuracy",
+  "annotation": {
+    "source": "ref/grey-support-user-annotation.jpg",
+    "purpose": "evaluation only, never reconstruction input",
+    "digitized_reference_xy": [
+      [
+        22.0,
+        144.0
+      ],
+      [
+        287.0,
+        70.0
+      ],
+      [
+        432.0,
+        281.0
+      ],
+      [
+        239.0,
+        489.0
+      ],
+      [
+        15.0,
+        420.0
+      ],
+      [
+        132.0,
+        376.0
+      ]
+    ],
+    "homography_reference_to_raw_crop": [
+      [
+        0.6834130823139118,
+        0.0008033378595171806,
+        47.63514535662759
+      ],
+      [
+        0.03197917162136795,
+        0.6853852493405255,
+        30.740184114385627
+      ],
+      [
+        -7.114385569480916e-06,
+        1.9865439468448505e-06,
+        1.0
+      ]
+    ],
+    "raw_crop_xyxy": [
+      100,
+      1400,
+      500,
+      1810
+    ],
+    "matches": 107,
+    "inliers": 86,
+    "raw_xy": [
+      [
+        162.77778244018555,
+        1530.1223449707031
+      ],
+      [
+        344.2957763671875,
+        1488.0627365112305
+      ],
+      [
+        443.96044921875,
+        1637.7464141845703
+      ],
+      [
+        311.51788330078125,
+        1773.80908203125
+      ],
+      [
+        158.1814079284668,
+        1718.8496704101562
+      ],
+      [
+        238.17428588867188,
+        1692.7225341796875
+      ]
+    ],
+    "expected_faces": 5
+  },
+  "shadow_probe_raw_xy": [
+    [
+      350,
+      1525
+    ],
+    [
+      335,
+      1660
+    ]
+  ],
+  "lines": [
+    {
+      "method": "lsd/raw",
+      "mean_true_edge_coverage": 0.7939999999999999,
+      "outer_edge_coverage": 0.8140000000000001,
+      "inner_edge_coverage": 0.774,
+      "edges_covered_60_percent": 8,
+      "roi_edge_precision": 0.7457817772778402,
+      "shadow_probe_coverage": 1.0,
+      "per_edge_coverage": [
+        1.0,
+        0.78,
+        1.0,
+        1.0,
+        0.29,
+        0.68,
+        0.64,
+        0.57,
+        0.98,
+        1.0
+      ]
+    },
+    {
+      "method": "lsd/retinex",
+      "mean_true_edge_coverage": 0.728,
+      "outer_edge_coverage": 0.818,
+      "inner_edge_coverage": 0.6380000000000001,
+      "edges_covered_60_percent": 7,
+      "roi_edge_precision": 0.7543640897755611,
+      "shadow_probe_coverage": 1.0,
+      "per_edge_coverage": [
+        0.9,
+        0.78,
+        1.0,
+        1.0,
+        0.41,
+        0.68,
+        0.0,
+        0.56,
+        0.98,
+        0.97
+      ]
+    },
+    {
+      "method": "lsd/shadowformer",
+      "mean_true_edge_coverage": 0.544,
+      "outer_edge_coverage": 0.642,
+      "inner_edge_coverage": 0.446,
+      "edges_covered_60_percent": 5,
+      "roi_edge_precision": 0.7242582897033158,
+      "shadow_probe_coverage": 0.0,
+      "per_edge_coverage": [
+        0.98,
+        0.0,
+        0.76,
+        1.0,
+        0.47,
+        0.0,
+        0.0,
+        0.31,
+        1.0,
+        0.92
+      ]
+    },
+    {
+      "method": "elsed/raw",
+      "mean_true_edge_coverage": 0.8300000000000001,
+      "outer_edge_coverage": 0.882,
+      "inner_edge_coverage": 0.7779999999999999,
+      "edges_covered_60_percent": 8,
+      "roi_edge_precision": 0.8123595505617978,
+      "shadow_probe_coverage": 1.0,
+      "per_edge_coverage": [
+        1.0,
+        0.89,
+        1.0,
+        1.0,
+        0.52,
+        0.92,
+        0.66,
+        0.59,
+        0.72,
+        1.0
+      ]
+    },
+    {
+      "method": "elsed/retinex",
+      "mean_true_edge_coverage": 0.776,
+      "outer_edge_coverage": 0.7859999999999999,
+      "inner_edge_coverage": 0.7659999999999999,
+      "edges_covered_60_percent": 8,
+      "roi_edge_precision": 0.7961053837342497,
+      "shadow_probe_coverage": 1.0,
+      "per_edge_coverage": [
+        1.0,
+        0.82,
+        1.0,
+        1.0,
+        0.11,
+        0.76,
+        0.83,
+        0.59,
+        0.65,
+        1.0
+      ]
+    },
+    {
+      "method": "elsed/shadowformer",
+      "mean_true_edge_coverage": 0.475,
+      "outer_edge_coverage": 0.40599999999999997,
+      "inner_edge_coverage": 0.5439999999999999,
+      "edges_covered_60_percent": 5,
+      "roi_edge_precision": 0.8505747126436781,
+      "shadow_probe_coverage": 0.0,
+      "per_edge_coverage": [
+        1.0,
+        0.0,
+        0.0,
+        0.9,
+        0.13,
+        0.0,
+        0.65,
+        0.37,
+        0.7,
+        1.0
+      ]
+    },
+    {
+      "method": "deeplsd/raw",
+      "mean_true_edge_coverage": 0.893,
+      "outer_edge_coverage": 0.9339999999999999,
+      "inner_edge_coverage": 0.852,
+      "edges_covered_60_percent": 9,
+      "roi_edge_precision": 0.9900249376558603,
+      "shadow_probe_coverage": 0.0,
+      "per_edge_coverage": [
+        1.0,
+        0.88,
+        1.0,
+        1.0,
+        0.79,
+        0.89,
+        0.83,
+        0.55,
+        0.99,
+        1.0
+      ]
+    },
+    {
+      "method": "deeplsd/retinex",
+      "mean_true_edge_coverage": 0.892,
+      "outer_edge_coverage": 0.9359999999999999,
+      "inner_edge_coverage": 0.8480000000000001,
+      "edges_covered_60_percent": 9,
+      "roi_edge_precision": 0.9900990099009901,
+      "shadow_probe_coverage": 0.0,
+      "per_edge_coverage": [
+        1.0,
+        0.88,
+        1.0,
+        1.0,
+        0.8,
+        0.89,
+        0.81,
+        0.55,
+        0.99,
+        1.0
+      ]
+    },
+    {
+      "method": "deeplsd/shadowformer",
+      "mean_true_edge_coverage": 0.7310000000000001,
+      "outer_edge_coverage": 0.746,
+      "inner_edge_coverage": 0.716,
+      "edges_covered_60_percent": 8,
+      "roi_edge_precision": 0.8451882845188284,
+      "shadow_probe_coverage": 0.0,
+      "per_edge_coverage": [
+        1.0,
+        0.0,
+        0.91,
+        1.0,
+        0.82,
+        0.76,
+        0.82,
+        0.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "method": "deeplsd/coreml",
+      "mean_true_edge_coverage": 0.893,
+      "outer_edge_coverage": 0.9339999999999999,
+      "inner_edge_coverage": 0.852,
+      "edges_covered_60_percent": 9,
+      "roi_edge_precision": 0.9900373599003736,
+      "shadow_probe_coverage": 0.0,
+      "per_edge_coverage": [
+        1.0,
+        0.88,
+        1.0,
+        1.0,
+        0.79,
+        0.89,
+        0.83,
+        0.55,
+        0.99,
+        1.0
+      ]
+    },
+    {
+      "method": "hawpv3/raw",
+      "mean_true_edge_coverage": 0.5439999999999999,
+      "outer_edge_coverage": 0.774,
+      "inner_edge_coverage": 0.31399999999999995,
+      "edges_covered_60_percent": 5,
+      "roi_edge_precision": 0.7332106715731371,
+      "shadow_probe_coverage": 1.0,
+      "per_edge_coverage": [
+        0.81,
+        1.0,
+        1.0,
+        1.0,
+        0.06,
+        1.0,
+        0.0,
+        0.57,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "method": "hawpv3/retinex",
+      "mean_true_edge_coverage": 0.557,
+      "outer_edge_coverage": 0.8,
+      "inner_edge_coverage": 0.31399999999999995,
+      "edges_covered_60_percent": 5,
+      "roi_edge_precision": 0.748565965583174,
+      "shadow_probe_coverage": 1.0,
+      "per_edge_coverage": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        1.0,
+        0.0,
+        0.57,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "method": "hawpv3/shadowformer",
+      "mean_true_edge_coverage": 0.32399999999999995,
+      "outer_edge_coverage": 0.6479999999999999,
+      "inner_edge_coverage": 0.0,
+      "edges_covered_60_percent": 3,
+      "roi_edge_precision": 0.9455337690631809,
+      "shadow_probe_coverage": 0.0,
+      "per_edge_coverage": [
+        1.0,
+        0.0,
+        0.65,
+        1.0,
+        0.59,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "method": "sold2/raw",
+      "mean_true_edge_coverage": 0.1,
+      "outer_edge_coverage": 0.2,
+      "inner_edge_coverage": 0.0,
+      "edges_covered_60_percent": 1,
+      "roi_edge_precision": 0.9375,
+      "shadow_probe_coverage": 0.0,
+      "per_edge_coverage": [
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "method": "sold2/retinex",
+      "mean_true_edge_coverage": 0.1,
+      "outer_edge_coverage": 0.2,
+      "inner_edge_coverage": 0.0,
+      "edges_covered_60_percent": 1,
+      "roi_edge_precision": 0.9304347826086956,
+      "shadow_probe_coverage": 0.0,
+      "per_edge_coverage": [
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "method": "sold2/shadowformer",
+      "mean_true_edge_coverage": 0.093,
+      "outer_edge_coverage": 0.186,
+      "inner_edge_coverage": 0.0,
+      "edges_covered_60_percent": 1,
+      "roi_edge_precision": 1.0,
+      "shadow_probe_coverage": 0.0,
+      "per_edge_coverage": [
+        0.0,
+        0.0,
+        0.0,
+        0.93,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "method": "mobile",
+      "mean_true_edge_coverage": 0.1,
+      "outer_edge_coverage": 0.2,
+      "inner_edge_coverage": 0.0,
+      "edges_covered_60_percent": 1,
+      "roi_edge_precision": 0.9313725490196079,
+      "shadow_probe_coverage": 0.0,
+      "per_edge_coverage": [
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "method": "reference",
+      "mean_true_edge_coverage": 0.526,
+      "outer_edge_coverage": 0.6,
+      "inner_edge_coverage": 0.45200000000000007,
+      "edges_covered_60_percent": 6,
+      "roi_edge_precision": 0.8533541341653667,
+      "shadow_probe_coverage": 0.0,
+      "per_edge_coverage": [
+        1.0,
+        0.0,
+        1.0,
+        0.0,
+        1.0,
+        0.75,
+        0.6,
+        0.0,
+        0.0,
+        0.91
+      ]
+    },
+    {
+      "method": "reference-sam2",
+      "mean_true_edge_coverage": 0.0,
+      "outer_edge_coverage": 0.0,
+      "inner_edge_coverage": 0.0,
+      "edges_covered_60_percent": 0,
+      "roi_edge_precision": null,
+      "shadow_probe_coverage": 0.0,
+      "per_edge_coverage": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "segmentation": {
+    "sam-strict": {
+      "best_mask_iou": 0.0033686632158409333,
+      "mask_id": 10
+    },
+    "sam": {
+      "best_mask_iou": 0.34798170610459334,
+      "mask_id": 28
+    },
+    "efficient12": {
+      "best_mask_iou": 0.0038625904010519394,
+      "mask_id": 10
+    },
+    "efficient-tiles": {
+      "best_mask_iou": 0.0036193139754873735,
+      "mask_id": 13
+    },
+    "sam2": {
+      "best_mask_iou": 0.0,
+      "mask_id": 0
+    },
+    "coreml12": {
+      "best_mask_iou": 0.0038625904010519394,
+      "mask_id": 11
+    }
+  },
+  "graphs": {
+    "mobile": {
+      "best_object_iou": 0.0038635429510891902,
+      "face_count_of_best_overlap": null,
+      "object_id": null,
+      "five_face_success": false
+    },
+    "reference": {
+      "best_object_iou": 0.348180552793796,
+      "face_count_of_best_overlap": 2,
+      "object_id": 5,
+      "five_face_success": false
+    },
+    "reference-sam2": {
+      "best_object_iou": 0.0,
+      "face_count_of_best_overlap": null,
+      "object_id": null,
+      "five_face_success": false
+    }
+  }
+}

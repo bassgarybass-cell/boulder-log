@@ -1,0 +1,28 @@
+{
+  "device": "Core ML ALL on Mac M5 Pro; NOT phone",
+  "seconds": 0.2964768325909972,
+  "load_seconds": 0.6106513338163495,
+  "grid": 12,
+  "queries": 144,
+  "decoder_batch": 16,
+  "fp16": true,
+  "predicted_iou_threshold": 0.7,
+  "stability_threshold": 0.85,
+  "pytorch_masks": 13,
+  "pytorch_mask_best_iou": [
+    1.0,
+    0.9999373208658837,
+    0.999967450035805,
+    0.999943947385279,
+    0.9996375936216477,
+    1.0,
+    0.9991482112436116,
+    0.9996012759170654,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.999280748022057
+  ],
+  "mask_count": 13
+}

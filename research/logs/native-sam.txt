@@ -1,0 +1,8 @@
+Torch version 2.8.0 has not been tested with coremltools. You may run into unexpected errors. Torch 2.7.0 is the most recent version that has been tested.
+wall-banana Core ML masks 29 0.407
+wall-red-blue Core ML masks 29 0.287
+wc-render-1 Core ML masks 20 0.348
+wc-render-2 Core ML masks 10 0.37
+wc-render-3 Core ML masks 13 0.296
+wc-render-4 Core ML masks 17 0.347
+yellow-real Core ML masks 15 0.254
