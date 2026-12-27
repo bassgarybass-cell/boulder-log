@@ -1,0 +1,35 @@
+{
+  "selected": [
+    2
+  ],
+  "supports": [],
+  "fallback": [],
+  "detailMasks": 0,
+  "detailPrompts": 4,
+  "detailCrops": 2,
+  "objects": [
+    {
+      "id": "segment-2-0",
+      "segment": 2,
+      "source": "support-prompt",
+      "method": "silhouette",
+      "faces": 3,
+      "bb": [
+        3.0581824449598005,
+        825.4426664476614,
+        118.80906645496046,
+        939.9346975848589
+      ]
+    }
+  ],
+  "background": "charcoal",
+  "timing": {
+    "preparationMs": 9733.340000152588,
+    "geometryMs": 8.550000190734863,
+    "firstRouteMs": 9741.890000343323,
+    "detailMs": 2053.409999847412
+  },
+  "warnings": [
+    "Containment is not proof of physical support; unresolved topology remains flat."
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "comparison": "round-2 corrected yellow versus final round-3 corrected yellow, generated IDs removed",
+  "round2": "../out-codex-2/after/geo-output.json",
+  "round3": "yellow-regression/geo-output.json",
+  "identicalShapes": true,
+  "shapeCount": 15,
+  "round2NormalizedSHA256": "a1df54e58724c19d052a1dbf820b956cb1f33b2091695be6e10f3e5fcd959153",
+  "round3NormalizedSHA256": "a1df54e58724c19d052a1dbf820b956cb1f33b2091695be6e10f3e5fcd959153"
+}

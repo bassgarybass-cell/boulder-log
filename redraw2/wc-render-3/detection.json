@@ -1,0 +1,58 @@
+{
+  "depthMs": 692.5300006866455,
+  "light": {
+    "direction": [
+      -0.7071067811865476,
+      -0.7071067811865476
+    ],
+    "confidence": 0.15,
+    "samples": 0
+  },
+  "inventory": {
+    "rejected": [
+      {
+        "id": 9,
+        "reason": "insufficient chromatic material inside mask",
+        "purity": 0.18181818181818182
+      }
+    ],
+    "recovered": [],
+    "reassigned": [
+      {
+        "id": 15,
+        "from": "grey",
+        "to": "black"
+      }
+    ],
+    "adjacent": []
+  },
+  "w": 942,
+  "h": 943,
+  "timing": {
+    "embeddingMs": 958.7650003433228,
+    "amgMs": 5167.574999809265,
+    "assignmentMs": 218.97999954223633,
+    "preparationMs": 6735.425000190735
+  },
+  "detailMs": 80.9099988937378,
+  "details": [],
+  "detailPrompts": 0,
+  "detailCrops": 0,
+  "cacheHit": true,
+  "cacheMs": 0.5300006866455078,
+  "palette": [
+    {
+      "name": "green",
+      "hex": "#4d9149",
+      "count": 13,
+      "volumes": 0
+    }
+  ],
+  "amg": {
+    "gridPrompts": 64,
+    "extraPrompts": 12,
+    "supportPrompts": 85,
+    "decoderMs": 5063.9699993133545,
+    "rawCandidates": 483
+  }
+}

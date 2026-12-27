@@ -1,0 +1,30 @@
+{
+  "w": 942,
+  "h": 943,
+  "timing": {
+    "embeddingMs": 1111.6999998092651,
+    "amgMs": 10049.614999771118,
+    "assignmentMs": 111.98000049591064,
+    "preparationMs": 11662.784999847412
+  },
+  "palette": [
+    {
+      "name": "pink",
+      "hex": "#f42c6c",
+      "count": 4,
+      "volumes": 0
+    },
+    {
+      "name": "black",
+      "hex": "#212122",
+      "count": 3,
+      "volumes": 1
+    }
+  ],
+  "amg": {
+    "gridPrompts": 256,
+    "extraPrompts": 3,
+    "decoderMs": 10043.77499961853,
+    "rawCandidates": 777
+  }
+}

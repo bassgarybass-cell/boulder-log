@@ -1,0 +1,101 @@
+{
+  "selected": [
+    1,
+    15
+  ],
+  "supports": [],
+  "fallback": [],
+  "detailMasks": 0,
+  "detailPrompts": 1,
+  "detailCrops": 1,
+  "objects": [
+    {
+      "id": "segment-1-0",
+      "segment": 1,
+      "source": "grid",
+      "method": "curved",
+      "faces": 3,
+      "bb": [
+        1286.2579510826704,
+        801.1698372568935,
+        1436.250025414629,
+        1135.848753107739
+      ],
+      "surface": {
+        "kind": "faceted",
+        "straight": 0.8857142857142857,
+        "residual": 0.009969279135705457
+      },
+      "apertures": 0
+    },
+    {
+      "id": "segment-15-0",
+      "segment": 15,
+      "source": "colour-prompt",
+      "method": "fallback",
+      "faces": 1,
+      "bb": [
+        1406.5,
+        1151.5,
+        1435.5,
+        1255.5
+      ],
+      "form": {
+        "form": "uncertain",
+        "confidence": 0.15,
+        "score": 0.07379418063569126,
+        "votes": {
+          "edge": 0.5,
+          "inset": 0.5502898326936522,
+          "polarity": -0.025238536876800072,
+          "lightConfidence": 0.45507148858392227,
+          "depth": -0.1618960388528476,
+          "depthResolved": true
+        },
+        "reason": "insufficient or conflicting inset evidence; mild relief only"
+      },
+      "surface": {
+        "kind": "faceted",
+        "straight": 0.9310344827586207,
+        "residual": 0
+      }
+    }
+  ],
+  "background": "paper",
+  "light": {
+    "direction": [
+      -0.31569922998276706,
+      -0.9488593131693908
+    ],
+    "confidence": 0.45507148858392227,
+    "samples": 5
+  },
+  "inventory": {
+    "rejected": [
+      {
+        "id": 69,
+        "reason": "insufficient chromatic material inside mask",
+        "purity": 0.05806451612903226
+      }
+    ],
+    "recovered": [],
+    "reassigned": [
+      {
+        "id": 50,
+        "from": "grey",
+        "to": "black"
+      }
+    ],
+    "adjacent": []
+  },
+  "depthMs": 523.1300001144409,
+  "timing": {
+    "preparationMs": 9408.685001373291,
+    "geometryMs": 85.71500015258789,
+    "firstRouteMs": 9494.400001525879,
+    "detailMs": 1206.2750005722046
+  },
+  "warnings": [
+    "Containment is not proof of physical support; unresolved topology remains flat."
+  ]
+}

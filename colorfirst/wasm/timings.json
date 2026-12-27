@@ -1,0 +1,44 @@
+{
+  "report": [
+    {
+      "wall": "wc-render-4",
+      "color": "red",
+      "holds": 5,
+      "volumes": 4,
+      "shapes": 10,
+      "round4Ms": 191,
+      "colorFirstMs": 323,
+      "refineMs": 378.11000061035156,
+      "supportsMs": 302.73499965667725,
+      "preparationMs": 8290,
+      "model": {
+        "loadMs": 1301.4750003814697,
+        "depthMs": 715.6900005340576,
+        "linesMs": 1754.329999923706,
+        "totalMs": 3784.3250007629395
+      },
+      "backend": "wasm",
+      "sources": {
+        "depth-soft": 7,
+        "photo-fallback": 3
+      },
+      "confirmation": {
+        "corroborated": 8,
+        "unresolved": 2
+      },
+      "audit": {
+        "evidenceId": "cf1:68338dc3840340de1d76ef7a8b8fd86af3a56b4dcd3640ec82d52be77fd9ede7",
+        "backend": "wasm",
+        "warnings": [],
+        "recoveredPixels": 0,
+        "splits": 0,
+        "recoveredSupports": 1,
+        "rejected": [],
+        "structureSource": "deeplsd-depth"
+      }
+    }
+  ],
+  "errors": [],
+  "sam": true,
+  "realInference": true
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "wall": "yellow-real",
+    "sha256": "9c5553facf3db11252aaa972406fbfdc5e1903483e7dec32bef2093f90222941"
+  },
+  {
+    "wall": "wall-red-blue",
+    "sha256": "d1630273d3eb22b788317c8422ac8617bdd9423937b763ab1f5738b7ca111666"
+  },
+  {
+    "wall": "wc-render-1",
+    "sha256": "dc68ba015e35a382d0675091fa9cd382bc4b70544be1645e8a395fce70d1ac0a"
+  },
+  {
+    "wall": "wc-render-2",
+    "sha256": "a5a8fc1620e8b707364a7c4a06ee07bd753ef4e85bd2e893c311b965d6206d4e"
+  },
+  {
+    "wall": "wc-render-3",
+    "sha256": "96a7ad1c99de2b2d451e7580590504933b8db727749a1cce9d06fec899f785ed"
+  },
+  {
+    "wall": "wc-render-4",
+    "sha256": "dd59e658124df42fdc88d28bee1e5754ae1f51554386cb6007294975398c33aa"
+  }
+]

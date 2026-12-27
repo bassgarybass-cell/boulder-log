@@ -1,0 +1,93 @@
+[
+  {
+    "wall": "yellow-real",
+    "embeddingMs": 1701.590000152588,
+    "amgMs": 6187.550000190735,
+    "inventoryAndDetailMs": 2195.9349994659424,
+    "depthMs": 1141.1500005722046,
+    "firstRouteMs": 11960.625,
+    "colorGeometryMs": [
+      266.82999992370605,
+      43.60499954223633,
+      64.59999942779541,
+      37.875,
+      58.579999923706055
+    ],
+    "cacheMs": 1.619999885559082,
+    "cacheHit": true
+  },
+  {
+    "wall": "wall-red-blue",
+    "embeddingMs": 1028.244999885559,
+    "amgMs": 5962.920000076294,
+    "inventoryAndDetailMs": 1206.2750005722046,
+    "depthMs": 523.1300001144409,
+    "firstRouteMs": 9529.435001373291,
+    "colorGeometryMs": [
+      120.75,
+      64.86499977111816,
+      131.76999950408936,
+      131.02499961853027,
+      120.86000061035156,
+      85.71500015258789
+    ],
+    "cacheMs": 2.8949995040893555,
+    "cacheHit": true
+  },
+  {
+    "wall": "wc-render-1",
+    "embeddingMs": 948.6400003433228,
+    "amgMs": 3634.085000038147,
+    "inventoryAndDetailMs": 65.80000019073486,
+    "depthMs": 681.8699998855591,
+    "firstRouteMs": 6039.349999427795,
+    "colorGeometryMs": [
+      95,
+      79.58500003814697
+    ],
+    "cacheMs": 0.7399997711181641,
+    "cacheHit": true
+  },
+  {
+    "wall": "wc-render-2",
+    "embeddingMs": 958.8599996566772,
+    "amgMs": 3097.715000152588,
+    "inventoryAndDetailMs": 29.58500099182129,
+    "depthMs": 686.6349992752075,
+    "firstRouteMs": 5176.974999427795,
+    "colorGeometryMs": [
+      14.90999984741211,
+      27.244999885559082
+    ],
+    "cacheMs": 0.5999994277954102,
+    "cacheHit": true
+  },
+  {
+    "wall": "wc-render-3",
+    "embeddingMs": 958.7650003433228,
+    "amgMs": 5167.574999809265,
+    "inventoryAndDetailMs": 80.9099988937378,
+    "depthMs": 692.5300006866455,
+    "firstRouteMs": 7633.699999809265,
+    "colorGeometryMs": [
+      124.83500003814697,
+      21.354999542236328,
+      72.86499977111816
+    ],
+    "cacheMs": 0.5300006866455078,
+    "cacheHit": true
+  },
+  {
+    "wall": "wc-render-4",
+    "embeddingMs": 910.8599996566772,
+    "amgMs": 3132.579999923706,
+    "inventoryAndDetailMs": 44.77500057220459,
+    "depthMs": 694.8349990844727,
+    "firstRouteMs": 5276.255000114441,
+    "colorGeometryMs": [
+      139.13500022888184
+    ],
+    "cacheMs": 1.9149999618530273,
+    "cacheHit": true
+  }
+]

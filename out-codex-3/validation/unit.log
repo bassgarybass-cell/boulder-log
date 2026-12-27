@@ -1,0 +1,29 @@
+✔ real yellow route retains its photographed hold inventory across pixel rounding and compression (2498.314792ms)
+✔ phone chrome crop follows image boundaries across sizes; ordinary photos are untouched (12.81975ms)
+✔ large rounded shells have a curved silhouette and smooth shading, without invented facets (75.535667ms)
+✔ pink mounted material and white lettering cannot replace a black supporting volume (37.870875ms)
+✔ ragged occlusions in a triangular mask do not turn a planar wedge into a curved shell (0.338875ms)
+✔ structural lines follow a perspective crease and suppress a broad painted stripe (21.0825ms)
+✔ recovers photo-driven inset geometry: yellow (112.6955ms)
+✔ recovers photo-driven inset geometry: blue, rotated (93.57225ms)
+✔ recovers photo-driven inset geometry: red, rotated (76.486583ms)
+✔ recovers photo-driven inset geometry: neutral grey (65.288167ms)
+✔ separates a merged selection into two substantial instances (147.404417ms)
+✔ flat and noisy materials use bounded broad planes, never a fabricated pocket (135.073833ms)
+✔ grey supporting volumes keep a clean non-pocket partition (37.011333ms)
+✔ separates mounted holds while excluding the tape between them (7.013875ms)
+✔ keeps three differently sized holds in a merged tape selection (6.618083ms)
+✔ removes neutral cast shadow from a chromatic hold without losing its silhouette (5.780584ms)
+✔ chalked edges of wall holds survive while dark cast shadows are removed (5.94275ms)
+✔ knobs require substantial circular evidence, rejecting tiny dots, bevels and neutral logos (182.028625ms)
+✔ a differently coloured mounted hold is not repainted as a same-colour knob (74.280375ms)
+✔ neutral selected holds survive material cleanup (8.058375ms)
+✔ invalid or empty polygons do not crash the worker (5.411334ms)
+ℹ tests 21
+ℹ suites 0
+ℹ pass 21
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 2722.507792

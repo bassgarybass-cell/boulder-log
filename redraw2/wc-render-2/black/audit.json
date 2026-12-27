@@ -1,0 +1,116 @@
+{
+  "selected": [
+    2,
+    5,
+    6,
+    7
+  ],
+  "supports": [],
+  "fallback": [],
+  "detailMasks": 0,
+  "detailPrompts": 0,
+  "detailCrops": 0,
+  "objects": [
+    {
+      "id": "segment-6-0",
+      "segment": 6,
+      "source": "grid",
+      "method": "curved",
+      "faces": 3,
+      "bb": [
+        547.4513576631178,
+        444.36590374911117,
+        641.9569582149891,
+        594.2329296340589
+      ],
+      "surface": {
+        "kind": "curved",
+        "straight": 0.39849624060150374,
+        "residual": 0.20632899175955025
+      },
+      "apertures": 0
+    },
+    {
+      "id": "segment-7-0",
+      "segment": 7,
+      "source": "colour-prompt",
+      "method": "curved",
+      "faces": 3,
+      "bb": [
+        131.28191376407256,
+        545.53162715089,
+        251.3192147425535,
+        590.897824386794
+      ],
+      "surface": {
+        "kind": "curved",
+        "straight": 0.6133333333333333,
+        "residual": 0.05228987401822038
+      },
+      "apertures": 0
+    },
+    {
+      "id": "segment-2-0",
+      "segment": 2,
+      "source": "colour-prompt",
+      "method": "curved",
+      "faces": 4,
+      "bb": [
+        296.31585166918774,
+        511.3602487897142,
+        372.5357953219562,
+        609.5360928923507
+      ],
+      "surface": {
+        "kind": "curved",
+        "straight": 0.546875,
+        "residual": 0.041530986301262215
+      },
+      "apertures": 0
+    },
+    {
+      "id": "segment-5-0",
+      "segment": 5,
+      "source": "grid",
+      "method": "curved",
+      "faces": 3,
+      "bb": [
+        378.28057812386754,
+        499.69143205415446,
+        464.3191697869795,
+        587.2439961891615
+      ],
+      "surface": {
+        "kind": "curved",
+        "straight": 0.6721311475409836,
+        "residual": 0.03127178764110463
+      },
+      "apertures": 0
+    }
+  ],
+  "background": "paper",
+  "light": {
+    "direction": [
+      -0.7071067811865476,
+      -0.7071067811865476
+    ],
+    "confidence": 0.15,
+    "samples": 0
+  },
+  "inventory": {
+    "rejected": [],
+    "recovered": [],
+    "reassigned": [],
+    "adjacent": []
+  },
+  "depthMs": 686.6349992752075,
+  "timing": {
+    "preparationMs": 5162.064999580383,
+    "geometryMs": 27.244999885559082,
+    "firstRouteMs": 5189.309999465942,
+    "detailMs": 29.58500099182129
+  },
+  "warnings": [
+    "Containment is not proof of physical support; unresolved topology remains flat."
+  ]
+}

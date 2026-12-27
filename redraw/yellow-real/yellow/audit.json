@@ -1,0 +1,228 @@
+{
+  "selected": [
+    5,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    14,
+    15,
+    21
+  ],
+  "supports": [
+    19
+  ],
+  "fallback": [],
+  "detailMasks": 4,
+  "detailPrompts": 4,
+  "detailCrops": 2,
+  "objects": [
+    {
+      "id": "segment-11-0",
+      "segment": 11,
+      "source": "grid",
+      "method": "pocket",
+      "faces": 13,
+      "bb": [
+        302.296649288463,
+        939.6650852219195,
+        639.7601903236808,
+        1260.803541804367
+      ]
+    },
+    {
+      "id": "segment-7-0",
+      "segment": 7,
+      "source": "grid",
+      "method": "pocket",
+      "faces": 13,
+      "bb": [
+        615.9168794883828,
+        1022.9056006795672,
+        906.5379178759958,
+        1311.7124333602983
+      ]
+    },
+    {
+      "id": "segment-19-0",
+      "segment": 19,
+      "source": "grid",
+      "method": "apex",
+      "faces": 5,
+      "bb": [
+        142.27457368103336,
+        789.7880286855726,
+        416.37673307360996,
+        1061.7343888138732
+      ]
+    },
+    {
+      "id": "segment-14-0",
+      "segment": 14,
+      "source": "colour-prompt",
+      "method": "silhouette",
+      "faces": 3,
+      "bb": [
+        177.7643741916159,
+        347.15529442986406,
+        256.9002383187138,
+        406.20307483978223
+      ]
+    },
+    {
+      "id": "segment-10-0",
+      "segment": 10,
+      "source": "support-prompt",
+      "method": "silhouette",
+      "faces": 3,
+      "bb": [
+        385.6826276247348,
+        446.18526063358973,
+        453.6108301870714,
+        503.2613394923268
+      ]
+    },
+    {
+      "id": "segment-8-0",
+      "segment": 8,
+      "source": "colour-prompt",
+      "method": "silhouette",
+      "faces": 3,
+      "bb": [
+        903.6962908999349,
+        848.9423406301194,
+        964.3151514126417,
+        913.3290051387575
+      ]
+    },
+    {
+      "id": "segment-9-0",
+      "segment": 9,
+      "source": "colour-prompt",
+      "method": "silhouette",
+      "faces": 3,
+      "bb": [
+        420.8388517608019,
+        557.19975188382,
+        483.767845040407,
+        608.0382591493635
+      ]
+    },
+    {
+      "id": "segment-5-0",
+      "segment": 5,
+      "source": "support-prompt",
+      "method": "silhouette",
+      "faces": 3,
+      "bb": [
+        589.4887861811746,
+        632.9161437372538,
+        640.2669133151618,
+        695.0635386130799
+      ]
+    },
+    {
+      "id": "segment-12-0",
+      "segment": 12,
+      "source": "grid",
+      "method": "silhouette",
+      "faces": 3,
+      "bb": [
+        646.6216528571077,
+        619.9864985745813,
+        706.6863768373095,
+        671.2458198284305
+      ]
+    },
+    {
+      "id": "segment-21-0",
+      "segment": 21,
+      "source": "colour-prompt",
+      "method": "silhouette",
+      "faces": 4,
+      "bb": [
+        221.13773393241868,
+        964.8917905183862,
+        265.7990817189307,
+        1002.1349790825466
+      ]
+    },
+    {
+      "id": "segment-15-0",
+      "segment": 15,
+      "source": "support-prompt",
+      "method": "silhouette",
+      "faces": 4,
+      "bb": [
+        206.23871252339674,
+        940.8409902048624,
+        234.25879191463133,
+        968.2214751250541
+      ]
+    },
+    {
+      "id": "detail-7-0",
+      "segment": 7,
+      "source": "local-sam",
+      "method": "silhouette",
+      "faces": 4,
+      "bb": [
+        765.7735884080175,
+        1156.0131594576824,
+        797.6463700768659,
+        1188.2244212717226
+      ]
+    },
+    {
+      "id": "detail-7-1",
+      "segment": 7,
+      "source": "local-sam",
+      "method": "silhouette",
+      "faces": 4,
+      "bb": [
+        687.4598085555161,
+        1122.3046376119942,
+        722.2973596322818,
+        1159.7236294133236
+      ]
+    },
+    {
+      "id": "detail-11-2",
+      "segment": 11,
+      "source": "local-sam",
+      "method": "silhouette",
+      "faces": 4,
+      "bb": [
+        444.1971321741226,
+        1105.8362741511949,
+        485.9988915892703,
+        1142.888909836184
+      ]
+    },
+    {
+      "id": "detail-11-3",
+      "segment": 11,
+      "source": "local-sam",
+      "method": "silhouette",
+      "faces": 4,
+      "bb": [
+        433.9614650752627,
+        996.7973478263436,
+        475.82154836443624,
+        1030.6372785041817
+      ]
+    }
+  ],
+  "background": "charcoal",
+  "timing": {
+    "preparationMs": 9733.340000152588,
+    "geometryMs": 211.69000053405762,
+    "firstRouteMs": 9945.030000686646,
+    "detailMs": 2053.409999847412
+  },
+  "warnings": [
+    "Containment is not proof of physical support; unresolved topology remains flat."
+  ]
+}

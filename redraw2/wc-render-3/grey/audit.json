@@ -1,0 +1,259 @@
+{
+  "selected": [
+    4,
+    6,
+    11,
+    12,
+    19,
+    26,
+    28,
+    32,
+    33
+  ],
+  "supports": [
+    27
+  ],
+  "fallback": [],
+  "detailMasks": 0,
+  "detailPrompts": 0,
+  "detailCrops": 0,
+  "objects": [
+    {
+      "id": "segment-27-0",
+      "segment": 27,
+      "source": "support-prompt",
+      "method": "curved",
+      "faces": 3,
+      "bb": [
+        254.35961089822084,
+        607.8254727328613,
+        469.15144354491105,
+        701.0512579357843
+      ],
+      "surface": {
+        "kind": "curved",
+        "straight": 0.5103448275862069,
+        "residual": 0.04535884083877891
+      },
+      "apertures": 0
+    },
+    {
+      "id": "segment-4-0",
+      "segment": 4,
+      "source": "grid",
+      "method": "apex",
+      "faces": 6,
+      "bb": [
+        619.2902153453163,
+        493.67110548080245,
+        697.9599697324165,
+        620
+      ],
+      "form": {
+        "form": "uncertain",
+        "confidence": 0.15,
+        "score": 0.2402963953537541,
+        "votes": {
+          "edge": 1,
+          "inset": 0.808702803852946,
+          "polarity": 0.00884925874149308,
+          "lightConfidence": 0.15,
+          "depth": -0.4347964984095018,
+          "depthResolved": true
+        },
+        "reason": "insufficient or conflicting inset evidence; mild relief only"
+      },
+      "surface": {
+        "kind": "faceted",
+        "straight": 0.8192771084337349,
+        "residual": 0.016143930311229012
+      }
+    },
+    {
+      "id": "segment-33-0",
+      "segment": 33,
+      "source": "support-prompt",
+      "method": "curved",
+      "faces": 3,
+      "bb": [
+        499.692106130818,
+        363.4496410948862,
+        614.905956392509,
+        492.18568619079093
+      ],
+      "surface": {
+        "kind": "curved",
+        "straight": 0.5,
+        "residual": 0.03989791456125562
+      },
+      "apertures": 0
+    },
+    {
+      "id": "segment-11-0",
+      "segment": 11,
+      "source": "support-prompt",
+      "method": "apex",
+      "faces": 3,
+      "bb": [
+        480.5,
+        194.5,
+        612.0419763520604,
+        386.2984772271365
+      ],
+      "surface": {
+        "kind": "faceted",
+        "straight": 0.8,
+        "residual": 0.019176253413684244
+      }
+    },
+    {
+      "id": "segment-12-0",
+      "segment": 12,
+      "source": "support-prompt",
+      "method": "apex",
+      "faces": 5,
+      "bb": [
+        296.37222344689457,
+        526.8157401392709,
+        398.7835004178876,
+        609.317695942739
+      ],
+      "surface": {
+        "kind": "faceted",
+        "straight": 0.7575757575757576,
+        "residual": 0.02425684181838643
+      }
+    },
+    {
+      "id": "segment-19-0",
+      "segment": 19,
+      "source": "support-prompt",
+      "method": "curved",
+      "faces": 4,
+      "bb": [
+        682.7361706248199,
+        371.37737617867606,
+        765.8891629192003,
+        410.09401508558636
+      ],
+      "surface": {
+        "kind": "faceted",
+        "straight": 0.7647058823529411,
+        "residual": 0.031242237516562084
+      },
+      "apertures": 0
+    },
+    {
+      "id": "segment-28-0",
+      "segment": 28,
+      "source": "support-prompt",
+      "method": "curved",
+      "faces": 5,
+      "bb": [
+        415.2795678312339,
+        647.6532150645262,
+        472.74585911509683,
+        700.8024856185357
+      ],
+      "surface": {
+        "kind": "curved",
+        "straight": 0.9069767441860465,
+        "residual": 0.025827416143870713
+      },
+      "apertures": 0
+    },
+    {
+      "id": "segment-6-0",
+      "segment": 6,
+      "source": "support-prompt",
+      "method": "curved",
+      "faces": 3,
+      "bb": [
+        502.7088757113516,
+        488.69156508652446,
+        531.562500541322,
+        570.9716344488356
+      ],
+      "surface": {
+        "kind": "faceted",
+        "straight": 0.8571428571428571,
+        "residual": 0.03082682097630543
+      },
+      "apertures": 0
+    },
+    {
+      "id": "segment-26-0",
+      "segment": 26,
+      "source": "support-prompt",
+      "method": "curved",
+      "faces": 3,
+      "bb": [
+        253.38425606998862,
+        643.9633087283,
+        328.0094430186413,
+        704.1954572729819
+      ],
+      "surface": {
+        "kind": "curved",
+        "straight": 0.673469387755102,
+        "residual": 0.09996077078603258
+      },
+      "apertures": 0
+    },
+    {
+      "id": "segment-32-0",
+      "segment": 32,
+      "source": "colour-prompt",
+      "method": "silhouette",
+      "faces": 2,
+      "bb": [
+        649.261923955217,
+        530.803565071601,
+        678.6387817405587,
+        584.7125570024892
+      ],
+      "surface": {
+        "kind": "curved",
+        "straight": 0.6,
+        "residual": 0.08979556092923002
+      }
+    }
+  ],
+  "background": "paper",
+  "light": {
+    "direction": [
+      -0.7071067811865476,
+      -0.7071067811865476
+    ],
+    "confidence": 0.15,
+    "samples": 0
+  },
+  "inventory": {
+    "rejected": [
+      {
+        "id": 9,
+        "reason": "insufficient chromatic material inside mask",
+        "purity": 0.18181818181818182
+      }
+    ],
+    "recovered": [],
+    "reassigned": [
+      {
+        "id": 15,
+        "from": "grey",
+        "to": "black"
+      }
+    ],
+    "adjacent": []
+  },
+  "depthMs": 692.5300006866455,
+  "timing": {
+    "preparationMs": 7508.864999771118,
+    "geometryMs": 72.86499977111816,
+    "firstRouteMs": 7581.729999542236,
+    "detailMs": 80.9099988937378
+  },
+  "warnings": [
+    "Containment is not proof of physical support; unresolved topology remains flat."
+  ]
+}

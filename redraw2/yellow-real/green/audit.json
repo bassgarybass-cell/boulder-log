@@ -1,0 +1,139 @@
+{
+  "selected": [
+    1,
+    6,
+    27,
+    28
+  ],
+  "supports": [
+    29
+  ],
+  "fallback": [
+    28
+  ],
+  "detailMasks": 0,
+  "detailPrompts": 4,
+  "detailCrops": 2,
+  "objects": [
+    {
+      "id": "segment-29-0",
+      "segment": 29,
+      "source": "support-prompt",
+      "method": "curved",
+      "faces": 3,
+      "bb": [
+        949.3998676709114,
+        1038.3629067757622,
+        1116.4513774874983,
+        1333.0141318446606
+      ],
+      "surface": {
+        "kind": "faceted",
+        "straight": 0.743801652892562,
+        "residual": 0.013291756702551852
+      },
+      "apertures": 0
+    },
+    {
+      "id": "segment-1-0",
+      "segment": 1,
+      "source": "colour-prompt",
+      "method": "curved",
+      "faces": 3,
+      "bb": [
+        1110.1029457680324,
+        939.9902242468228,
+        1155.9790560587207,
+        1026.6189900195054
+      ],
+      "surface": {
+        "kind": "faceted",
+        "straight": 0.9230769230769231,
+        "residual": 3.925035275270739e-15
+      },
+      "apertures": 0
+    },
+    {
+      "id": "segment-6-0",
+      "segment": 6,
+      "source": "support-prompt",
+      "method": "silhouette",
+      "faces": 2,
+      "bb": [
+        1129.3818292994047,
+        1343.4504695402302,
+        1156.1548958230019,
+        1412.3747176676036
+      ],
+      "surface": {
+        "kind": "faceted",
+        "straight": 0.8928571428571429,
+        "residual": 2.1356616931795687e-15
+      }
+    },
+    {
+      "id": "segment-28-0",
+      "segment": 28,
+      "source": "colour-fallback",
+      "method": "silhouette",
+      "faces": 2,
+      "bb": [
+        105.1218763998807,
+        358.18758564179916,
+        124.0336655609365,
+        377.0538543698525
+      ],
+      "surface": {
+        "kind": "curved",
+        "straight": 0.7857142857142857,
+        "residual": 0
+      }
+    },
+    {
+      "id": "segment-27-0",
+      "segment": 27,
+      "source": "support-prompt",
+      "method": "silhouette",
+      "faces": 2,
+      "bb": [
+        995.1258881334664,
+        1120.658483688494,
+        1012.4552151327624,
+        1131.8024129050355
+      ],
+      "surface": {
+        "kind": "faceted",
+        "straight": 1,
+        "residual": 5.779804000571469e-17
+      }
+    }
+  ],
+  "background": "paper",
+  "light": {
+    "direction": [
+      0.5635433706896208,
+      -0.8260864781315457
+    ],
+    "confidence": 0.8562565015970324,
+    "samples": 6
+  },
+  "inventory": {
+    "rejected": [],
+    "recovered": [
+      29
+    ],
+    "reassigned": [],
+    "adjacent": []
+  },
+  "depthMs": 1141.1500005722046,
+  "timing": {
+    "preparationMs": 11693.795000076294,
+    "geometryMs": 43.60499954223633,
+    "firstRouteMs": 11737.39999961853,
+    "detailMs": 2195.9349994659424
+  },
+  "warnings": [
+    "Containment is not proof of physical support; unresolved topology remains flat.",
+    "Some selections use colour fallback masks."
+  ]
+}

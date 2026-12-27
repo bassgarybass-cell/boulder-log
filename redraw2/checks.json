@@ -1,0 +1,272 @@
+{
+  "routes": [
+    {
+      "wall": "yellow-real",
+      "color": "yellow",
+      "objects": 15,
+      "vectorOnly": true,
+      "noAutoRoles": true,
+      "noPhotoFrame": true,
+      "background": "paper",
+      "geometryMs": 266.82999992370605
+    },
+    {
+      "wall": "yellow-real",
+      "color": "green",
+      "objects": 5,
+      "vectorOnly": true,
+      "noAutoRoles": true,
+      "noPhotoFrame": true,
+      "background": "paper",
+      "geometryMs": 43.60499954223633
+    },
+    {
+      "wall": "yellow-real",
+      "color": "teal",
+      "objects": 2,
+      "vectorOnly": true,
+      "noAutoRoles": true,
+      "noPhotoFrame": true,
+      "background": "paper",
+      "geometryMs": 64.59999942779541
+    },
+    {
+      "wall": "yellow-real",
+      "color": "pink",
+      "objects": 1,
+      "vectorOnly": true,
+      "noAutoRoles": true,
+      "noPhotoFrame": true,
+      "background": "paper",
+      "geometryMs": 37.875
+    },
+    {
+      "wall": "yellow-real",
+      "color": "grey",
+      "objects": 2,
+      "vectorOnly": true,
+      "noAutoRoles": true,
+      "noPhotoFrame": true,
+      "background": "paper",
+      "geometryMs": 58.579999923706055
+    },
+    {
+      "wall": "wall-red-blue",
+      "color": "pink",
+      "objects": 13,
+      "vectorOnly": true,
+      "noAutoRoles": true,
+      "noPhotoFrame": true,
+      "background": "paper",
+      "geometryMs": 120.75
+    },
+    {
+      "wall": "wall-red-blue",
+      "color": "green",
+      "objects": 5,
+      "vectorOnly": true,
+      "noAutoRoles": true,
+      "noPhotoFrame": true,
+      "background": "paper",
+      "geometryMs": 64.86499977111816
+    },
+    {
+      "wall": "wall-red-blue",
+      "color": "blue",
+      "objects": 8,
+      "vectorOnly": true,
+      "noAutoRoles": true,
+      "noPhotoFrame": true,
+      "background": "paper",
+      "geometryMs": 131.76999950408936
+    },
+    {
+      "wall": "wall-red-blue",
+      "color": "black",
+      "objects": 10,
+      "vectorOnly": true,
+      "noAutoRoles": true,
+      "noPhotoFrame": true,
+      "background": "paper",
+      "geometryMs": 131.02499961853027
+    },
+    {
+      "wall": "wall-red-blue",
+      "color": "red",
+      "objects": 7,
+      "vectorOnly": true,
+      "noAutoRoles": true,
+      "noPhotoFrame": true,
+      "background": "paper",
+      "geometryMs": 120.86000061035156
+    },
+    {
+      "wall": "wall-red-blue",
+      "color": "teal",
+      "objects": 2,
+      "vectorOnly": true,
+      "noAutoRoles": true,
+      "noPhotoFrame": true,
+      "background": "paper",
+      "geometryMs": 85.71500015258789
+    },
+    {
+      "wall": "wc-render-1",
+      "color": "teal",
+      "objects": 11,
+      "vectorOnly": true,
+      "noAutoRoles": true,
+      "noPhotoFrame": true,
+      "background": "paper",
+      "geometryMs": 95
+    },
+    {
+      "wall": "wc-render-1",
+      "color": "purple",
+      "objects": 7,
+      "vectorOnly": true,
+      "noAutoRoles": true,
+      "noPhotoFrame": true,
+      "background": "paper",
+      "geometryMs": 79.58500003814697
+    },
+    {
+      "wall": "wc-render-2",
+      "color": "pink",
+      "objects": 3,
+      "vectorOnly": true,
+      "noAutoRoles": true,
+      "noPhotoFrame": true,
+      "background": "paper",
+      "geometryMs": 14.90999984741211
+    },
+    {
+      "wall": "wc-render-2",
+      "color": "black",
+      "objects": 4,
+      "vectorOnly": true,
+      "noAutoRoles": true,
+      "noPhotoFrame": true,
+      "background": "paper",
+      "geometryMs": 27.244999885559082
+    },
+    {
+      "wall": "wc-render-3",
+      "color": "green",
+      "objects": 21,
+      "vectorOnly": true,
+      "noAutoRoles": true,
+      "noPhotoFrame": true,
+      "background": "paper",
+      "geometryMs": 124.83500003814697
+    },
+    {
+      "wall": "wc-render-3",
+      "color": "black",
+      "objects": 2,
+      "vectorOnly": true,
+      "noAutoRoles": true,
+      "noPhotoFrame": true,
+      "background": "paper",
+      "geometryMs": 21.354999542236328
+    },
+    {
+      "wall": "wc-render-3",
+      "color": "grey",
+      "objects": 10,
+      "vectorOnly": true,
+      "noAutoRoles": true,
+      "noPhotoFrame": true,
+      "background": "paper",
+      "geometryMs": 72.86499977111816
+    },
+    {
+      "wall": "wc-render-4",
+      "color": "red",
+      "objects": 11,
+      "vectorOnly": true,
+      "noAutoRoles": true,
+      "noPhotoFrame": true,
+      "background": "paper",
+      "geometryMs": 139.13500022888184
+    }
+  ],
+  "yellow": {
+    "passed": true,
+    "volumes": [
+      {
+        "id": "segment-11-0",
+        "outerEdges": 6,
+        "innerEdges": 6,
+        "faces": 13,
+        "maxVertexDrift": 0,
+        "confidence": 0.7345986132323538
+      },
+      {
+        "id": "segment-7-0",
+        "outerEdges": 6,
+        "innerEdges": 6,
+        "faces": 13,
+        "maxVertexDrift": 0,
+        "confidence": 0.577772836800005
+      }
+    ],
+    "greyBase": {
+      "faces": 5,
+      "sharedApex": [
+        219.65463112735011,
+        995.6502881467386
+      ]
+    },
+    "grips": [
+      {
+        "id": "detail-7-0",
+        "maskIoU": 1,
+        "contourPoints": 70,
+        "contact": 1.2568960703660055,
+        "tones": [
+          3,
+          0
+        ]
+      },
+      {
+        "id": "detail-7-1",
+        "maskIoU": 1,
+        "contourPoints": 84,
+        "contact": 1.4629644745151134,
+        "tones": [
+          3,
+          0
+        ]
+      },
+      {
+        "id": "detail-11-2",
+        "maskIoU": 1,
+        "contourPoints": 79,
+        "contact": 1.5698911068725052,
+        "tones": [
+          3,
+          0
+        ]
+      },
+      {
+        "id": "detail-11-3",
+        "maskIoU": 1,
+        "contourPoints": 76,
+        "contact": 1.5000842703129902,
+        "tones": [
+          3,
+          0
+        ]
+      }
+    ]
+  },
+  "oldFilesUnchanged": 265,
+  "noPurplePockets": true,
+  "redRingOpenings": true,
+  "rightGreyRecovered": true,
+  "rightGreyOwnership": true,
+  "twoBlackVolumes": true,
+  "falsePinkRejected": true,
+  "allPreparationCachesHit": true
+}

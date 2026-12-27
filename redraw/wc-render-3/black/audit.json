@@ -1,0 +1,35 @@
+{
+  "selected": [
+    17
+  ],
+  "supports": [],
+  "fallback": [],
+  "detailMasks": 0,
+  "detailPrompts": 0,
+  "detailCrops": 0,
+  "objects": [
+    {
+      "id": "segment-17-0",
+      "segment": 17,
+      "source": "colour-prompt",
+      "method": "apex",
+      "faces": 5,
+      "bb": [
+        263.80764939428377,
+        108.82984301395226,
+        412.62413487692334,
+        190.60035727916954
+      ]
+    }
+  ],
+  "background": "paper",
+  "timing": {
+    "preparationMs": 6553.7199993133545,
+    "geometryMs": 11.644999504089355,
+    "firstRouteMs": 6565.364998817444,
+    "detailMs": 0.38000011444091797
+  },
+  "warnings": [
+    "Containment is not proof of physical support; unresolved topology remains flat."
+  ]
+}

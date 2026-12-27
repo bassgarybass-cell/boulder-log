@@ -1,0 +1,13 @@
+{
+  "method": "union of selected volume masks plus 30 px presentation margin",
+  "box": [
+    271,
+    907,
+    939,
+    1345
+  ],
+  "segments": [
+    7,
+    11
+  ]
+}

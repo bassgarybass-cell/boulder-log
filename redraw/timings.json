@@ -1,0 +1,155 @@
+{
+  "environment": {
+    "os": "macOS-26.6.1-arm64-arm-64bit-Mach-O",
+    "node": "v24.19.0"
+  },
+  "scope": "warm model files, one serial observation per photo, original model inference, no downloads/DB/thumb/SVG export in firstRouteMs; colour switch is cached geometry only",
+  "photos": [
+    {
+      "wall": "yellow-real",
+      "firstRouteMs": 9945.030000686646,
+      "embeddingMs": 1613.034999847412,
+      "amgMs": 5635.314999580383,
+      "detailMs": 2053.409999847412,
+      "detailCrops": 2,
+      "detailPrompts": 4,
+      "gridPrompts": 64,
+      "colourPrompts": 10,
+      "supportPrompts": 112,
+      "cacheHit": true,
+      "cacheMs": 1.2950000762939453,
+      "routeGeometryMs": [
+        211.69000053405762,
+        5.385000228881836,
+        30.940000534057617,
+        8.550000190734863,
+        33.125
+      ],
+      "colours": [
+        "yellow",
+        "green",
+        "teal",
+        "pink",
+        "grey"
+      ]
+    },
+    {
+      "wall": "wall-red-blue",
+      "firstRouteMs": 8693.079999923706,
+      "embeddingMs": 959.8800001144409,
+      "amgMs": 5888.154999732971,
+      "detailMs": 1059.545000076294,
+      "detailCrops": 1,
+      "detailPrompts": 1,
+      "gridPrompts": 64,
+      "colourPrompts": 22,
+      "supportPrompts": 105,
+      "cacheHit": true,
+      "cacheMs": 1.9300003051757812,
+      "routeGeometryMs": [
+        97.75,
+        11.225000381469727,
+        55.859999656677246,
+        46.36999988555908,
+        54.545000076293945,
+        83.0649995803833
+      ],
+      "colours": [
+        "pink",
+        "green",
+        "blue",
+        "black",
+        "red",
+        "teal"
+      ]
+    },
+    {
+      "wall": "wc-render-1",
+      "firstRouteMs": 5397.849999427795,
+      "embeddingMs": 954.085000038147,
+      "amgMs": 3763.925000190735,
+      "detailMs": 2.354999542236328,
+      "detailCrops": 0,
+      "detailPrompts": 0,
+      "gridPrompts": 64,
+      "colourPrompts": 10,
+      "supportPrompts": 42,
+      "cacheHit": true,
+      "cacheMs": 0.49499988555908203,
+      "routeGeometryMs": [
+        67.26000022888184,
+        67.78499984741211
+      ],
+      "colours": [
+        "teal",
+        "purple"
+      ]
+    },
+    {
+      "wall": "wc-render-2",
+      "firstRouteMs": 4372.424999237061,
+      "embeddingMs": 956.4099998474121,
+      "amgMs": 2996.954999923706,
+      "detailMs": 0.2649993896484375,
+      "detailCrops": 0,
+      "detailPrompts": 0,
+      "gridPrompts": 64,
+      "colourPrompts": 5,
+      "supportPrompts": 26,
+      "cacheHit": true,
+      "cacheMs": 0.8100004196166992,
+      "routeGeometryMs": [
+        7.979999542236328,
+        8.914999961853027
+      ],
+      "colours": [
+        "pink",
+        "black"
+      ]
+    },
+    {
+      "wall": "wc-render-3",
+      "firstRouteMs": 6676.559999465942,
+      "embeddingMs": 962.6599998474121,
+      "amgMs": 5072.364999771118,
+      "detailMs": 0.38000011444091797,
+      "detailCrops": 0,
+      "detailPrompts": 0,
+      "gridPrompts": 64,
+      "colourPrompts": 12,
+      "supportPrompts": 85,
+      "cacheHit": true,
+      "cacheMs": 0.7250003814697266,
+      "routeGeometryMs": [
+        122.84000015258789,
+        11.644999504089355,
+        77.40499973297119
+      ],
+      "colours": [
+        "green",
+        "black",
+        "grey"
+      ]
+    },
+    {
+      "wall": "wc-render-4",
+      "firstRouteMs": 4419.769999504089,
+      "embeddingMs": 912.4499998092651,
+      "amgMs": 2993.539999961853,
+      "detailMs": 13.079999923706055,
+      "detailCrops": 0,
+      "detailPrompts": 0,
+      "gridPrompts": 64,
+      "colourPrompts": 7,
+      "supportPrompts": 25,
+      "cacheHit": true,
+      "cacheMs": 0.5100002288818359,
+      "routeGeometryMs": [
+        36.05000019073486
+      ],
+      "colours": [
+        "red"
+      ]
+    }
+  ]
+}

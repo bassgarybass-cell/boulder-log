@@ -1,0 +1,52 @@
+{
+  "depthMs": 681.8699998855591,
+  "light": {
+    "direction": [
+      -0.7071067811865476,
+      -0.7071067811865476
+    ],
+    "confidence": 0.15,
+    "samples": 2
+  },
+  "inventory": {
+    "rejected": [],
+    "recovered": [],
+    "reassigned": [],
+    "adjacent": []
+  },
+  "w": 942,
+  "h": 943,
+  "timing": {
+    "embeddingMs": 948.6400003433228,
+    "amgMs": 3634.085000038147,
+    "assignmentMs": 141.10499954223633,
+    "preparationMs": 5196.6799993515015
+  },
+  "detailMs": 65.80000019073486,
+  "details": [],
+  "detailPrompts": 0,
+  "detailCrops": 0,
+  "cacheHit": true,
+  "cacheMs": 0.7399997711181641,
+  "palette": [
+    {
+      "name": "teal",
+      "hex": "#64bdbf",
+      "count": 7,
+      "volumes": 2
+    },
+    {
+      "name": "purple",
+      "hex": "#7c3874",
+      "count": 2,
+      "volumes": 3
+    }
+  ],
+  "amg": {
+    "gridPrompts": 64,
+    "extraPrompts": 10,
+    "supportPrompts": 42,
+    "decoderMs": 3546.079999923706,
+    "rawCandidates": 348
+  }
+}

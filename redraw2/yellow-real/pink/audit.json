@@ -1,0 +1,71 @@
+{
+  "selected": [
+    2
+  ],
+  "supports": [],
+  "fallback": [],
+  "detailMasks": 0,
+  "detailPrompts": 4,
+  "detailCrops": 2,
+  "objects": [
+    {
+      "id": "segment-2-0",
+      "segment": 2,
+      "source": "support-prompt",
+      "method": "fallback",
+      "faces": 1,
+      "bb": [
+        3.3468301527725046,
+        821.7414245135267,
+        118.5,
+        939.5
+      ],
+      "form": {
+        "form": "uncertain",
+        "confidence": 0.15,
+        "score": 0.15891020026379168,
+        "votes": {
+          "edge": 1,
+          "inset": 0.47491365521304485,
+          "polarity": -0.003994951530685853,
+          "lightConfidence": 0.8562565015970324,
+          "depth": -0.05428192288830871,
+          "depthResolved": true
+        },
+        "reason": "insufficient or conflicting inset evidence; mild relief only"
+      },
+      "surface": {
+        "kind": "faceted",
+        "straight": 0.8888888888888888,
+        "residual": 0.013432678216738481
+      }
+    }
+  ],
+  "background": "paper",
+  "light": {
+    "direction": [
+      0.5635433706896208,
+      -0.8260864781315457
+    ],
+    "confidence": 0.8562565015970324,
+    "samples": 6
+  },
+  "inventory": {
+    "rejected": [],
+    "recovered": [
+      29
+    ],
+    "reassigned": [],
+    "adjacent": []
+  },
+  "depthMs": 1141.1500005722046,
+  "timing": {
+    "preparationMs": 11693.795000076294,
+    "geometryMs": 37.875,
+    "firstRouteMs": 11731.670000076294,
+    "detailMs": 2195.9349994659424
+  },
+  "warnings": [
+    "Containment is not proof of physical support; unresolved topology remains flat."
+  ]
+}

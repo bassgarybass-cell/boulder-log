@@ -1,0 +1,70 @@
+{
+  "selected": [
+    1,
+    9,
+    17,
+    18
+  ],
+  "supports": [
+    6
+  ],
+  "fallback": [
+    17,
+    18
+  ],
+  "detailMasks": 0,
+  "detailPrompts": 0,
+  "detailCrops": 0,
+  "objects": [
+    {
+      "id": "segment-6-0",
+      "segment": 6,
+      "source": "grid",
+      "method": "curved",
+      "faces": 3,
+      "bb": [
+        547.4513576631178,
+        444.36590374911117,
+        641.9569582149891,
+        594.2329296340589
+      ]
+    },
+    {
+      "id": "segment-1-0",
+      "segment": 1,
+      "source": "grid",
+      "method": "silhouette",
+      "faces": 2,
+      "bb": [
+        745.2067909719129,
+        131.9374741238562,
+        811.289183413746,
+        208.01515587571456
+      ]
+    },
+    {
+      "id": "segment-9-0",
+      "segment": 9,
+      "source": "colour-prompt",
+      "method": "silhouette",
+      "faces": 3,
+      "bb": [
+        632.385755728008,
+        433.188610969115,
+        637.8574079820186,
+        438.8686835966628
+      ]
+    }
+  ],
+  "background": "paper",
+  "timing": {
+    "preparationMs": 4364.444999694824,
+    "geometryMs": 7.979999542236328,
+    "firstRouteMs": 4372.424999237061,
+    "detailMs": 0.2649993896484375
+  },
+  "warnings": [
+    "Containment is not proof of physical support; unresolved topology remains flat.",
+    "Some selections use colour fallback masks."
+  ]
+}

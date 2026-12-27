@@ -1,0 +1,106 @@
+Failed to load resource: the server responded with a status of 404 (Not Found)
+Verified warm SlimSAM cache: revision 5850ab45f587c112167512ffef949107115e26a0
+[perf] color.detect.worker: 299ms
+[perf] color.detect.total: 312ms
+[perf] sam.load: 678ms
+[perf] sam.embed: 1006ms
+[perf] sam.decode: 2076ms
+[perf] sam.decode: 321ms
+[perf] sam.decode: 1487ms
+[perf] sam.decode: 2211ms
+[perf] sam.embed: 982ms
+[perf] sam.decode: 64ms
+[perf] sam.embed: 939ms
+[perf] sam.decode: 65ms
+yellow-real {
+  embeddingMs: 1701.590000152588,
+  amgMs: 6187.550000190735,
+  assignmentMs: 118.82999992370605,
+  preparationMs: 8356.710000038147
+} detailMs 2195.9349994659424 details 4
+  yellow 15 objects; 4 details; 267 ms
+  green 5 objects; 0 details; 44 ms
+  teal 2 objects; 0 details; 65 ms
+  pink 1 objects; 0 details; 38 ms
+  grey 2 objects; 0 details; 59 ms
+[perf] color.detect.worker: 396ms
+[perf] color.detect.total: 399ms
+[perf] sam.embed: 1011ms
+[perf] sam.decode: 1972ms
+[perf] sam.decode: 645ms
+[perf] sam.decode: 1195ms
+[perf] sam.decode: 2002ms
+[perf] sam.embed: 961ms
+[perf] sam.decode: 27ms
+wall-red-blue {
+  embeddingMs: 1028.244999885559,
+  amgMs: 5962.920000076294,
+  assignmentMs: 235.74499988555908,
+  preparationMs: 7679.2800006866455
+} detailMs 1206.2750005722046 details 0
+  pink 13 objects; 0 details; 121 ms
+  green 5 objects; 0 details; 65 ms
+  blue 8 objects; 0 details; 132 ms
+  black 10 objects; 0 details; 131 ms
+  red 7 objects; 0 details; 121 ms
+  teal 2 objects; 0 details; 86 ms
+[perf] color.detect.worker: 460ms
+[perf] color.detect.total: 463ms
+[perf] sam.embed: 938ms
+[perf] sam.decode: 1973ms
+[perf] sam.decode: 288ms
+[perf] sam.decode: 581ms
+[perf] sam.decode: 704ms
+wc-render-1 {
+  embeddingMs: 948.6400003433228,
+  amgMs: 3634.085000038147,
+  assignmentMs: 141.10499954223633,
+  preparationMs: 5196.6799993515015
+} detailMs 65.80000019073486 details 0
+  teal 11 objects; 0 details; 95 ms
+  purple 7 objects; 0 details; 80 ms
+[perf] color.detect.worker: 284ms
+[perf] color.detect.total: 286ms
+[perf] sam.embed: 947ms
+[perf] sam.decode: 2040ms
+[perf] sam.decode: 160ms
+[perf] sam.decode: 266ms
+[perf] sam.decode: 577ms
+wc-render-2 {
+  embeddingMs: 958.8599996566772,
+  amgMs: 3097.715000152588,
+  assignmentMs: 92.64499950408936,
+  preparationMs: 4445.8449993133545
+} detailMs 29.58500099182129 details 0
+  pink 3 objects; 0 details; 15 ms
+  black 4 objects; 0 details; 27 ms
+[perf] color.detect.worker: 377ms
+[perf] color.detect.total: 380ms
+[perf] sam.embed: 948ms
+[perf] sam.decode: 1981ms
+[perf] sam.decode: 359ms
+[perf] sam.decode: 1118ms
+[perf] sam.decode: 1606ms
+wc-render-3 {
+  embeddingMs: 958.7650003433228,
+  amgMs: 5167.574999809265,
+  assignmentMs: 218.97999954223633,
+  preparationMs: 6735.425000190735
+} detailMs 80.9099988937378 details 0
+  green 21 objects; 0 details; 125 ms
+  black 2 objects; 0 details; 21 ms
+  grey 10 objects; 0 details; 73 ms
+[perf] color.detect.worker: 256ms
+[perf] color.detect.total: 258ms
+[perf] sam.embed: 901ms
+[perf] sam.decode: 2095ms
+[perf] sam.decode: 201ms
+[perf] sam.decode: 507ms
+[perf] sam.decode: 270ms
+wc-render-4 {
+  embeddingMs: 910.8599996566772,
+  amgMs: 3132.579999923706,
+  assignmentMs: 86.21500015258789,
+  preparationMs: 4397.510000228882
+} detailMs 44.77500057220459 details 0
+  red 11 objects; 0 details; 139 ms

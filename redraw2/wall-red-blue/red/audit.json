@@ -1,0 +1,188 @@
+{
+  "selected": [
+    9,
+    12,
+    16,
+    37,
+    43,
+    58,
+    65
+  ],
+  "supports": [],
+  "fallback": [],
+  "detailMasks": 0,
+  "detailPrompts": 1,
+  "detailCrops": 1,
+  "objects": [
+    {
+      "id": "segment-43-0",
+      "segment": 43,
+      "source": "support-prompt",
+      "method": "curved",
+      "faces": 4,
+      "bb": [
+        67.20210074792593,
+        593.3568804594688,
+        508.0758189352458,
+        924.1327283949347
+      ],
+      "surface": {
+        "kind": "curved",
+        "straight": 0.31756756756756754,
+        "residual": 0.06688169431015646
+      },
+      "apertures": 0
+    },
+    {
+      "id": "segment-37-0",
+      "segment": 37,
+      "source": "grid",
+      "method": "curved",
+      "faces": 3,
+      "bb": [
+        130.42335178068154,
+        350.7082183313275,
+        305.9435285132246,
+        798.0810425500729
+      ],
+      "surface": {
+        "kind": "faceted",
+        "straight": 0.6535433070866141,
+        "residual": 0.01954533141292856
+      },
+      "apertures": 0
+    },
+    {
+      "id": "segment-12-0",
+      "segment": 12,
+      "source": "grid",
+      "method": "curved",
+      "faces": 1,
+      "bb": [
+        4.451341047757085,
+        493.9519873028621,
+        101.16245082648932,
+        728.5479904955719
+      ],
+      "surface": {
+        "kind": "faceted",
+        "straight": 0.8714285714285714,
+        "residual": 0.017216894451328613
+      },
+      "apertures": 0
+    },
+    {
+      "id": "segment-16-0",
+      "segment": 16,
+      "source": "colour-prompt",
+      "method": "curved",
+      "faces": 3,
+      "bb": [
+        666.4391312602675,
+        1140.7453275821172,
+        813.4412671429601,
+        1367.425741273592
+      ],
+      "surface": {
+        "kind": "curved",
+        "straight": 0.691358024691358,
+        "residual": 0.03168647639396044
+      },
+      "apertures": 0
+    },
+    {
+      "id": "segment-65-0",
+      "segment": 65,
+      "source": "support-prompt",
+      "method": "curved",
+      "faces": 3,
+      "bb": [
+        215.71904165648897,
+        913.3376482478343,
+        477.6721099983154,
+        1031.249981271685
+      ],
+      "surface": {
+        "kind": "curved",
+        "straight": 0.5164835164835165,
+        "residual": 0.16902141921001831
+      },
+      "apertures": 0
+    },
+    {
+      "id": "segment-58-0",
+      "segment": 58,
+      "source": "support-prompt",
+      "method": "curved",
+      "faces": 4,
+      "bb": [
+        360.3446824103469,
+        996.1448124633171,
+        535.9843820143702,
+        1038.7009913877323
+      ],
+      "surface": {
+        "kind": "curved",
+        "straight": 0.6153846153846154,
+        "residual": 0.07302967433402215
+      },
+      "apertures": 0
+    },
+    {
+      "id": "segment-9-0",
+      "segment": 9,
+      "source": "support-prompt",
+      "method": "curved",
+      "faces": 5,
+      "bb": [
+        558.6020784772389,
+        1098.9145476518142,
+        626.9177623565296,
+        1249.6019151845496
+      ],
+      "surface": {
+        "kind": "faceted",
+        "straight": 0.7674418604651163,
+        "residual": 0.04262849990289012
+      },
+      "apertures": 0
+    }
+  ],
+  "background": "paper",
+  "light": {
+    "direction": [
+      -0.31569922998276706,
+      -0.9488593131693908
+    ],
+    "confidence": 0.45507148858392227,
+    "samples": 5
+  },
+  "inventory": {
+    "rejected": [
+      {
+        "id": 69,
+        "reason": "insufficient chromatic material inside mask",
+        "purity": 0.05806451612903226
+      }
+    ],
+    "recovered": [],
+    "reassigned": [
+      {
+        "id": 50,
+        "from": "grey",
+        "to": "black"
+      }
+    ],
+    "adjacent": []
+  },
+  "depthMs": 523.1300001144409,
+  "timing": {
+    "preparationMs": 9408.685001373291,
+    "geometryMs": 120.86000061035156,
+    "firstRouteMs": 9529.545001983643,
+    "detailMs": 1206.2750005722046
+  },
+  "warnings": [
+    "Containment is not proof of physical support; unresolved topology remains flat."
+  ]
+}

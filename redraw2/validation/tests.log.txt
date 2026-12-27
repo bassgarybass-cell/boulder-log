@@ -1,0 +1,65 @@
+
+> boulder-log@0.0.0 test
+> tsx --test tests/geo/*.test.ts tests/cutout.test.ts
+
+✔ NMS suppresses duplicate masks but retains a tiny hold inside its volume (1.153ms)
+✔ containment hole fill does not close an opening to background (0.617041ms)
+✔ a neutral support is included only for a route it carries (0.347917ms)
+✔ guided alpha is finite, bounded, soft at edges, and opaque in the interior (4.014416ms)
+✔ foreground estimation removes known grey-wall contamination from yellow edge pixels (7.812084ms)
+✔ neutral materials bypass chalk recolouring; opaque texture remains (0.331375ms)
+✔ a point proposal cannot leak a disconnected neighbouring coloured object (0.336334ms)
+✔ a tilted flat wall is unresolved, not relief or a fold (5.844708ms)
+✔ a local dome corroborates material despite wall tilt; tiny holds remain unresolved (9.670959ms)
+✔ depth shading is vector-only and independent of photographic cast shadow (31.727834ms)
+✔ tiny flat prediction noise cannot generate dramatic depth regions (7.005375ms)
+✔ smooth depth never splits a single dome or a broad painted connection (3.339167ms)
+✔ material neck plus two depth bumps can separate touching objects (3.525083ms)
+✔ DeepLSD field proposals retain a real line and depth distinguishes fold from paint (4.641625ms)
+✔ missing inference is explicit and preserves existing selected geometry (0.508958ms)
+✔ neutral support recovery requires colour contrast, relief and an uncovered chromatic hold (17.700167ms)
+✔ vertex-connected ridge models recover different pyramids through crossing cast shadows (351.135958ms)
+✔ a continuing dot lattice and a soft shadow on a flat polygon do not fabricate an apex (172.13775ms)
+✔ integration recovers five faces under changes in location, exposure and occlusion (123.278291ms)
+✔ real yellow route retains its photographed hold inventory across pixel rounding and compression (3109.543417ms)
+✔ TLS recovers straight polygon rims from raster stairs without inflating the shape (4.154209ms)
+✔ rounded and concave silhouettes keep curvature and their non-circular proportions (4.465125ms)
+✔ small grips retain their mask silhouette and use a consistent lit crown and contact shadow (2.03125ms)
+✔ unsupported shadow boundaries never trigger the old arbitrary planar split in redraw (21.918041ms)
+✔ one saved selection spanning two volumes selects both children, not just the centre mask (2.184584ms)
+✔ real yellow masks regenerate straight pockets, five shared-apex faces and four unchanged grip silhouettes (11493.614958ms)
+✔ concavity requires independent coherent inset and recess lighting; depth alone never creates a pocket (0.522416ms)
+✔ surface classifier separates straight polygons from smooth oval and scooped contours (12.8175ms)
+✔ photo light estimate follows the actual opposing gradient and rotates with it (3.720583ms)
+✔ false patch gate rejects dark carrier contamination, pale fallback and thin lettering but preserves chalked grips (0.082542ms)
+✔ curved rendering preserves an enclosed wall opening while omitting small chalk islands (21.318959ms)
+✔ all redraw colours and both viewing modes enforce one paper theme even with a stored charcoal choice (2.515375ms)
+✔ tone-count options change measured bands while preserving the same curved silhouette (53.52675ms)
+✔ phone chrome crop follows image boundaries across sizes; ordinary photos are untouched (15.093ms)
+✔ large rounded shells have a curved silhouette and smooth shading, without invented facets (98.836042ms)
+✔ pink mounted material and white lettering cannot replace a black supporting volume (57.02625ms)
+✔ ragged occlusions in a triangular mask do not turn a planar wedge into a curved shell (0.4975ms)
+✔ structural lines follow a perspective crease and suppress a broad painted stripe (25.9375ms)
+✔ recovers photo-driven inset geometry: yellow (141.250125ms)
+✔ recovers photo-driven inset geometry: blue, rotated (104.220792ms)
+✔ recovers photo-driven inset geometry: red, rotated (90.878209ms)
+✔ recovers photo-driven inset geometry: neutral grey (87.806917ms)
+✔ separates a merged selection into two substantial instances (177.21225ms)
+✔ flat and noisy materials use bounded broad planes, never a fabricated pocket (198.656042ms)
+✔ grey supporting volumes keep a clean non-pocket partition (51.994708ms)
+✔ separates mounted holds while excluding the tape between them (5.567375ms)
+✔ keeps three differently sized holds in a merged tape selection (10.384208ms)
+✔ removes neutral cast shadow from a chromatic hold without losing its silhouette (7.42075ms)
+✔ chalked edges of wall holds survive while dark cast shadows are removed (6.854166ms)
+✔ knobs require substantial circular evidence, rejecting tiny dots, bevels and neutral logos (220.360667ms)
+✔ a differently coloured mounted hold is not repainted as a same-colour knob (90.2715ms)
+✔ neutral selected holds survive material cleanup (11.0415ms)
+✔ invalid or empty polygons do not crash the worker (6.582541ms)
+ℹ tests 53
+ℹ suites 0
+ℹ pass 53
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 11841.666583

@@ -1,0 +1,202 @@
+{
+  "routes": [
+    {
+      "wall": "yellow-real",
+      "color": "yellow",
+      "objects": 15,
+      "vectorOnly": true,
+      "noAutoRoles": true,
+      "noPhotoFrame": true,
+      "background": "charcoal",
+      "geometryMs": 211.69000053405762
+    },
+    {
+      "wall": "yellow-real",
+      "color": "green",
+      "objects": 4,
+      "vectorOnly": true,
+      "noAutoRoles": true,
+      "noPhotoFrame": true,
+      "background": "paper",
+      "geometryMs": 5.385000228881836
+    },
+    {
+      "wall": "yellow-real",
+      "color": "teal",
+      "objects": 2,
+      "vectorOnly": true,
+      "noAutoRoles": true,
+      "noPhotoFrame": true,
+      "background": "charcoal",
+      "geometryMs": 30.940000534057617
+    },
+    {
+      "wall": "yellow-real",
+      "color": "pink",
+      "objects": 1,
+      "vectorOnly": true,
+      "noAutoRoles": true,
+      "noPhotoFrame": true,
+      "background": "charcoal",
+      "geometryMs": 8.550000190734863
+    },
+    {
+      "wall": "yellow-real",
+      "color": "grey",
+      "objects": 1,
+      "vectorOnly": true,
+      "noAutoRoles": true,
+      "noPhotoFrame": true,
+      "background": "charcoal",
+      "geometryMs": 33.125
+    },
+    {
+      "wall": "wall-red-blue",
+      "color": "pink",
+      "objects": 14,
+      "vectorOnly": true,
+      "noAutoRoles": true,
+      "noPhotoFrame": true,
+      "background": "paper",
+      "geometryMs": 97.75
+    },
+    {
+      "wall": "wall-red-blue",
+      "color": "green",
+      "objects": 5,
+      "vectorOnly": true,
+      "noAutoRoles": true,
+      "noPhotoFrame": true,
+      "background": "paper",
+      "geometryMs": 11.225000381469727
+    },
+    {
+      "wall": "wall-red-blue",
+      "color": "blue",
+      "objects": 8,
+      "vectorOnly": true,
+      "noAutoRoles": true,
+      "noPhotoFrame": true,
+      "background": "charcoal",
+      "geometryMs": 55.859999656677246
+    },
+    {
+      "wall": "wall-red-blue",
+      "color": "black",
+      "objects": 9,
+      "vectorOnly": true,
+      "noAutoRoles": true,
+      "noPhotoFrame": true,
+      "background": "paper",
+      "geometryMs": 46.36999988555908
+    },
+    {
+      "wall": "wall-red-blue",
+      "color": "red",
+      "objects": 7,
+      "vectorOnly": true,
+      "noAutoRoles": true,
+      "noPhotoFrame": true,
+      "background": "charcoal",
+      "geometryMs": 54.545000076293945
+    },
+    {
+      "wall": "wall-red-blue",
+      "color": "teal",
+      "objects": 2,
+      "vectorOnly": true,
+      "noAutoRoles": true,
+      "noPhotoFrame": true,
+      "background": "charcoal",
+      "geometryMs": 83.0649995803833
+    },
+    {
+      "wall": "wc-render-1",
+      "color": "teal",
+      "objects": 11,
+      "vectorOnly": true,
+      "noAutoRoles": true,
+      "noPhotoFrame": true,
+      "background": "charcoal",
+      "geometryMs": 67.26000022888184
+    },
+    {
+      "wall": "wc-render-1",
+      "color": "purple",
+      "objects": 7,
+      "vectorOnly": true,
+      "noAutoRoles": true,
+      "noPhotoFrame": true,
+      "background": "paper",
+      "geometryMs": 67.78499984741211
+    },
+    {
+      "wall": "wc-render-2",
+      "color": "pink",
+      "objects": 3,
+      "vectorOnly": true,
+      "noAutoRoles": true,
+      "noPhotoFrame": true,
+      "background": "paper",
+      "geometryMs": 7.979999542236328
+    },
+    {
+      "wall": "wc-render-2",
+      "color": "black",
+      "objects": 4,
+      "vectorOnly": true,
+      "noAutoRoles": true,
+      "noPhotoFrame": true,
+      "background": "paper",
+      "geometryMs": 8.914999961853027
+    },
+    {
+      "wall": "wc-render-3",
+      "color": "green",
+      "objects": 23,
+      "vectorOnly": true,
+      "noAutoRoles": true,
+      "noPhotoFrame": true,
+      "background": "charcoal",
+      "geometryMs": 122.84000015258789
+    },
+    {
+      "wall": "wc-render-3",
+      "color": "black",
+      "objects": 1,
+      "vectorOnly": true,
+      "noAutoRoles": true,
+      "noPhotoFrame": true,
+      "background": "paper",
+      "geometryMs": 11.644999504089355
+    },
+    {
+      "wall": "wc-render-3",
+      "color": "grey",
+      "objects": 11,
+      "vectorOnly": true,
+      "noAutoRoles": true,
+      "noPhotoFrame": true,
+      "background": "charcoal",
+      "geometryMs": 77.40499973297119
+    },
+    {
+      "wall": "wc-render-4",
+      "color": "red",
+      "objects": 11,
+      "vectorOnly": true,
+      "noAutoRoles": true,
+      "noPhotoFrame": true,
+      "background": "charcoal",
+      "geometryMs": 36.05000019073486
+    }
+  ],
+  "yellowFiveFaces": true,
+  "sharedApex": [
+    219.7,
+    995.7
+  ],
+  "realLocalMasks": 4,
+  "additionalModelBytes": 0,
+  "allPreparationCachesHit": true
+}

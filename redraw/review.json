@@ -1,0 +1,138 @@
+{
+  "method": "subjective visual development-set audit; fidelity, inclusion, cleanliness and requested flat-vector form; speed excluded",
+  "routes": [
+    {
+      "wall": "yellow-real",
+      "color": "yellow",
+      "vsRound4": "better",
+      "vsStrategy2": "same",
+      "reason": "Two pocket volumes retain straight fitted rims; the grey carrier has five shared-apex faces. Four mounted grips now have independent real local masks. Cleaner than the cutout, but the worn pale right-rim feature is still absent."
+    },
+    {
+      "wall": "yellow-real",
+      "color": "green",
+      "vsRound4": "same",
+      "vsStrategy2": "better",
+      "reason": "Paper restores the dark clipped green selections. The tiny right-hand hold still lacks its grey carrier, and the pale left false selection remains; round-4 inventory is not improved."
+    },
+    {
+      "wall": "yellow-real",
+      "color": "teal",
+      "vsRound4": "same",
+      "vsStrategy2": "worse",
+      "reason": "The diagonal grip keeps a curved mask silhouette, but the tall clipped body remains too slab-like and loses its photographed curvature. Less faithful than strategy 2."
+    },
+    {
+      "wall": "yellow-real",
+      "color": "pink",
+      "vsRound4": "same",
+      "vsStrategy2": "worse",
+      "reason": "The selected mask redraw is clean, but the photographed crescent recess is filled. Similar simplification to round 4; strategy 2 preserves the scoop more faithfully."
+    },
+    {
+      "wall": "yellow-real",
+      "color": "grey",
+      "vsRound4": "worse",
+      "vsStrategy2": "same",
+      "reason": "The left carrier is cleanly faceted, but the right neutral body selected in round 4 is absent. Different neutral ownership prevents a net gain; this is not a confirmed grey climbing route."
+    },
+    {
+      "wall": "wall-red-blue",
+      "color": "pink",
+      "vsRound4": "worse",
+      "vsStrategy2": "same",
+      "reason": "Recovered dark carriers are visible on paper, but a conspicuous false pink patch occupies part of a carrier and several tiny pink selections are missing. Readability trades against ownership errors."
+    },
+    {
+      "wall": "wall-red-blue",
+      "color": "green",
+      "vsRound4": "better",
+      "vsStrategy2": "same",
+      "reason": "Clipped green forms follow the actual mask curvature more closely than the angular baseline. The vector version is cleaner, while the photograph preserves subtle scoops and shading."
+    },
+    {
+      "wall": "wall-red-blue",
+      "color": "blue",
+      "vsRound4": "better",
+      "vsStrategy2": "same",
+      "reason": "Rounded blue outlines and separate lobes replace several planar approximations. Red supporting material becomes neutral grey by the round-4 convention. Some touching holds remain combined and the large blue bodies are over-smoothed."
+    },
+    {
+      "wall": "wall-red-blue",
+      "color": "black",
+      "vsRound4": "same",
+      "vsStrategy2": "better",
+      "reason": "Paper makes the retained dark objects legible. Neutral wall/shadow fragments still survive and some facets are simplified, so there is no clear improvement over the round-4 inventory."
+    },
+    {
+      "wall": "wall-red-blue",
+      "color": "red",
+      "vsRound4": "same",
+      "vsStrategy2": "worse",
+      "reason": "The central concave gap is preserved rather than filled by one giant wedge, but real fold structure becomes overly smooth or flat. Strategy 2 retains substantially more physical depth."
+    },
+    {
+      "wall": "wall-red-blue",
+      "color": "teal",
+      "vsRound4": "better",
+      "vsStrategy2": "same",
+      "reason": "The clipped shell has a smooth curved rim rather than a flat faceted slab. Silhouette-derived broad shading avoids reproducing photograph lighting, but is less faithful to the actual shell surface."
+    },
+    {
+      "wall": "wc-render-1",
+      "color": "teal",
+      "vsRound4": "better",
+      "vsStrategy2": "same",
+      "reason": "Actual cup and round-hold silhouettes improve on the upper angular approximation, and supporting wedges are retained. The lower touching cluster still has an artificial seam; photographic recesses remain more descriptive."
+    },
+    {
+      "wall": "wc-render-1",
+      "color": "purple",
+      "vsRound4": "worse",
+      "vsStrategy2": "worse",
+      "reason": "Several straight rims and one apex are recovered, but upper wedges acquire false inset-pocket interpretations and the lower wedge remains rounded. Both references describe these planes better."
+    },
+    {
+      "wall": "wc-render-2",
+      "color": "pink",
+      "vsRound4": "same",
+      "vsStrategy2": "same",
+      "reason": "The large pink object and two dark supporting bodies remain readable. The tiny pink inventory is incomplete; clearer neutral supports do not establish a net fidelity improvement."
+    },
+    {
+      "wall": "wc-render-2",
+      "color": "black",
+      "vsRound4": "better",
+      "vsStrategy2": "better",
+      "reason": "Curved black bodies replace false planar facets and remain clear on paper. Chalk is removed from the flat tones. Some touching bodies still share one contour."
+    },
+    {
+      "wall": "wc-render-3",
+      "color": "green",
+      "vsRound4": "better",
+      "vsStrategy2": "same",
+      "reason": "The middle narrow carrier and broad lower support are present, anchoring previously floating green holds. Their irregular/compound masks do not yet yield reliable face topology, and the tiny horizontal carrier remains incomplete."
+    },
+    {
+      "wall": "wc-render-3",
+      "color": "black",
+      "vsRound4": "worse",
+      "vsStrategy2": "worse",
+      "reason": "Only one dark/wood-faced body survives this ambiguous palette entry; the other earlier body is assigned grey. Paper helps contrast but cannot compensate for changed ownership."
+    },
+    {
+      "wall": "wc-render-3",
+      "color": "grey",
+      "vsRound4": "same",
+      "vsStrategy2": "better",
+      "reason": "Middle and broad lower neutral supports are included with clean vector boundaries. Coverage improves over strategy 2, but rounded fragments and uncertain lower-face topology offset the gain over round 4."
+    },
+    {
+      "wall": "wc-render-4",
+      "color": "red",
+      "vsRound4": "worse",
+      "vsStrategy2": "worse",
+      "reason": "The upper carrier and smoother long shell are retained, but the large recessed rings read as generic raised disks. A small attached tape fragment persists, and the tiny red object on the orange stripe is unresolved."
+    }
+  ]
+}

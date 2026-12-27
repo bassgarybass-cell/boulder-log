@@ -1,0 +1,157 @@
+{
+  "method": "subjective visual review of the same 19 frontal development routes; default 3 tones; fidelity, inventory and clean vector form; speed excluded; not independent user acceptance",
+  "routes": [
+    {
+      "wall": "yellow-real",
+      "color": "yellow",
+      "vsRound4": "better",
+      "vsStrategy2": "same",
+      "vsPrevious": "same",
+      "reason": "Both hexagons, thirteen pocket regions per volume, five grey apex faces and four real grip silhouettes are preserved. Pale edge marks are now drawn. The default three-tone reduction loses some subtle face separation; four tones is preferable in the optional comparison."
+    },
+    {
+      "wall": "yellow-real",
+      "color": "green",
+      "vsRound4": "better",
+      "vsStrategy2": "better",
+      "vsPrevious": "better",
+      "reason": "The right neutral carrier now owns its small green hold. Clipped green objects remain readable on paper. The pale false selection at upper left still survives."
+    },
+    {
+      "wall": "yellow-real",
+      "color": "teal",
+      "vsRound4": "better",
+      "vsStrategy2": "same",
+      "vsPrevious": "better",
+      "reason": "The tall clipped body has a smooth rim and measured curved bands instead of a flat slab. Broad photographic illumination still affects these bands; the scoop is not a recovered 3D surface."
+    },
+    {
+      "wall": "yellow-real",
+      "color": "pink",
+      "vsRound4": "same",
+      "vsStrategy2": "worse",
+      "vsPrevious": "same",
+      "reason": "Measured curved bands replace the generic inset silhouette, but the crescent still reads too much like a solid shallow form. Strategy 2 describes the recess more faithfully."
+    },
+    {
+      "wall": "yellow-real",
+      "color": "grey",
+      "vsRound4": "better",
+      "vsStrategy2": "better",
+      "vsPrevious": "better",
+      "reason": "Both neutral bodies are present. The recovered right body has its actual bounded contour, but its internal crease is still drawn as broad smooth shading rather than a fully resolved planar ridge."
+    },
+    {
+      "wall": "wall-red-blue",
+      "color": "pink",
+      "vsRound4": "same",
+      "vsStrategy2": "same",
+      "vsPrevious": "better",
+      "reason": "The large false pink patch is rejected and its genuine small pink child remains. The dark carrier is drawn neutral. Some tiny selections and carrier fragments remain uncertain."
+    },
+    {
+      "wall": "wall-red-blue",
+      "color": "green",
+      "vsRound4": "better",
+      "vsStrategy2": "same",
+      "vsPrevious": "same",
+      "reason": "Curved clipped outlines remain intact. Measured bands follow the large lobes; no clear net improvement over the previous redraw on this route."
+    },
+    {
+      "wall": "wall-red-blue",
+      "color": "blue",
+      "vsRound4": "better",
+      "vsStrategy2": "same",
+      "vsPrevious": "same",
+      "reason": "Same selected outlines and separated lobes; broad measured bands replace generic bands. Some touching objects remain merged, and neutral supporting red material is a deliberate colour convention."
+    },
+    {
+      "wall": "wall-red-blue",
+      "color": "black",
+      "vsRound4": "same",
+      "vsStrategy2": "better",
+      "vsPrevious": "same",
+      "reason": "Paper keeps black material readable and broad bands show some folds. False neutral wall fragments at the lower right remain, so inventory is not a clear improvement."
+    },
+    {
+      "wall": "wall-red-blue",
+      "color": "red",
+      "vsRound4": "same",
+      "vsStrategy2": "worse",
+      "vsPrevious": "better",
+      "reason": "The large concave mask and its actual shading changes are retained rather than rendered as uniformly inset copies. The multi-wedge crease structure is still too smooth, and some bands may describe illumination."
+    },
+    {
+      "wall": "wall-red-blue",
+      "color": "teal",
+      "vsRound4": "better",
+      "vsStrategy2": "same",
+      "vsPrevious": "better",
+      "reason": "The clipped shell now has broad curved shading from the actual surface. The small lower fragment is still separate. Four tones describes the rounded shell more clearly than the three-tone default."
+    },
+    {
+      "wall": "wc-render-1",
+      "color": "teal",
+      "vsRound4": "better",
+      "vsStrategy2": "worse",
+      "vsPrevious": "same",
+      "reason": "The smooth organic objects keep their outlines and more measured tonal variation. The upper cup is still partly polygonal and the lower touching cluster keeps an artificial seam; strategy 2 retains better recess information."
+    },
+    {
+      "wall": "wc-render-1",
+      "color": "purple",
+      "vsRound4": "worse",
+      "vsStrategy2": "worse",
+      "vsPrevious": "better",
+      "reason": "No false pockets survive. The top wedge falls back to a flat straight outline when the evidence conflicts; two lower wedges have supported apex facets. Correct full plane topology remains unresolved."
+    },
+    {
+      "wall": "wc-render-2",
+      "color": "pink",
+      "vsRound4": "same",
+      "vsStrategy2": "same",
+      "vsPrevious": "same",
+      "reason": "The large saturated pink selection remains almost flat, with two neutral carriers. Tiny pink inventory is still incomplete. No clear overall change in fidelity."
+    },
+    {
+      "wall": "wc-render-2",
+      "color": "black",
+      "vsRound4": "better",
+      "vsStrategy2": "same",
+      "vsPrevious": "same",
+      "reason": "Curved outlines remain readable with measured three-tone shading. Joined black bodies and residual chalk-driven variations persist; four tones improves depth but does not fix segmentation."
+    },
+    {
+      "wall": "wc-render-3",
+      "color": "green",
+      "vsRound4": "better",
+      "vsStrategy2": "worse",
+      "vsPrevious": "worse",
+      "reason": "Middle and lower neutral carriers remain, but the broad lower body loses some previous planar readability under smooth bands. Support inclusion is stronger than round 4; face reconstruction remains worse than the photo cutout."
+    },
+    {
+      "wall": "wc-render-3",
+      "color": "black",
+      "vsRound4": "better",
+      "vsStrategy2": "same",
+      "vsPrevious": "better",
+      "reason": "Two separate dark-bodied volumes are now selected: the second was previously labelled grey. Their independent masks are preserved; no artificial split line was added."
+    },
+    {
+      "wall": "wc-render-3",
+      "color": "grey",
+      "vsRound4": "same",
+      "vsStrategy2": "same",
+      "vsPrevious": "worse",
+      "reason": "Reassigning the genuinely dark upper volume to black is consistent, but some larger neutral surfaces are softer and flatter than the previous redraw. The broad lower compound remains unresolved."
+    },
+    {
+      "wall": "wc-render-4",
+      "color": "red",
+      "vsRound4": "better",
+      "vsStrategy2": "same",
+      "vsPrevious": "better",
+      "reason": "The central large ring has two vector openings and reads as a ring rather than a convex disc. The left bowl still loses its small opening, the nearby isolated neutral piece is missing, and the small tape fragment survives."
+    }
+  ]
+}

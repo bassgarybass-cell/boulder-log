@@ -1,0 +1,12 @@
+{
+  "detail": true,
+  "twoPocketVolumes": true,
+  "fourRealMountedMasks": true,
+  "fiveSupportFaces": true,
+  "bothModesSameVectors": true,
+  "vectorOnly": true,
+  "share9x16": true,
+  "styleCacheIsolation": true,
+  "noPageErrors": true,
+  "exportOnly": true
+}

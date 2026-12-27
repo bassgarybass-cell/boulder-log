@@ -1,0 +1,91 @@
+{
+  "selected": [
+    3,
+    4
+  ],
+  "supports": [],
+  "fallback": [],
+  "detailMasks": 0,
+  "detailPrompts": 4,
+  "detailCrops": 2,
+  "objects": [
+    {
+      "id": "segment-4-0",
+      "segment": 4,
+      "source": "grid",
+      "method": "curved",
+      "faces": 3,
+      "bb": [
+        3.046190282886077,
+        206.9537904886987,
+        95.44660137266096,
+        537.5267705146086
+      ],
+      "surface": {
+        "kind": "faceted",
+        "straight": 0.8134328358208955,
+        "residual": 0.013885586939338605
+      },
+      "apertures": 0
+    },
+    {
+      "id": "segment-3-0",
+      "segment": 3,
+      "source": "colour-prompt",
+      "method": "fallback",
+      "faces": 1,
+      "bb": [
+        11.971278819136177,
+        695.9957064494936,
+        129.5,
+        840.5
+      ],
+      "form": {
+        "form": "uncertain",
+        "confidence": 0.15,
+        "score": 0.14139814282432608,
+        "votes": {
+          "edge": 0.6666666666666666,
+          "inset": 0.43667063626880176,
+          "polarity": 0.12517817672181764,
+          "lightConfidence": 0.8562565015970324,
+          "depth": -0.19443217526926246,
+          "depthResolved": true
+        },
+        "reason": "insufficient or conflicting inset evidence; mild relief only"
+      },
+      "surface": {
+        "kind": "faceted",
+        "straight": 0.7894736842105263,
+        "residual": 0.020363667011801048
+      }
+    }
+  ],
+  "background": "paper",
+  "light": {
+    "direction": [
+      0.5635433706896208,
+      -0.8260864781315457
+    ],
+    "confidence": 0.8562565015970324,
+    "samples": 6
+  },
+  "inventory": {
+    "rejected": [],
+    "recovered": [
+      29
+    ],
+    "reassigned": [],
+    "adjacent": []
+  },
+  "depthMs": 1141.1500005722046,
+  "timing": {
+    "preparationMs": 11693.795000076294,
+    "geometryMs": 64.59999942779541,
+    "firstRouteMs": 11758.39499950409,
+    "detailMs": 2195.9349994659424
+  },
+  "warnings": [
+    "Containment is not proof of physical support; unresolved topology remains flat."
+  ]
+}

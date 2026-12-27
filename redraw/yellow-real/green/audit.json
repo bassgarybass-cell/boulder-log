@@ -1,0 +1,80 @@
+{
+  "selected": [
+    1,
+    6,
+    27,
+    28
+  ],
+  "supports": [],
+  "fallback": [
+    28
+  ],
+  "detailMasks": 0,
+  "detailPrompts": 4,
+  "detailCrops": 2,
+  "objects": [
+    {
+      "id": "segment-1-0",
+      "segment": 1,
+      "source": "colour-prompt",
+      "method": "silhouette",
+      "faces": 3,
+      "bb": [
+        1110.1029457680324,
+        939.9902242468228,
+        1155.9790560587207,
+        1026.6189900195054
+      ]
+    },
+    {
+      "id": "segment-6-0",
+      "segment": 6,
+      "source": "support-prompt",
+      "method": "silhouette",
+      "faces": 3,
+      "bb": [
+        1129.3818292994047,
+        1343.4504695402302,
+        1156.1548958230019,
+        1412.3747176676036
+      ]
+    },
+    {
+      "id": "segment-28-0",
+      "segment": 28,
+      "source": "colour-fallback",
+      "method": "silhouette",
+      "faces": 3,
+      "bb": [
+        105.1218763998807,
+        358.18758564179916,
+        124.0336655609365,
+        377.0538543698525
+      ]
+    },
+    {
+      "id": "segment-27-0",
+      "segment": 27,
+      "source": "support-prompt",
+      "method": "silhouette",
+      "faces": 3,
+      "bb": [
+        995.1258881334664,
+        1120.658483688494,
+        1012.4552151327624,
+        1131.8024129050355
+      ]
+    }
+  ],
+  "background": "paper",
+  "timing": {
+    "preparationMs": 9733.340000152588,
+    "geometryMs": 5.385000228881836,
+    "firstRouteMs": 9738.72500038147,
+    "detailMs": 2053.409999847412
+  },
+  "warnings": [
+    "Containment is not proof of physical support; unresolved topology remains flat.",
+    "Some selections use colour fallback masks."
+  ]
+}

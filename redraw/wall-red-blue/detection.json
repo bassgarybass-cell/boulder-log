@@ -1,0 +1,61 @@
+{
+  "w": 1440,
+  "h": 1920,
+  "timing": {
+    "embeddingMs": 959.8800001144409,
+    "amgMs": 5888.154999732971,
+    "assignmentMs": 242.86999988555908,
+    "preparationMs": 7535.784999847412
+  },
+  "detailMs": 1059.545000076294,
+  "details": [],
+  "detailPrompts": 1,
+  "detailCrops": 1,
+  "cacheHit": true,
+  "cacheMs": 1.9300003051757812,
+  "palette": [
+    {
+      "name": "pink",
+      "hex": "#d65677",
+      "count": 8,
+      "volumes": 0
+    },
+    {
+      "name": "green",
+      "hex": "#9ec4a7",
+      "count": 4,
+      "volumes": 0
+    },
+    {
+      "name": "blue",
+      "hex": "#3c70a2",
+      "count": 2,
+      "volumes": 4
+    },
+    {
+      "name": "black",
+      "hex": "#191817",
+      "count": 1,
+      "volumes": 2
+    },
+    {
+      "name": "red",
+      "hex": "#e33d38",
+      "count": 0,
+      "volumes": 4
+    },
+    {
+      "name": "teal",
+      "hex": "#7cb19f",
+      "count": 0,
+      "volumes": 2
+    }
+  ],
+  "amg": {
+    "gridPrompts": 64,
+    "extraPrompts": 22,
+    "supportPrompts": 105,
+    "decoderMs": 5739.019999504089,
+    "rawCandidates": 573
+  }
+}

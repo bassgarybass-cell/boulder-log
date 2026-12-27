@@ -1,0 +1,119 @@
+{
+  "selected": [
+    4,
+    9,
+    11,
+    12,
+    14,
+    15,
+    25
+  ],
+  "supports": [],
+  "fallback": [],
+  "detailMasks": 0,
+  "detailPrompts": 0,
+  "detailCrops": 0,
+  "objects": [
+    {
+      "id": "segment-12-0",
+      "segment": 12,
+      "source": "colour-prompt",
+      "method": "pocket",
+      "faces": 7,
+      "bb": [
+        649.8273646385219,
+        281.772856401343,
+        729.5,
+        391.5
+      ]
+    },
+    {
+      "id": "segment-9-0",
+      "segment": 9,
+      "source": "support-prompt",
+      "method": "fallback",
+      "faces": 1,
+      "bb": [
+        560.5365324656426,
+        265.43205701741533,
+        650.0973350494381,
+        378.86281510206976
+      ]
+    },
+    {
+      "id": "segment-15-0",
+      "segment": 15,
+      "source": "colour-prompt",
+      "method": "pocket",
+      "faces": 13,
+      "bb": [
+        432.23049645390074,
+        359.5,
+        553.5,
+        428.85460992907804
+      ]
+    },
+    {
+      "id": "segment-11-0",
+      "segment": 11,
+      "source": "colour-prompt",
+      "method": "silhouette",
+      "faces": 3,
+      "bb": [
+        341.2952317122528,
+        537.1390919183123,
+        444.7296376593128,
+        593.7320075365872
+      ]
+    },
+    {
+      "id": "segment-25-0",
+      "segment": 25,
+      "source": "grid",
+      "method": "apex",
+      "faces": 5,
+      "bb": [
+        241.06633194601142,
+        488.5,
+        320.39568013374435,
+        570.8147975761947
+      ]
+    },
+    {
+      "id": "segment-4-0",
+      "segment": 4,
+      "source": "support-prompt",
+      "method": "silhouette",
+      "faces": 3,
+      "bb": [
+        418.8257933434088,
+        496.18271044035345,
+        460.78658051273834,
+        527.9005352802793
+      ]
+    },
+    {
+      "id": "segment-14-0",
+      "segment": 14,
+      "source": "support-prompt",
+      "method": "silhouette",
+      "faces": 4,
+      "bb": [
+        311.44230963720844,
+        481.398716106573,
+        364.16565360365075,
+        495.0659117268724
+      ]
+    }
+  ],
+  "background": "paper",
+  "timing": {
+    "preparationMs": 5330.589999198914,
+    "geometryMs": 67.78499984741211,
+    "firstRouteMs": 5398.374999046326,
+    "detailMs": 2.354999542236328
+  },
+  "warnings": [
+    "Containment is not proof of physical support; unresolved topology remains flat."
+  ]
+}

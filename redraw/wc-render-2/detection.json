@@ -1,0 +1,37 @@
+{
+  "w": 942,
+  "h": 943,
+  "timing": {
+    "embeddingMs": 956.4099998474121,
+    "amgMs": 2996.954999923706,
+    "assignmentMs": 94.35499954223633,
+    "preparationMs": 4364.180000305176
+  },
+  "detailMs": 0.2649993896484375,
+  "details": [],
+  "detailPrompts": 0,
+  "detailCrops": 0,
+  "cacheHit": true,
+  "cacheMs": 0.8100004196166992,
+  "palette": [
+    {
+      "name": "pink",
+      "hex": "#f42c6c",
+      "count": 4,
+      "volumes": 0
+    },
+    {
+      "name": "black",
+      "hex": "#212122",
+      "count": 3,
+      "volumes": 1
+    }
+  ],
+  "amg": {
+    "gridPrompts": 64,
+    "extraPrompts": 5,
+    "supportPrompts": 26,
+    "decoderMs": 2942.795000076294,
+    "rawCandidates": 285
+  }
+}

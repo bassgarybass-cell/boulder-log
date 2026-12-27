@@ -1,0 +1,13 @@
+{
+  "method": "union of selected volume and support bounds plus 30 px presentation margin",
+  "box": [
+    112,
+    759,
+    936,
+    1341
+  ],
+  "segments": [
+    7,
+    11
+  ]
+}

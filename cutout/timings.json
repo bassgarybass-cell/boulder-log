@@ -1,0 +1,528 @@
+{
+  "hardware": "Apple M5 Pro",
+  "system": "macOS-26.6.1-arm64-arm-64bit-Mach-O",
+  "backend": "Headless Chrome; WASM q8; verified warm model files; shared desktop under concurrent development load",
+  "routes": [
+    {
+      "wall": "yellow-real",
+      "color": "yellow",
+      "gridPrompts": 256,
+      "extraPrompts": 6,
+      "segments": 25,
+      "selected": [
+        4,
+        5,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        19,
+        24,
+        28
+      ],
+      "supports": [
+        20
+      ],
+      "fallback": [],
+      "timing": {
+        "embeddingMs": 1771.2850008010864,
+        "amgMs": 8803.839999198914,
+        "assignmentMs": 151.91000080108643,
+        "cleanupMs": 977.3149995803833,
+        "totalMs": 12034.114999771118
+      }
+    },
+    {
+      "wall": "yellow-real",
+      "color": "green",
+      "gridPrompts": 256,
+      "extraPrompts": 6,
+      "segments": 25,
+      "selected": [
+        2,
+        7,
+        29,
+        30
+      ],
+      "supports": [],
+      "fallback": [
+        29,
+        30
+      ],
+      "timing": {
+        "embeddingMs": 1771.2850008010864,
+        "amgMs": 8803.839999198914,
+        "assignmentMs": 151.91000080108643,
+        "cleanupMs": 1023.9099998474121,
+        "totalMs": 12080.710000038147
+      }
+    },
+    {
+      "wall": "yellow-real",
+      "color": "teal",
+      "gridPrompts": 256,
+      "extraPrompts": 6,
+      "segments": 25,
+      "selected": [
+        3,
+        6,
+        8,
+        18
+      ],
+      "supports": [],
+      "fallback": [],
+      "timing": {
+        "embeddingMs": 1771.2850008010864,
+        "amgMs": 8803.839999198914,
+        "assignmentMs": 151.91000080108643,
+        "cleanupMs": 1089.204999923706,
+        "totalMs": 12146.005000114441
+      }
+    },
+    {
+      "wall": "yellow-real",
+      "color": "pink",
+      "gridPrompts": 256,
+      "extraPrompts": 6,
+      "segments": 25,
+      "selected": [
+        1
+      ],
+      "supports": [],
+      "fallback": [],
+      "timing": {
+        "embeddingMs": 1771.2850008010864,
+        "amgMs": 8803.839999198914,
+        "assignmentMs": 151.91000080108643,
+        "cleanupMs": 881.6800003051758,
+        "totalMs": 11938.48000049591
+      }
+    },
+    {
+      "wall": "yellow-real",
+      "color": "grey",
+      "gridPrompts": 256,
+      "extraPrompts": 6,
+      "segments": 25,
+      "selected": [
+        20,
+        26
+      ],
+      "supports": [],
+      "fallback": [],
+      "timing": {
+        "embeddingMs": 1771.2850008010864,
+        "amgMs": 8803.839999198914,
+        "assignmentMs": 151.91000080108643,
+        "cleanupMs": 883.9650001525879,
+        "totalMs": 11940.765000343323
+      }
+    },
+    {
+      "wall": "wall-red-blue",
+      "color": "pink",
+      "gridPrompts": 256,
+      "extraPrompts": 13,
+      "segments": 48,
+      "selected": [
+        15,
+        22,
+        31,
+        49,
+        61,
+        69,
+        70,
+        83,
+        84
+      ],
+      "supports": [
+        27,
+        46,
+        47,
+        65
+      ],
+      "fallback": [
+        83,
+        84
+      ],
+      "timing": {
+        "embeddingMs": 1043.670000076294,
+        "amgMs": 9328.75,
+        "assignmentMs": 329.3699998855591,
+        "cleanupMs": 1685,
+        "totalMs": 12889.545000076294
+      }
+    },
+    {
+      "wall": "wall-red-blue",
+      "color": "green",
+      "gridPrompts": 256,
+      "extraPrompts": 13,
+      "segments": 48,
+      "selected": [
+        17,
+        21,
+        23,
+        75
+      ],
+      "supports": [],
+      "fallback": [],
+      "timing": {
+        "embeddingMs": 1043.670000076294,
+        "amgMs": 9328.75,
+        "assignmentMs": 329.3699998855591,
+        "cleanupMs": 1674.3599996566772,
+        "totalMs": 12878.89999961853
+      }
+    },
+    {
+      "wall": "wall-red-blue",
+      "color": "blue",
+      "gridPrompts": 256,
+      "extraPrompts": 13,
+      "segments": 48,
+      "selected": [
+        3,
+        4,
+        5,
+        8,
+        9,
+        11,
+        19,
+        20,
+        36,
+        38,
+        40,
+        45,
+        53,
+        73,
+        82
+      ],
+      "supports": [
+        44,
+        66
+      ],
+      "fallback": [
+        82
+      ],
+      "timing": {
+        "embeddingMs": 1043.670000076294,
+        "amgMs": 9328.75,
+        "assignmentMs": 329.3699998855591,
+        "cleanupMs": 1718.9250001907349,
+        "totalMs": 12923.465000152588
+      }
+    },
+    {
+      "wall": "wall-red-blue",
+      "color": "black",
+      "gridPrompts": 256,
+      "extraPrompts": 13,
+      "segments": 48,
+      "selected": [
+        27,
+        35,
+        46,
+        47,
+        50,
+        63,
+        65,
+        78,
+        81
+      ],
+      "supports": [],
+      "fallback": [
+        81
+      ],
+      "timing": {
+        "embeddingMs": 1043.670000076294,
+        "amgMs": 9328.75,
+        "assignmentMs": 329.3699998855591,
+        "cleanupMs": 1654.789999961853,
+        "totalMs": 12859.329999923706
+      }
+    },
+    {
+      "wall": "wall-red-blue",
+      "color": "red",
+      "gridPrompts": 256,
+      "extraPrompts": 13,
+      "segments": 48,
+      "selected": [
+        2,
+        13,
+        33,
+        44,
+        51,
+        60,
+        66,
+        79
+      ],
+      "supports": [],
+      "fallback": [],
+      "timing": {
+        "embeddingMs": 1043.670000076294,
+        "amgMs": 9328.75,
+        "assignmentMs": 329.3699998855591,
+        "cleanupMs": 1632.4300003051758,
+        "totalMs": 12836.970000267029
+      }
+    },
+    {
+      "wall": "wall-red-blue",
+      "color": "teal",
+      "gridPrompts": 256,
+      "extraPrompts": 13,
+      "segments": 48,
+      "selected": [
+        1,
+        14
+      ],
+      "supports": [],
+      "fallback": [],
+      "timing": {
+        "embeddingMs": 1043.670000076294,
+        "amgMs": 9328.75,
+        "assignmentMs": 329.3699998855591,
+        "cleanupMs": 1418.420000076294,
+        "totalMs": 12622.960000038147
+      }
+    },
+    {
+      "wall": "wc-render-1",
+      "color": "teal",
+      "gridPrompts": 256,
+      "extraPrompts": 5,
+      "segments": 18,
+      "selected": [
+        2,
+        3,
+        5,
+        7,
+        8,
+        13,
+        18,
+        19,
+        21,
+        23
+      ],
+      "supports": [
+        12,
+        20
+      ],
+      "fallback": [],
+      "timing": {
+        "embeddingMs": 1178.2599992752075,
+        "amgMs": 10340.034999847412,
+        "assignmentMs": 330.2400007247925,
+        "cleanupMs": 470.73999977111816,
+        "totalMs": 12866.494999885559
+      }
+    },
+    {
+      "wall": "wc-render-1",
+      "color": "purple",
+      "gridPrompts": 256,
+      "extraPrompts": 5,
+      "segments": 18,
+      "selected": [
+        6,
+        9,
+        10,
+        11,
+        12,
+        16,
+        17,
+        20
+      ],
+      "supports": [],
+      "fallback": [],
+      "timing": {
+        "embeddingMs": 1178.2599992752075,
+        "amgMs": 10340.034999847412,
+        "assignmentMs": 330.2400007247925,
+        "cleanupMs": 413.5200004577637,
+        "totalMs": 12809.275000572205
+      }
+    },
+    {
+      "wall": "wc-render-2",
+      "color": "pink",
+      "gridPrompts": 256,
+      "extraPrompts": 3,
+      "segments": 9,
+      "selected": [
+        1,
+        8,
+        16,
+        17
+      ],
+      "supports": [
+        3,
+        7
+      ],
+      "fallback": [
+        16,
+        17
+      ],
+      "timing": {
+        "embeddingMs": 1111.6999998092651,
+        "amgMs": 10049.614999771118,
+        "assignmentMs": 111.98000049591064,
+        "cleanupMs": 402.61499977111816,
+        "totalMs": 12065.39999961853
+      }
+    },
+    {
+      "wall": "wc-render-2",
+      "color": "black",
+      "gridPrompts": 256,
+      "extraPrompts": 3,
+      "segments": 9,
+      "selected": [
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "supports": [],
+      "fallback": [],
+      "timing": {
+        "embeddingMs": 1111.6999998092651,
+        "amgMs": 10049.614999771118,
+        "assignmentMs": 111.98000049591064,
+        "cleanupMs": 421.73000049591064,
+        "totalMs": 12084.520000457764
+      }
+    },
+    {
+      "wall": "wc-render-3",
+      "color": "green",
+      "gridPrompts": 256,
+      "extraPrompts": 13,
+      "segments": 25,
+      "selected": [
+        6,
+        8,
+        15,
+        16,
+        17,
+        19,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33
+      ],
+      "supports": [
+        5,
+        9,
+        12,
+        13,
+        18,
+        20,
+        21,
+        23,
+        24
+      ],
+      "fallback": [
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33
+      ],
+      "timing": {
+        "embeddingMs": 1268.0100002288818,
+        "amgMs": 11201.224999427795,
+        "assignmentMs": 396.39000034332275,
+        "cleanupMs": 412.4350004196167,
+        "totalMs": 13779.369999885559
+      }
+    },
+    {
+      "wall": "wc-render-3",
+      "color": "black",
+      "gridPrompts": 256,
+      "extraPrompts": 13,
+      "segments": 25,
+      "selected": [
+        5,
+        21,
+        23
+      ],
+      "supports": [],
+      "fallback": [],
+      "timing": {
+        "embeddingMs": 1268.0100002288818,
+        "amgMs": 11201.224999427795,
+        "assignmentMs": 396.39000034332275,
+        "cleanupMs": 384.64499950408936,
+        "totalMs": 13751.579998970032
+      }
+    },
+    {
+      "wall": "wc-render-3",
+      "color": "grey",
+      "gridPrompts": 256,
+      "extraPrompts": 13,
+      "segments": 25,
+      "selected": [
+        9,
+        12,
+        13,
+        18,
+        20
+      ],
+      "supports": [],
+      "fallback": [],
+      "timing": {
+        "embeddingMs": 1268.0100002288818,
+        "amgMs": 11201.224999427795,
+        "assignmentMs": 396.39000034332275,
+        "cleanupMs": 377.9700002670288,
+        "totalMs": 13744.904999732971
+      }
+    },
+    {
+      "wall": "wc-render-4",
+      "color": "red",
+      "gridPrompts": 256,
+      "extraPrompts": 2,
+      "segments": 13,
+      "selected": [
+        1,
+        2,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        15,
+        17
+      ],
+      "supports": [
+        12
+      ],
+      "fallback": [],
+      "timing": {
+        "embeddingMs": 1101.3649997711182,
+        "amgMs": 9934.039999961853,
+        "assignmentMs": 126.27000045776367,
+        "cleanupMs": 408.539999961853,
+        "totalMs": 11999.22500038147
+      }
+    }
+  ]
+}

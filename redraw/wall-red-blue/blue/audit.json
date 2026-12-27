@@ -1,0 +1,138 @@
+{
+  "selected": [
+    4,
+    8,
+    11,
+    48,
+    51,
+    67,
+    72
+  ],
+  "supports": [
+    16,
+    58
+  ],
+  "fallback": [
+    72
+  ],
+  "detailMasks": 0,
+  "detailPrompts": 1,
+  "detailCrops": 1,
+  "objects": [
+    {
+      "id": "segment-48-0",
+      "segment": 48,
+      "source": "support-prompt",
+      "method": "curved",
+      "faces": 3,
+      "bb": [
+        661.4946806094019,
+        148.56503147631884,
+        937.5452239915421,
+        436.5284863390867
+      ]
+    },
+    {
+      "id": "segment-51-0",
+      "segment": 51,
+      "source": "colour-prompt",
+      "method": "curved",
+      "faces": 3,
+      "bb": [
+        678.8641131700325,
+        663.9480549517185,
+        865.7644902734884,
+        961.0962318923321
+      ]
+    },
+    {
+      "id": "segment-8-0",
+      "segment": 8,
+      "source": "grid",
+      "method": "curved",
+      "faces": 3,
+      "bb": [
+        717.1985497788065,
+        1018.3376463409513,
+        987.716973552006,
+        1188.1369200763943
+      ]
+    },
+    {
+      "id": "segment-11-0",
+      "segment": 11,
+      "source": "colour-prompt",
+      "method": "pocket",
+      "faces": 7,
+      "bb": [
+        477.4342773271671,
+        499.5,
+        619.7344104788751,
+        731.1376564265333
+      ]
+    },
+    {
+      "id": "segment-16-0",
+      "segment": 16,
+      "source": "colour-prompt",
+      "method": "curved",
+      "faces": 3,
+      "bb": [
+        666.4391312602675,
+        1140.7453275821172,
+        813.4412671429601,
+        1367.425741273592
+      ]
+    },
+    {
+      "id": "segment-4-0",
+      "segment": 4,
+      "source": "grid",
+      "method": "silhouette",
+      "faces": 3,
+      "bb": [
+        626.8532885933539,
+        349.4066386318778,
+        730.9742455955586,
+        437.03568009198443
+      ]
+    },
+    {
+      "id": "segment-58-0",
+      "segment": 58,
+      "source": "support-prompt",
+      "method": "curved",
+      "faces": 3,
+      "bb": [
+        360.3446824103469,
+        996.1448124633171,
+        535.9843820143702,
+        1038.7009913877323
+      ]
+    },
+    {
+      "id": "segment-67-0",
+      "segment": 67,
+      "source": "support-prompt",
+      "method": "silhouette",
+      "faces": 2,
+      "bb": [
+        776.8643173301825,
+        1256.8643086130032,
+        790.6356542027788,
+        1270.6356454855995
+      ]
+    }
+  ],
+  "background": "charcoal",
+  "timing": {
+    "preparationMs": 8595.329999923706,
+    "geometryMs": 55.859999656677246,
+    "firstRouteMs": 8651.189999580383,
+    "detailMs": 1059.545000076294
+  },
+  "warnings": [
+    "Containment is not proof of physical support; unresolved topology remains flat.",
+    "Some selections use colour fallback masks."
+  ]
+}

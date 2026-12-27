@@ -1,0 +1,176 @@
+{
+  "selected": [
+    1,
+    2,
+    8,
+    10,
+    13,
+    16,
+    19,
+    21,
+    23
+  ],
+  "supports": [
+    11,
+    15
+  ],
+  "fallback": [],
+  "detailMasks": 0,
+  "detailPrompts": 0,
+  "detailCrops": 0,
+  "objects": [
+    {
+      "id": "segment-2-0",
+      "segment": 2,
+      "source": "colour-prompt",
+      "method": "curved",
+      "faces": 3,
+      "bb": [
+        760.6542695953008,
+        289.7229609341344,
+        862.3599501163467,
+        369.0253055602578
+      ]
+    },
+    {
+      "id": "segment-15-0",
+      "segment": 15,
+      "source": "colour-prompt",
+      "method": "pocket",
+      "faces": 13,
+      "bb": [
+        432.23049645390074,
+        359.5,
+        553.5,
+        428.85460992907804
+      ]
+    },
+    {
+      "id": "segment-23-0",
+      "segment": 23,
+      "source": "colour-prompt",
+      "method": "curved",
+      "faces": 3,
+      "bb": [
+        347.833829682262,
+        684.1267747955895,
+        421.21294051941805,
+        749.4671532297003
+      ]
+    },
+    {
+      "id": "segment-1-0",
+      "segment": 1,
+      "source": "grid",
+      "method": "pocket",
+      "faces": 15,
+      "bb": [
+        704.5950236365098,
+        208.5,
+        779.0919554787677,
+        305.49507860841845
+      ]
+    },
+    {
+      "id": "segment-11-0",
+      "segment": 11,
+      "source": "colour-prompt",
+      "method": "apex",
+      "faces": 5,
+      "bb": [
+        340.5,
+        536.5,
+        445.6732433203666,
+        593.694810881714
+      ]
+    },
+    {
+      "id": "segment-8-0",
+      "segment": 8,
+      "source": "support-prompt",
+      "method": "silhouette",
+      "faces": 3,
+      "bb": [
+        193.67057010462884,
+        621.9999844838858,
+        240.58521076372966,
+        683.1707162657482
+      ]
+    },
+    {
+      "id": "segment-21-0",
+      "segment": 21,
+      "source": "support-prompt",
+      "method": "silhouette",
+      "faces": 3,
+      "bb": [
+        329.4626536927043,
+        750.5820936325425,
+        388.0146016802663,
+        797.4154879652558
+      ]
+    },
+    {
+      "id": "segment-16-0",
+      "segment": 16,
+      "source": "grid",
+      "method": "silhouette",
+      "faces": 3,
+      "bb": [
+        157.74957040309388,
+        613.717984478884,
+        203.90652908895103,
+        683.1521608175577
+      ]
+    },
+    {
+      "id": "segment-10-0",
+      "segment": 10,
+      "source": "support-prompt",
+      "method": "silhouette",
+      "faces": 3,
+      "bb": [
+        315.9428486417049,
+        658.546820300262,
+        372.72815717763814,
+        708.4806190807814
+      ]
+    },
+    {
+      "id": "segment-13-0",
+      "segment": 13,
+      "source": "colour-prompt",
+      "method": "silhouette",
+      "faces": 3,
+      "bb": [
+        356.27110697945136,
+        551.8734666507244,
+        408.9594819013255,
+        579.5463908702155
+      ]
+    },
+    {
+      "id": "segment-19-0",
+      "segment": 19,
+      "source": "grid",
+      "method": "silhouette",
+      "faces": 4,
+      "bb": [
+        476.4008458905498,
+        407.4463429272179,
+        539.1838408088487,
+        425.3432769536104
+      ]
+    }
+  ],
+  "background": "charcoal",
+  "timing": {
+    "preparationMs": 5330.589999198914,
+    "geometryMs": 67.26000022888184,
+    "firstRouteMs": 5397.849999427795,
+    "detailMs": 2.354999542236328
+  },
+  "warnings": [
+    "Containment is not proof of physical support; unresolved topology remains flat."
+  ]
+}

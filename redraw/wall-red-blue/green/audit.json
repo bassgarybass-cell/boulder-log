@@ -1,0 +1,91 @@
+{
+  "selected": [
+    6,
+    13,
+    19,
+    60,
+    61
+  ],
+  "supports": [],
+  "fallback": [],
+  "detailMasks": 0,
+  "detailPrompts": 1,
+  "detailCrops": 1,
+  "objects": [
+    {
+      "id": "segment-6-0",
+      "segment": 6,
+      "source": "colour-prompt",
+      "method": "silhouette",
+      "faces": 3,
+      "bb": [
+        43.9519954752177,
+        891.1576672800584,
+        257.13419333228467,
+        1023.5231919078549
+      ]
+    },
+    {
+      "id": "segment-19-0",
+      "segment": 19,
+      "source": "support-prompt",
+      "method": "silhouette",
+      "faces": 5,
+      "bb": [
+        5.856100313854952,
+        1048.1239477254387,
+        172.16728069431286,
+        1143.5680524293628
+      ]
+    },
+    {
+      "id": "segment-60-0",
+      "segment": 60,
+      "source": "colour-prompt",
+      "method": "silhouette",
+      "faces": 3,
+      "bb": [
+        1092.1106389291829,
+        981.4391255396185,
+        1180.9299599239603,
+        1051.233655192183
+      ]
+    },
+    {
+      "id": "segment-13-0",
+      "segment": 13,
+      "source": "support-prompt",
+      "method": "silhouette",
+      "faces": 3,
+      "bb": [
+        3.7628528417553753,
+        1002.6480423974949,
+        62.88415051477038,
+        1038.7499811354792
+      ]
+    },
+    {
+      "id": "segment-61-0",
+      "segment": 61,
+      "source": "support-prompt",
+      "method": "silhouette",
+      "faces": 3,
+      "bb": [
+        1092.0280368326469,
+        1017.6970450820298,
+        1124.8276330462895,
+        1052.1487745338718
+      ]
+    }
+  ],
+  "background": "paper",
+  "timing": {
+    "preparationMs": 8595.329999923706,
+    "geometryMs": 11.225000381469727,
+    "firstRouteMs": 8606.555000305176,
+    "detailMs": 1059.545000076294
+  },
+  "warnings": [
+    "Containment is not proof of physical support; unresolved topology remains flat."
+  ]
+}

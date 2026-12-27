@@ -1,0 +1,119 @@
+{
+  "selected": [
+    9,
+    12,
+    16,
+    37,
+    43,
+    58,
+    65
+  ],
+  "supports": [],
+  "fallback": [],
+  "detailMasks": 0,
+  "detailPrompts": 1,
+  "detailCrops": 1,
+  "objects": [
+    {
+      "id": "segment-43-0",
+      "segment": 43,
+      "source": "support-prompt",
+      "method": "curved",
+      "faces": 3,
+      "bb": [
+        67.20210074792593,
+        593.3568804594688,
+        508.0758189352458,
+        924.1327283949347
+      ]
+    },
+    {
+      "id": "segment-37-0",
+      "segment": 37,
+      "source": "grid",
+      "method": "fallback",
+      "faces": 1,
+      "bb": [
+        131.47244184918438,
+        351.0794892951493,
+        305.78990667932806,
+        783.1095238095238
+      ]
+    },
+    {
+      "id": "segment-12-0",
+      "segment": 12,
+      "source": "grid",
+      "method": "fallback",
+      "faces": 1,
+      "bb": [
+        4.499999999999996,
+        489.3801656102307,
+        102.24121182082754,
+        734.7937689208748
+      ]
+    },
+    {
+      "id": "segment-16-0",
+      "segment": 16,
+      "source": "colour-prompt",
+      "method": "curved",
+      "faces": 3,
+      "bb": [
+        666.4391312602675,
+        1140.7453275821172,
+        813.4412671429601,
+        1367.425741273592
+      ]
+    },
+    {
+      "id": "segment-65-0",
+      "segment": 65,
+      "source": "support-prompt",
+      "method": "silhouette",
+      "faces": 2,
+      "bb": [
+        215.71904165648897,
+        913.3376482478343,
+        477.6721099983154,
+        1031.249981271685
+      ]
+    },
+    {
+      "id": "segment-58-0",
+      "segment": 58,
+      "source": "support-prompt",
+      "method": "silhouette",
+      "faces": 4,
+      "bb": [
+        360.3446824103469,
+        996.1448124633171,
+        535.9843820143702,
+        1038.7009913877323
+      ]
+    },
+    {
+      "id": "segment-9-0",
+      "segment": 9,
+      "source": "support-prompt",
+      "method": "fallback",
+      "faces": 1,
+      "bb": [
+        558.4025249681046,
+        1100.4180573807523,
+        624.8916216995267,
+        1241.662352196154
+      ]
+    }
+  ],
+  "background": "charcoal",
+  "timing": {
+    "preparationMs": 8595.329999923706,
+    "geometryMs": 54.545000076293945,
+    "firstRouteMs": 8649.875,
+    "detailMs": 1059.545000076294
+  },
+  "warnings": [
+    "Containment is not proof of physical support; unresolved topology remains flat."
+  ]
+}

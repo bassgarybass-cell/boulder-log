@@ -1,0 +1,88 @@
+{
+  "depthMs": 523.1300001144409,
+  "light": {
+    "direction": [
+      -0.31569922998276706,
+      -0.9488593131693908
+    ],
+    "confidence": 0.45507148858392227,
+    "samples": 5
+  },
+  "inventory": {
+    "rejected": [
+      {
+        "id": 69,
+        "reason": "insufficient chromatic material inside mask",
+        "purity": 0.05806451612903226
+      }
+    ],
+    "recovered": [],
+    "reassigned": [
+      {
+        "id": 50,
+        "from": "grey",
+        "to": "black"
+      }
+    ],
+    "adjacent": []
+  },
+  "w": 1440,
+  "h": 1920,
+  "timing": {
+    "embeddingMs": 1028.244999885559,
+    "amgMs": 5962.920000076294,
+    "assignmentMs": 235.74499988555908,
+    "preparationMs": 7679.2800006866455
+  },
+  "detailMs": 1206.2750005722046,
+  "details": [],
+  "detailPrompts": 1,
+  "detailCrops": 1,
+  "cacheHit": true,
+  "cacheMs": 2.8949995040893555,
+  "palette": [
+    {
+      "name": "pink",
+      "hex": "#d65677",
+      "count": 8,
+      "volumes": 0
+    },
+    {
+      "name": "green",
+      "hex": "#9ec4a7",
+      "count": 4,
+      "volumes": 0
+    },
+    {
+      "name": "blue",
+      "hex": "#3c70a2",
+      "count": 2,
+      "volumes": 4
+    },
+    {
+      "name": "black",
+      "hex": "#191817",
+      "count": 1,
+      "volumes": 2
+    },
+    {
+      "name": "red",
+      "hex": "#e33d38",
+      "count": 0,
+      "volumes": 4
+    },
+    {
+      "name": "teal",
+      "hex": "#7cb19f",
+      "count": 0,
+      "volumes": 2
+    }
+  ],
+  "amg": {
+    "gridPrompts": 64,
+    "extraPrompts": 22,
+    "supportPrompts": 105,
+    "decoderMs": 5814.22500038147,
+    "rawCandidates": 573
+  }
+}

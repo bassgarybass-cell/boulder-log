@@ -1,0 +1,102 @@
+{
+  "selected": [
+    1,
+    9,
+    17,
+    18
+  ],
+  "supports": [
+    6
+  ],
+  "fallback": [
+    17,
+    18
+  ],
+  "detailMasks": 0,
+  "detailPrompts": 0,
+  "detailCrops": 0,
+  "objects": [
+    {
+      "id": "segment-6-0",
+      "segment": 6,
+      "source": "grid",
+      "method": "curved",
+      "faces": 3,
+      "bb": [
+        547.4513576631178,
+        444.36590374911117,
+        641.9569582149891,
+        594.2329296340589
+      ],
+      "surface": {
+        "kind": "curved",
+        "straight": 0.39849624060150374,
+        "residual": 0.20632899175955025
+      },
+      "apertures": 0
+    },
+    {
+      "id": "segment-1-0",
+      "segment": 1,
+      "source": "grid",
+      "method": "curved",
+      "faces": 1,
+      "bb": [
+        745.2067909719129,
+        131.9374741238562,
+        811.289183413746,
+        208.01515587571456
+      ],
+      "surface": {
+        "kind": "curved",
+        "straight": 0.8909090909090909,
+        "residual": 0.017322457268899482
+      },
+      "apertures": 0
+    },
+    {
+      "id": "segment-9-0",
+      "segment": 9,
+      "source": "colour-prompt",
+      "method": "silhouette",
+      "faces": 3,
+      "bb": [
+        632.385755728008,
+        433.188610969115,
+        637.8574079820186,
+        438.8686835966628
+      ],
+      "surface": {
+        "kind": "faceted",
+        "straight": 1,
+        "residual": 0
+      }
+    }
+  ],
+  "background": "paper",
+  "light": {
+    "direction": [
+      -0.7071067811865476,
+      -0.7071067811865476
+    ],
+    "confidence": 0.15,
+    "samples": 0
+  },
+  "inventory": {
+    "rejected": [],
+    "recovered": [],
+    "reassigned": [],
+    "adjacent": []
+  },
+  "depthMs": 686.6349992752075,
+  "timing": {
+    "preparationMs": 5162.064999580383,
+    "geometryMs": 14.90999984741211,
+    "firstRouteMs": 5176.974999427795,
+    "detailMs": 29.58500099182129
+  },
+  "warnings": [
+    "Containment is not proof of physical support; unresolved topology remains flat.",
+    "Some selections use colour fallback masks."
+  ]
+}

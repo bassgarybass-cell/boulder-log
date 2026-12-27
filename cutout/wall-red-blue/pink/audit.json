@@ -1,0 +1,242 @@
+{
+  "version": 1,
+  "gridPrompts": 256,
+  "extraPrompts": 13,
+  "rawCandidates": 807,
+  "segments": 48,
+  "selected": [
+    15,
+    22,
+    31,
+    49,
+    61,
+    69,
+    70,
+    83,
+    84
+  ],
+  "supports": [
+    27,
+    46,
+    47,
+    65
+  ],
+  "fallback": [
+    83,
+    84
+  ],
+  "hierarchy": [
+    {
+      "id": 15,
+      "color": "pink",
+      "children": [],
+      "source": "colour-prompt",
+      "score": 0.9233342409133911,
+      "stability": 1,
+      "box": [
+        149,
+        63,
+        153,
+        67
+      ]
+    },
+    {
+      "id": 22,
+      "color": "pink",
+      "parent": 47,
+      "children": [],
+      "source": "colour-prompt",
+      "score": 0.8981150388717651,
+      "stability": 1,
+      "box": [
+        146,
+        98,
+        150,
+        102
+      ]
+    },
+    {
+      "id": 31,
+      "color": "pink",
+      "parent": 65,
+      "children": [],
+      "source": "colour-prompt",
+      "score": 0.8688615560531616,
+      "stability": 1,
+      "box": [
+        162,
+        31,
+        166,
+        35
+      ]
+    },
+    {
+      "id": 49,
+      "color": "pink",
+      "parent": 47,
+      "children": [],
+      "source": "colour-prompt",
+      "score": 0.888453483581543,
+      "stability": 0.9,
+      "box": [
+        161,
+        78,
+        164,
+        82
+      ]
+    },
+    {
+      "id": 61,
+      "color": "pink",
+      "parent": 47,
+      "children": [],
+      "source": "colour-prompt",
+      "score": 0.8268364667892456,
+      "stability": 0.9285714285714286,
+      "box": [
+        161,
+        78,
+        165,
+        82
+      ]
+    },
+    {
+      "id": 69,
+      "color": "pink",
+      "parent": 46,
+      "children": [],
+      "source": "grid",
+      "score": 0.7856807708740234,
+      "stability": 0.9230769230769231,
+      "box": [
+        138,
+        56,
+        142,
+        61
+      ]
+    },
+    {
+      "id": 70,
+      "color": "pink",
+      "children": [],
+      "source": "colour-prompt",
+      "score": 0.8002380132675171,
+      "stability": 0.9,
+      "box": [
+        133,
+        124,
+        137,
+        127
+      ]
+    },
+    {
+      "id": 83,
+      "color": "pink",
+      "children": [],
+      "source": "colour-fallback",
+      "score": 0,
+      "stability": 0,
+      "box": [
+        132,
+        139,
+        134,
+        142
+      ]
+    },
+    {
+      "id": 84,
+      "color": "pink",
+      "children": [],
+      "source": "colour-fallback",
+      "score": 0,
+      "stability": 0,
+      "box": [
+        154,
+        162,
+        157,
+        164
+      ]
+    },
+    {
+      "id": 27,
+      "color": "black",
+      "children": [
+        65
+      ],
+      "source": "grid",
+      "score": 0.9258692264556885,
+      "stability": 0.9472817133443163,
+      "box": [
+        137,
+        23,
+        187,
+        45
+      ]
+    },
+    {
+      "id": 46,
+      "color": "black",
+      "children": [
+        50,
+        69
+      ],
+      "source": "grid",
+      "score": 0.8719378113746643,
+      "stability": 0.9413489736070382,
+      "box": [
+        122,
+        46,
+        150,
+        71
+      ]
+    },
+    {
+      "id": 47,
+      "color": "black",
+      "children": [
+        22,
+        49,
+        54,
+        61,
+        63
+      ],
+      "source": "grid",
+      "score": 0.8554819822311401,
+      "stability": 0.9551282051282052,
+      "box": [
+        123,
+        72,
+        168,
+        115
+      ]
+    },
+    {
+      "id": 65,
+      "color": "black",
+      "parent": 27,
+      "children": [
+        31
+      ],
+      "source": "colour-prompt",
+      "score": 0.782290518283844,
+      "stability": 0.9619047619047619,
+      "box": [
+        152,
+        29,
+        174,
+        36
+      ]
+    }
+  ],
+  "timing": {
+    "embeddingMs": 1043.670000076294,
+    "amgMs": 9328.75,
+    "assignmentMs": 329.3699998855591,
+    "cleanupMs": 1685,
+    "totalMs": 12889.545000076294
+  },
+  "warnings": [
+    "AMG proposals are not semantic hold detections; containment is not proof of physical support.",
+    "Unresolved SAM objects use explicitly labelled colour-mask fallback."
+  ]
+}

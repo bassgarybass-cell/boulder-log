@@ -1,0 +1,87 @@
+{
+  "selected": [
+    15,
+    17
+  ],
+  "supports": [],
+  "fallback": [],
+  "detailMasks": 0,
+  "detailPrompts": 0,
+  "detailCrops": 0,
+  "objects": [
+    {
+      "id": "segment-17-0",
+      "segment": 17,
+      "source": "colour-prompt",
+      "method": "apex",
+      "faces": 5,
+      "bb": [
+        263.80764939428377,
+        108.82984301395226,
+        412.62413487692334,
+        190.60035727916954
+      ],
+      "surface": {
+        "kind": "faceted",
+        "straight": 0.6511627906976745,
+        "residual": 0.023954231752569635
+      }
+    },
+    {
+      "id": "segment-15-0",
+      "segment": 15,
+      "source": "grid",
+      "method": "curved",
+      "faces": 3,
+      "bb": [
+        311.5502048698836,
+        204.31532541125645,
+        427.5607654029767,
+        308.6897461302982
+      ],
+      "surface": {
+        "kind": "faceted",
+        "straight": 0.8840579710144928,
+        "residual": 0.02022457870849159
+      },
+      "apertures": 0
+    }
+  ],
+  "background": "paper",
+  "light": {
+    "direction": [
+      -0.7071067811865476,
+      -0.7071067811865476
+    ],
+    "confidence": 0.15,
+    "samples": 0
+  },
+  "inventory": {
+    "rejected": [
+      {
+        "id": 9,
+        "reason": "insufficient chromatic material inside mask",
+        "purity": 0.18181818181818182
+      }
+    ],
+    "recovered": [],
+    "reassigned": [
+      {
+        "id": 15,
+        "from": "grey",
+        "to": "black"
+      }
+    ],
+    "adjacent": []
+  },
+  "depthMs": 692.5300006866455,
+  "timing": {
+    "preparationMs": 7508.864999771118,
+    "geometryMs": 21.354999542236328,
+    "firstRouteMs": 7530.2199993133545,
+    "detailMs": 80.9099988937378
+  },
+  "warnings": [
+    "Containment is not proof of physical support; unresolved topology remains flat."
+  ]
+}

@@ -1,0 +1,317 @@
+{
+  "selected": [
+    14,
+    21,
+    22,
+    39,
+    46,
+    66,
+    73,
+    74
+  ],
+  "supports": [
+    25,
+    34,
+    53,
+    54,
+    56
+  ],
+  "fallback": [
+    73,
+    74
+  ],
+  "detailMasks": 0,
+  "detailPrompts": 1,
+  "detailCrops": 1,
+  "objects": [
+    {
+      "id": "segment-34-0",
+      "segment": 34,
+      "source": "support-prompt",
+      "method": "curved",
+      "faces": 3,
+      "bb": [
+        931.0965186848041,
+        544.1243937280306,
+        1248.2702431830003,
+        853.0055486189644
+      ],
+      "surface": {
+        "kind": "curved",
+        "straight": 0.4806201550387597,
+        "residual": 0.047876469043177224
+      },
+      "apertures": 0
+    },
+    {
+      "id": "segment-25-0",
+      "segment": 25,
+      "source": "support-prompt",
+      "method": "curved",
+      "faces": 3,
+      "bb": [
+        1030.470019015923,
+        175.00279224615872,
+        1400.5706506609104,
+        335.9919424377936
+      ],
+      "surface": {
+        "kind": "faceted",
+        "straight": 0.8454545454545455,
+        "residual": 0.015146235240212717
+      },
+      "apertures": 0
+    },
+    {
+      "id": "segment-54-0",
+      "segment": 54,
+      "source": "support-prompt",
+      "method": "apex",
+      "faces": 5,
+      "bb": [
+        1108.6152621120302,
+        366.88128825507215,
+        1350.3743837333288,
+        543.459288548061
+      ],
+      "surface": {
+        "kind": "faceted",
+        "straight": 0.8028169014084507,
+        "residual": 0.02409243689936766
+      }
+    },
+    {
+      "id": "segment-53-0",
+      "segment": 53,
+      "source": "grid",
+      "method": "curved",
+      "faces": 3,
+      "bb": [
+        920.5406600870576,
+        343.6448243132327,
+        1105.3521722346502,
+        518.5479943093378
+      ],
+      "surface": {
+        "kind": "curved",
+        "straight": 0.410958904109589,
+        "residual": 0.18014079000979238
+      },
+      "apertures": 0
+    },
+    {
+      "id": "segment-56-0",
+      "segment": 56,
+      "source": "colour-prompt",
+      "method": "fallback",
+      "faces": 1,
+      "bb": [
+        1144,
+        221.5,
+        1301,
+        265.5
+      ],
+      "form": {
+        "form": "uncertain",
+        "confidence": 0.15,
+        "score": 0.20988122747263163,
+        "votes": {
+          "edge": 1,
+          "inset": 0.5623975561883989,
+          "polarity": 0.05079400820146388,
+          "lightConfidence": 0.45507148858392227,
+          "depth": 0.0032888509883075012,
+          "depthResolved": true
+        },
+        "reason": "insufficient or conflicting inset evidence; mild relief only"
+      },
+      "surface": {
+        "kind": "faceted",
+        "straight": 0.7380952380952381,
+        "residual": 0.0441295781640688
+      }
+    },
+    {
+      "id": "segment-22-0",
+      "segment": 22,
+      "source": "colour-prompt",
+      "method": "silhouette",
+      "faces": 2,
+      "bb": [
+        1219.0699964901432,
+        237.5036753675552,
+        1238.5479812335689,
+        257.9982266291667
+      ],
+      "surface": {
+        "kind": "faceted",
+        "straight": 1,
+        "residual": 0
+      }
+    },
+    {
+      "id": "segment-14-0",
+      "segment": 14,
+      "source": "colour-prompt",
+      "method": "silhouette",
+      "faces": 2,
+      "bb": [
+        1123.9519758615643,
+        477.10471712451283,
+        1143.42996060499,
+        496.0890312464834
+      ],
+      "surface": {
+        "kind": "faceted",
+        "straight": 0.9,
+        "residual": 0
+      }
+    },
+    {
+      "id": "segment-21-0",
+      "segment": 21,
+      "source": "colour-prompt",
+      "method": "silhouette",
+      "faces": 2,
+      "bb": [
+        1048.9262714039069,
+        432.28952405035375,
+        1060.935526727629,
+        451.04799553519115
+      ],
+      "surface": {
+        "kind": "faceted",
+        "straight": 0.8888888888888888,
+        "residual": 0
+      }
+    },
+    {
+      "id": "segment-39-0",
+      "segment": 39,
+      "source": "colour-prompt",
+      "method": "silhouette",
+      "faces": 3,
+      "bb": [
+        1103.408992690967,
+        739.5710826487737,
+        1118.5567792857146,
+        756.1706373906874
+      ],
+      "surface": {
+        "kind": "faceted",
+        "straight": 0.875,
+        "residual": 0
+      }
+    },
+    {
+      "id": "segment-46-0",
+      "segment": 46,
+      "source": "colour-prompt",
+      "method": "silhouette",
+      "faces": 2,
+      "bb": [
+        1211.953012194418,
+        589.5603436499678,
+        1225.2395844135708,
+        606.1384413963548
+      ],
+      "surface": {
+        "kind": "faceted",
+        "straight": 1,
+        "residual": 0
+      }
+    },
+    {
+      "id": "segment-66-0",
+      "segment": 66,
+      "source": "colour-prompt",
+      "method": "silhouette",
+      "faces": 2,
+      "bb": [
+        1006.0396428377135,
+        934.0700016659684,
+        1022.5939649419762,
+        946.0608394554583
+      ],
+      "surface": {
+        "kind": "faceted",
+        "straight": 1,
+        "residual": 0
+      }
+    },
+    {
+      "id": "segment-73-0",
+      "segment": 73,
+      "source": "colour-fallback",
+      "method": "silhouette",
+      "faces": 3,
+      "bb": [
+        996.1319595534587,
+        1048.9262714039069,
+        1000.5663362162003,
+        1055.5554577966166
+      ],
+      "surface": {
+        "kind": "faceted",
+        "straight": 1,
+        "residual": 0
+      }
+    },
+    {
+      "id": "segment-74-0",
+      "segment": 74,
+      "source": "colour-fallback",
+      "method": "silhouette",
+      "faces": 3,
+      "bb": [
+        1163.8926773320752,
+        1221.1191025574226,
+        1168.6072803078816,
+        1223.8808530394454
+      ],
+      "surface": {
+        "kind": "faceted",
+        "straight": 1,
+        "residual": 0
+      }
+    }
+  ],
+  "background": "paper",
+  "light": {
+    "direction": [
+      -0.31569922998276706,
+      -0.9488593131693908
+    ],
+    "confidence": 0.45507148858392227,
+    "samples": 5
+  },
+  "inventory": {
+    "rejected": [
+      {
+        "id": 69,
+        "reason": "insufficient chromatic material inside mask",
+        "purity": 0.05806451612903226
+      }
+    ],
+    "recovered": [],
+    "reassigned": [
+      {
+        "id": 50,
+        "from": "grey",
+        "to": "black"
+      }
+    ],
+    "adjacent": []
+  },
+  "depthMs": 523.1300001144409,
+  "timing": {
+    "preparationMs": 9408.685001373291,
+    "geometryMs": 120.75,
+    "firstRouteMs": 9529.435001373291,
+    "detailMs": 1206.2750005722046
+  },
+  "warnings": [
+    "Containment is not proof of physical support; unresolved topology remains flat.",
+    "Some selections use colour fallback masks."
+  ]
+}
