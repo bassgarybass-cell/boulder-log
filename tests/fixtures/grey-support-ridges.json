@@ -1,0 +1,11 @@
+{
+  "source": "ref/grey-support-user-annotation.jpg, left panel only",
+  "description": "Approximate red hand annotation mapped to the saved corrected photo. Test expectations only; never an algorithm input.",
+  "photo": "out-codex-2/after/rectified-photo.jpg",
+  "selection": "out-codex-2/after/geo-input.json",
+  "imageSize": [1165, 1490],
+  "outline": [[149, 836], [326, 787], [423, 930], [295, 1064], [142, 1022]],
+  "apex": [220, 993],
+  "ridgeEndpointTolerancePx": 11,
+  "faces": 5
+}
